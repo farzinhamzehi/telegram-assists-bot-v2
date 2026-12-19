@@ -20,9 +20,13 @@ REQUIRED_FILES = [
     ".agents/skills/human-writing/scripts/lint_human_writing.py",
     ".agents/skills/persian-rtl-formatting/scripts/rtl_format_check.py",
     ".agents/skills/topic-discovery/scripts/rank_topics.py",
+    "config/autonomous_config.json",
+    "scripts/autonomous_ops.py",
+    "scripts/codehub_daemon.py",
 ]
 
 REQUIRED_SKILLS = [
+    "autonomous-pipeline",
     "topic-discovery",
     "content-planning",
     "content-research",
@@ -43,6 +47,8 @@ REQUIRED_DIRS = [
     "media/generated",
     "research",
     "logs",
+    "config",
+    "state",
 ]
 
 

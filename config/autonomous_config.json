@@ -1,0 +1,14 @@
+{
+  "channel_handle": "@codeeehub",
+  "timezone": "Asia/Tehran",
+  "publish_interval_seconds": 7200,
+  "min_cooldown_seconds": 6300,
+  "lock_stale_seconds": 2700,
+  "autonomous_publishing_enabled": true,
+  "max_posts_per_run": 1,
+  "duplicate_title_jaccard_threshold": 0.55,
+  "daily_summary_hour_local": 23,
+  "allowed_test_slug_prefixes": [
+    "_test_"
+  ]
+}

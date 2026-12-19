@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-19_nextjs-december-2026-security-release",
+  "title": "Next.js Security Patches (v16.5.2 / v15.5.31) & Middleware Auth Policy Shift",
+  "pillar": "Software Development & Programming",
+  "template": "07-security-alert.md",
+  "audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "parse_mode": "HTML",
+  "intended_action": "sendMessage",
+  "media_paths": [],
+  "sources": [
+    "https://nextjs.org/blog/december-2026-security-release",
+    "https://securityonline.info/nextjs-16-5-2-security-update-cve-2026-154801/"
+  ]
+}

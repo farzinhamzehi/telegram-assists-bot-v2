@@ -1,0 +1,14 @@
+🚨 تیم <b>⁦Next.js⁩</b> آپدیت امنیتی دسامبر ۲۰۲۶ رو برای نسخه‌های <b>16.5.2</b> و <b>15.5.31</b> منتشر کرده و هم‌زمان یک تغییر سیاست مهم هم درباره <b>Middleware</b> اعلام کرده.
+
+توی این انتشار در مجموع <b>۸ آسیب‌پذیری</b> (۵ مورد با شدت بالا و ۳ مورد متوسط) رفع شده؛ از جمله نشت اعتبارنامه‌های پلتفرم در زنجیره ریدایرکت Server Actionها، افشای فایل‌های بیلد و کلیدهای رمزنگاری در صورت تنظیم غیرامن <code>distDir</code> (مسیر پیش‌فرض <code>.next</code> درگیر نیست)، چند مشکل DoS در Image Optimization و Route Handlerهای استریمینگ، و یک آسیب‌پذیری XSS در پیش‌بارگذاری لینک‌های ⁦cross-origin⁩ داخل App Router.
+
+اما نکته مهم‌تر برای تیم‌های توسعه‌دهنده، تغییر موضع رسمی تیم ⁦Next.js⁩ هست: از این نسخه به بعد، دور زدن Proxy یا Middleware دیگه به‌عنوان «آسیب‌پذیری امنیتی» طبقه‌بندی نمی‌شه و مثل یک باگ معمولی توی نسخه‌های عادی رفع می‌شه. پیام رسمی این تیم کاملاً روشنه: <b>لایه Middleware مرز احراز دسترسی نیست</b> و چک کردن مجوزها باید نزدیک به لایه داده (توی Server Actions، Route Handlers، Server Components یا لایه دسترسی به داده) انجام بشه.
+
+اگر پروژه پروداکشن روی شاخه‌های 15.5 یا 16.5 دارید، سریع‌تر آپدیت و دوباره بیلد کنید:
+<pre>npm install next@16.5.2
+npm install next@15.5.31</pre>
+
+منابع: <a href="https://nextjs.org/blog/december-2026-security-release">Next.js Security Blog</a> | <a href="https://securityonline.info/nextjs-16-5-2-security-update-cve-2026-154801/">SecurityOnline</a>
+
+#امنیت #جاوااسکریپت #خبر #Nextjs
+🔴 <a href="https://t.me/codeeehub">&lt;CodeHub/&gt;</a>

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "published": [
+    {
+      "slug": "2026-12-17_ipok-vpn-check",
+      "title": "2026-12-17_ipok-vpn-check",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [],
+      "sha256": "",
+      "message_id": 329,
+      "published_at": "2026-12-17T19:35:00+00:00"
+    },
+    {
+      "slug": "2026-12-19_nextjs-december-2026-security-release",
+      "title": "Next.js Security Patches (v16.5.2 / v15.5.31) & Middleware Auth Policy Shift",
+      "pillar": "Software Development & Programming",
+      "audience": "Intermediate",
+      "sources": [
+        "https://nextjs.org/blog/december-2026-security-release",
+        "https://securityonline.info/nextjs-16-5-2-security-update-cve-2026-154801/"
+      ],
+      "media_paths": [],
+      "sha256": "bcbb2c19538040fb9ab3f28c9e5c0f544497321a1f4c9897fef129435c4e189d",
+      "message_id": 333,
+      "published_at": "2026-12-19T14:30:20.571899+00:00"
+    },
+    {
+      "slug": "2026-12-19_openai-gpt-live-1-2",
+      "title": "OpenAI GPT-Live-1.2: Native Full-Duplex Video & Screen Sharing",
+      "pillar": "Artificial Intelligence",
+      "audience": "General technology audience",
+      "sources": [
+        "https://openai.com/",
+        "https://www.macrumors.com/"
+      ],
+      "media_paths": [],
+      "sha256": "13298c205d5a2a9b8ba4441b518f229e25c01ea0d11fb3591b95da0272c121c5",
+      "message_id": 331,
+      "published_at": "2026-12-19T11:38:29.844708+00:00"
+    },
+    {
+      "slug": "2026-12-19_openai-skydive",
+      "title": "OpenAI Skydive: Real-Time Computer-Use Interface in ChatGPT Desktop",
+      "pillar": "Artificial Intelligence",
+      "audience": "General technology audience",
+      "sources": [
+        "https://openai.com/",
+        "https://decrypt.co/",
+        "https://www.macrumors.com/"
+      ],
+      "media_paths": [],
+      "sha256": "e576bd288936946b9fc7b4f20784447e33438d8ce557936d99c6aa631b885814",
+      "message_id": 332,
+      "published_at": "2026-12-19T11:39:23.540069+00:00"
+    }
+  ],
+  "rejected": [],
+  "errors": []
+}
