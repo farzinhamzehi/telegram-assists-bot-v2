@@ -1,0 +1,154 @@
+{
+  "ranked": [
+    {
+      "topic_title": "OpenAI launches GPT-Live-1.2 with native full-duplex video and screen sharing",
+      "category": "Artificial Intelligence",
+      "discovery_date": "2026-12-19",
+      "original_publication_date": "2026-12-18",
+      "source_links": [
+        "https://openai.com/",
+        "https://www.macrumors.com/"
+      ],
+      "short_explanation": "OpenAI rolled out GPT-Live-1.2 on ChatGPT (iOS/Android) and the OpenAI API, adding native full-duplex live camera video and screen sharing alongside simultaneous listening and speaking.",
+      "why_it_matters": "Full-duplex real-time video + screen sharing turns AI assistants from turn-based chat into live visual collaborators for debugging, troubleshooting, and everyday tasks—and opens the same capability to developers via API.",
+      "importance_score": 5,
+      "recency_score": 5,
+      "credibility_status": "Confirmed",
+      "recommended_format": "Breaking Tech News",
+      "target_audience": "General technology audience",
+      "suggested_editorial_angle": "Explain what native full-duplex video/screen-sharing actually changes for real-time troubleshooting and API builders, without marketing hype.",
+      "merged_duplicates": 1,
+      "priority_score": 5.0,
+      "publishable": true,
+      "filter_reason": "Eligible for editorial selection"
+    },
+    {
+      "topic_title": "Google DeepMind unveils Gemini Helium for high-efficiency coding and parallel subagents",
+      "category": "Artificial Intelligence",
+      "discovery_date": "2026-12-19",
+      "original_publication_date": "2026-12-18",
+      "source_links": [
+        "https://deepmind.google/",
+        "https://blog.google/"
+      ],
+      "short_explanation": "Google DeepMind introduced Gemini Helium (adapted from Gemini Hydrogen) focused on lower latency, fewer output tokens, and lower cost for high-volume coding and parallel subagent workloads.",
+      "why_it_matters": "As multi-agent and parallel subagent workflows grow, token efficiency and latency become the main bottleneck; Helium targets frontier-grade utility at lower serving cost.",
+      "importance_score": 5,
+      "recency_score": 5,
+      "credibility_status": "Confirmed",
+      "recommended_format": "Industry & Company Analysis",
+      "target_audience": "Intermediate",
+      "suggested_editorial_angle": "Connect Gemini Helium directly to the shift toward parallel coding subagents and inference cost pressure.",
+      "priority_score": 5.0,
+      "publishable": true,
+      "filter_reason": "Eligible for editorial selection"
+    },
+    {
+      "topic_title": "Google DeepMind introduces Gemini Titanium for automated vulnerability discovery and red teaming",
+      "category": "Cybersecurity & Privacy",
+      "discovery_date": "2026-12-19",
+      "original_publication_date": "2026-12-15",
+      "source_links": [
+        "https://blog.google/",
+        "https://deepmind.google/"
+      ],
+      "short_explanation": "Google DeepMind unveiled Gemini Titanium, a specialized frontier cybersecurity model for vulnerability discovery, automated patching, and red teaming, restricted to vetted partners.",
+      "why_it_matters": "Marks a major shift toward gated, dual-use frontier security models where access control is treated as seriously as model capability.",
+      "importance_score": 4,
+      "recency_score": 4,
+      "credibility_status": "Confirmed",
+      "recommended_format": "Industry & Company Analysis",
+      "target_audience": "Advanced",
+      "suggested_editorial_angle": "Focus on why frontier cyber-defense models are being released under vetted-partner access rather than open public APIs.",
+      "priority_score": 4.15,
+      "publishable": true,
+      "filter_reason": "Eligible for editorial selection"
+    },
+    {
+      "topic_title": "Google 8th-Gen TPUs (TPU 8t / 8i) expand to Oracle Cloud Infrastructure",
+      "category": "Hardware & Computing",
+      "discovery_date": "2026-12-19",
+      "original_publication_date": "2026-12-01",
+      "source_links": [
+        "https://blog.google/",
+        "https://www.oracle.com/",
+        "https://techcrunch.com/"
+      ],
+      "short_explanation": "Google split its 8th-generation TPUs into training (TPU 8t) and inference (TPU 8i) tracks and partnered with Oracle to bring Google TPUs to OCI—the first time TPUs run on another major hyperscale cloud.",
+      "why_it_matters": "Signals direct hyperscaler competition against NVIDIA's GPU dominance by making custom Google AI silicon available beyond Google Cloud.",
+      "importance_score": 4,
+      "recency_score": 3,
+      "credibility_status": "Confirmed",
+      "recommended_format": "Industry & Company Analysis",
+      "target_audience": "Intermediate",
+      "suggested_editorial_angle": "Explain the split between training vs inference silicon (8t vs 8i) and why offering TPUs on Oracle Cloud matters strategically.",
+      "priority_score": 3.85,
+      "publishable": true,
+      "filter_reason": "Eligible for editorial selection"
+    },
+    {
+      "topic_title": "Critical React Server Components RCE vulnerability (CVE-2026-126187)",
+      "category": "Cybersecurity & Privacy",
+      "discovery_date": "2026-12-19",
+      "original_publication_date": "2026-11-15",
+      "source_links": [
+        "https://react.dev/",
+        "https://www.cve.org/"
+      ],
+      "short_explanation": "Unauthenticated RCE flaw (CVSS ~9.5) in react-server-dom-webpack, parcel, and turbopack related to typed array handling in React Server Function endpoints.",
+      "why_it_matters": "Affects production React/Next.js apps using Server Components; teams must verify they are on patched RSC releases.",
+      "importance_score": 4,
+      "recency_score": 2,
+      "credibility_status": "Confirmed",
+      "recommended_format": "Security Alert",
+      "target_audience": "Intermediate",
+      "suggested_editorial_angle": "Actionable reminder for React/Next.js teams to verify patched RSC packages.",
+      "priority_score": 3.55,
+      "publishable": true,
+      "filter_reason": "Eligible for editorial selection"
+    }
+  ],
+  "filtered": [
+    {
+      "topic_title": "Minor CSS button generator website launched on Product Hunt",
+      "category": "Software Development & Programming",
+      "discovery_date": "2026-12-19",
+      "original_publication_date": "2026-12-19",
+      "source_links": [
+        "https://example.com/css-button-gen"
+      ],
+      "short_explanation": "A small generic web utility for generating CSS gradients and buttons.",
+      "why_it_matters": "Low news value — generic website intro that CodeHub should reject.",
+      "importance_score": 2,
+      "recency_score": 5,
+      "credibility_status": "Confirmed",
+      "recommended_format": "Website Introduction",
+      "target_audience": "Beginner",
+      "suggested_editorial_angle": "Should be filtered out as low-value noise.",
+      "priority_score": 3.35,
+      "publishable": false,
+      "filter_reason": "Low importance (< 3/5) — filtered out as low-value noise"
+    },
+    {
+      "topic_title": "Unconfirmed social rumor about Apple acquiring an unnamed AI startup",
+      "category": "Technology Companies",
+      "discovery_date": "2026-12-19",
+      "original_publication_date": "2026-12-19",
+      "source_links": [
+        "https://example.com/social-rumor"
+      ],
+      "short_explanation": "Unverified social post claiming Apple is in talks to buy a small AI startup.",
+      "why_it_matters": "Unverified rumor — must not be published as confirmed news.",
+      "importance_score": 4,
+      "recency_score": 5,
+      "credibility_status": "Rumored",
+      "recommended_format": "Industry & Company Analysis",
+      "target_audience": "General technology audience",
+      "suggested_editorial_angle": "Hold back until confirmed by primary sources.",
+      "priority_score": 3.93,
+      "publishable": false,
+      "filter_reason": "Unverified (Rumored) — cannot publish as confirmed news"
+    }
+  ],
+  "duplicates_merged": 1
+}

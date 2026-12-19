@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-19_openai-skydive",
+  "title": "OpenAI Skydive: Real-Time Computer-Use Interface in ChatGPT Desktop",
+  "pillar": "Artificial Intelligence",
+  "template": "14-industry-analysis.md",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "parse_mode": "HTML",
+  "intended_action": "sendMessage",
+  "media_paths": [],
+  "sources": [
+    "https://openai.com/",
+    "https://decrypt.co/",
+    "https://www.macrumors.com/"
+  ]
+}

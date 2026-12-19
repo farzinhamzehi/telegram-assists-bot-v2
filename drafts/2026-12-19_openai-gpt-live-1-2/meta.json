@@ -1,0 +1,15 @@
+{
+  "slug": "2026-12-19_openai-gpt-live-1-2",
+  "title": "OpenAI GPT-Live-1.2: Native Full-Duplex Video & Screen Sharing",
+  "pillar": "Artificial Intelligence",
+  "template": "06-technology-news.md",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "parse_mode": "HTML",
+  "intended_action": "sendMessage",
+  "media_paths": [],
+  "sources": [
+    "https://openai.com/",
+    "https://www.macrumors.com/"
+  ]
+}
