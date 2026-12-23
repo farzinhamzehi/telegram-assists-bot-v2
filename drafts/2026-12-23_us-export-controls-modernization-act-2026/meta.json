@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-23_us-export-controls-modernization-act-2026",
+  "title": "U.S. Congress Passes Export Controls Modernization Act of 2026 (S. 6088)",
+  "pillar": "Hardware & Computing",
+  "template": "06-technology-news.md",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "parse_mode": "HTML",
+  "intended_action": "sendMessage",
+  "media_paths": [],
+  "sources": [
+    "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+    "https://clerk.house.gov/Votes/2026382?Page=1",
+    "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/",
+    "https://aiweekly.co/alerts/asml-warns-match-act-will-weaken-china-servicing-shares-fall-3"
+  ]
+}

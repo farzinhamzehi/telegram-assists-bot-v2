@@ -409,6 +409,10 @@ def auto_publish(
 
     try:
         check_review_pass(draft_dir)
+        if cfg.get("require_media", True) and not media_paths:
+            raise ValueError(
+                "Media required: config/autonomous_config.json requires at least one verified image/media file in media_paths."
+            )
         html_issues = validate_html_tags(text)
         if html_issues:
             raise ValueError(f"HTML validation failed: {'; '.join(html_issues)}")
@@ -419,9 +423,18 @@ def auto_publish(
         if lint_issues:
             raise ValueError(f"Human-writing lint failed: {'; '.join(lint_issues)}")
         rendered_len = len(strip_html_for_length(text))
-        limit = 1024 if media_paths else 4096
-        if rendered_len > limit:
-            raise ValueError(f"Rendered text length ({rendered_len}) exceeds Telegram limit ({limit}).")
+        tg_limit = 1024 if media_paths else 4096
+        if rendered_len > tg_limit:
+            raise ValueError(f"Rendered text length ({rendered_len}) exceeds Telegram limit ({tg_limit}).")
+        editorial_cap = int(
+            cfg.get("max_rendered_chars_with_code", 900)
+            if "<pre>" in text
+            else cfg.get("max_rendered_chars", 750)
+        )
+        if rendered_len > editorial_cap:
+            raise ValueError(
+                f"Rendered text length ({rendered_len}) exceeds CodeHub short-post cap ({editorial_cap} chars). Shorten to 350–650 chars."
+            )
     except ValueError as err:
         autonomous_ops.record_error("quality_gate", str(err), slug=slug, history_file=history_file)
         autonomous_ops.record_run_result("quality_failed", slug=slug, detail=str(err), state_file=state_file, config_path=config_path)

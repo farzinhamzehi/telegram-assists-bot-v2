@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-23_anthropic-claude-5-6",
+  "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with 3D Builds & Unchanged Pricing",
+  "pillar": "Artificial Intelligence",
+  "audience": "General technology audience",
+  "format": "06-technology-news",
+  "credibility_status": "Confirmed",
+  "original_publication_date": "2026-12-21",
+  "event_date": "2026-12-21",
+  "sources": [
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+    "https://www.mindstudio.ai/blog/claude-opus-sonnet-5-6-benchmarks"
+  ],
+  "media_paths": [],
+  "parse_mode": "HTML"
+}

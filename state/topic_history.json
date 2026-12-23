@@ -54,6 +54,52 @@
       "sha256": "e576bd288936946b9fc7b4f20784447e33438d8ce557936d99c6aa631b885814",
       "message_id": 332,
       "published_at": "2026-12-19T11:39:23.540069+00:00"
+    },
+    {
+      "slug": "2026-12-23_us-export-controls-modernization-act-2026",
+      "title": "U.S. Congress Passes Export Controls Modernization Act of 2026 (S. 6088)",
+      "pillar": "Hardware & Computing",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+        "https://clerk.house.gov/Votes/2026382?Page=1",
+        "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/",
+        "https://aiweekly.co/alerts/asml-warns-match-act-will-weaken-china-servicing-shares-fall-3"
+      ],
+      "media_paths": [],
+      "sha256": "1493757fe0d0b68ac3c93dd284a2a4a8b1a12b096013febcf5c034de92307370",
+      "message_id": 374,
+      "published_at": "2026-12-23T14:35:10.544367+00:00"
+    },
+    {
+      "slug": "2026-12-23_w3c-security-incident-nu-html-checker",
+      "title": "W3C Discloses Security Incident After Attackers Exploited Nu HTML Checker (GHSA-h42g-x9f9-rgvr)",
+      "pillar": "Cybersecurity & Privacy",
+      "audience": "Intermediate",
+      "sources": [
+        "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+        "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+        "https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html"
+      ],
+      "media_paths": [],
+      "sha256": "062e6a98fa14d66c54dee3b13d009f5801e750acd6409025141fa53f1944ec0c",
+      "message_id": 375,
+      "published_at": "2026-12-23T16:35:41.341497+00:00"
+    },
+    {
+      "slug": "2026-12-23_anthropic-claude-5-6",
+      "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with 3D Builds & Unchanged Pricing",
+      "pillar": "Artificial Intelligence",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+        "https://www.mindstudio.ai/blog/claude-opus-sonnet-5-6-benchmarks"
+      ],
+      "media_paths": [],
+      "sha256": "b4d30b0d7e0887719fa79f10c9773688f1fd712286e87784960e8446ecec37e2",
+      "message_id": 376,
+      "published_at": "2026-12-23T18:36:22.552354+00:00"
     }
   ],
   "rejected": [],

@@ -1,21 +1,43 @@
 {
   "schema_version": 1,
-  "last_run_started_at": null,
-  "last_run_completed_at": null,
-  "last_publish_at": "2026-12-19T14:30:20.571899+00:00",
-  "last_published_slug": "2026-12-19_nextjs-december-2026-security-release",
-  "last_message_id": 333,
-  "next_due_at": "2026-12-19T16:30:20.571899+00:00",
+  "last_run_started_at": "2026-12-23T18:33:46.743612+00:00",
+  "last_run_completed_at": "2026-12-23T18:36:22.556999+00:00",
+  "last_publish_at": "2026-12-23T18:36:22.556999+00:00",
+  "last_published_slug": "2026-12-23_anthropic-claude-5-6",
+  "last_message_id": 376,
+  "next_due_at": "2026-12-23T20:36:22.556999+00:00",
   "in_progress": null,
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 0,
-    "published": 0,
+    "runs": 3,
+    "published": 3,
     "failed": 0,
     "skipped_cooldown": 0,
     "duplicates_blocked": 0,
     "quality_failures": 0
   },
-  "recent_runs": []
+  "recent_runs": [
+    {
+      "at": "2026-12-23T14:35:10.546838+00:00",
+      "status": "published",
+      "slug": "2026-12-23_us-export-controls-modernization-act-2026",
+      "message_id": 374,
+      "detail": "Published via sendMessage"
+    },
+    {
+      "at": "2026-12-23T16:35:41.345206+00:00",
+      "status": "published",
+      "slug": "2026-12-23_w3c-security-incident-nu-html-checker",
+      "message_id": 375,
+      "detail": "Published via sendMessage"
+    },
+    {
+      "at": "2026-12-23T18:36:22.556999+00:00",
+      "status": "published",
+      "slug": "2026-12-23_anthropic-claude-5-6",
+      "message_id": 376,
+      "detail": "Published via sendMessage"
+    }
+  ]
 }
