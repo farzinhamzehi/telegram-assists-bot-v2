@@ -100,8 +100,180 @@
       "sha256": "b4d30b0d7e0887719fa79f10c9773688f1fd712286e87784960e8446ecec37e2",
       "message_id": 376,
       "published_at": "2026-12-23T18:36:22.552354+00:00"
+    },
+    {
+      "slug": "2026-12-23_kubernetes-v1-38-release",
+      "title": "Kubernetes v1.38 ('The Lotus of the Heart') Releases with GA Pod-Level Resources & In-Place Resize",
+      "pillar": "Software Development & Programming",
+      "audience": "Intermediate",
+      "sources": [
+        "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+        "https://kubernetes.io/releases/"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-23_kubernetes-v1-38-release.jpg"
+      ],
+      "sha256": "6d51141f8b0eb6180cb9b57dfe564c7876eb91c51520dfffbf052715364d69ad",
+      "message_id": 377,
+      "published_at": "2026-12-23T20:36:43.385642+00:00"
+    },
+    {
+      "slug": "2026-12-23_ftc-doj-reverse-acquihire-statement",
+      "title": "FTC and DOJ Issue Joint Policy Statement Requiring Antitrust Review for Big Tech 'Reverse Acquihires'",
+      "pillar": "Technology Companies & Industry",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+        "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-23_ftc-doj-reverse-acquihire-statement.jpg"
+      ],
+      "sha256": "f61bc9a6b6bc59e5a893f7ea40e74270f1f488091ef8c3d788caa0187797d102",
+      "message_id": 378,
+      "published_at": "2026-12-23T22:36:05.123681+00:00"
+    },
+    {
+      "slug": "2026-12-24_spacex-starship-flight-16-double-catch",
+      "title": "SpaceX Achieves First-Ever 'Double Catch' of Both Booster and Starship Upper Stage on Flight 16",
+      "pillar": "Science & Emerging Tech",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.spacex.com/launches/starship-flight-16",
+        "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+        "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+        "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_spacex-starship-flight-16-double-catch.jpg"
+      ],
+      "sha256": "294b9bdf1311d39c461212aba58bae995353565433dd324e74d48e852ba5f396",
+      "message_id": 379,
+      "published_at": "2026-12-24T00:36:26.024627+00:00"
+    },
+    {
+      "slug": "2026-12-24_chrome-ecdsa-p256-deprecation",
+      "title": "Google Chrome to Stop Trusting ECDSA P-256 CA Keys in Chrome Root Store on March 15, 2027",
+      "pillar": "Internet & Digital Industry",
+      "audience": "Intermediate",
+      "sources": [
+        "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+        "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_chrome-ecdsa-p256-deprecation.png"
+      ],
+      "sha256": "ef6d92d575fbb6e807c61bf4f28c1e56f2e862c7d701053aa1640f34badf9fb2",
+      "message_id": 380,
+      "published_at": "2026-12-24T02:36:45.897934+00:00"
+    },
+    {
+      "slug": "2026-12-24_openai-gpt-6-2-cyber-daybreak-red",
+      "title": "OpenAI Releases GPT-6.2 Cyber and Daybreak Red Trusted Access Program",
+      "pillar": "Artificial Intelligence",
+      "audience": "Advanced",
+      "sources": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_openai-gpt-6-2-cyber-daybreak-red.jpg"
+      ],
+      "sha256": "50483d36675885d2635f9cf3a7840daf0c45e3b751d244aea2a1a9b25a26c521",
+      "message_id": 381,
+      "published_at": "2026-12-24T04:35:52.947453+00:00"
+    },
+    {
+      "slug": "2026-12-24_github-trending-morluto-rea",
+      "title": "morluto/rea: Reverse Engineer Anything Hits 509K+ GitHub Stars",
+      "pillar": "Software Development & Programming",
+      "audience": "Intermediate",
+      "sources": [
+        "https://github.com/morluto/rea"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_morluto-rea.png"
+      ],
+      "sha256": "e6c694481f425eab74cdf684216916faa53b04f3b765977a6362c35f1e082d03",
+      "message_id": 382,
+      "published_at": "2026-12-24T06:17:16.662225+00:00"
+    },
+    {
+      "slug": "2026-12-24_apple-micron-us-lpddr5x-deal",
+      "title": "Apple and Micron Announce $8.5B Deal for First U.S.-Made LPDDR5X Memory",
+      "pillar": "Hardware & Computing",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+        "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_apple-micron-us-lpddr5x-deal.jpg"
+      ],
+      "sha256": "fad4450f5a7dd823c9c0ecaaa4291a63e6e603538feb55eb5a9c1550e1d664d2",
+      "message_id": 383,
+      "published_at": "2026-12-24T07:56:18.991743+00:00"
+    },
+    {
+      "slug": "2026-12-24_github-avoid-ai-writing-skill",
+      "title": "conorbronsdon/avoid-ai-writing: Agent Skill to Remove AI Writing Patterns",
+      "pillar": "Artificial Intelligence",
+      "audience": "Intermediate",
+      "sources": [
+        "https://github.com/conorbronsdon/avoid-ai-writing"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_avoid-ai-writing.png"
+      ],
+      "sha256": "08fdef022ea932dec4ee53d3803d6067a70d6aef3bd79137b57efec4ef849a3e",
+      "message_id": 384,
+      "published_at": "2026-12-24T08:05:54.893384+00:00"
     }
   ],
   "rejected": [],
-  "errors": []
+  "errors": [
+    {
+      "at": "2026-12-23T20:35:20.602715+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-23_kubernetes-v1-38-release",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-23T20:35:32.966256+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-23_kubernetes-v1-38-release",
+      "detail": "Media required: config/autonomous_config.json requires at least one verified image/media file in media_paths."
+    },
+    {
+      "at": "2026-12-24T02:36:19.220832+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-24_chrome-ecdsa-p256-deprecation",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T02:36:32.973838+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-24_chrome-ecdsa-p256-deprecation",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T08:04:58.086090+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-24_github-avoid-ai-writing-skill",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T08:05:15.070464+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-24_github-avoid-ai-writing-skill",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T08:05:27.705550+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-24_github-avoid-ai-writing-skill",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    }
+  ]
 }

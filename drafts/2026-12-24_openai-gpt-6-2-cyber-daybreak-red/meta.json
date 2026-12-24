@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-24_openai-gpt-6-2-cyber-daybreak-red",
+  "title": "OpenAI Releases GPT-6.2 Cyber and Daybreak Red Trusted Access Program",
+  "pillar": "Artificial Intelligence",
+  "audience": "Advanced",
+  "format": "06-technology-news",
+  "credibility_status": "Confirmed",
+  "original_publication_date": "2026-12-21",
+  "event_date": "2026-12-21",
+  "sources": [
+    "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/"
+  ],
+  "media_paths": [
+    "media/generated/2026-12-24_openai-gpt-6-2-cyber-daybreak-red.jpg"
+  ],
+  "parse_mode": "HTML"
+}

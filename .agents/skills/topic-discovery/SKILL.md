@@ -19,6 +19,7 @@ Run focused `search_web` queries across multiple reliable source types (never re
 - **Hardware & Computing:** NVIDIA, AMD, Intel, Apple Silicon, AI chips, data centers, robotics.
 - **Cybersecurity & Privacy:** Major incidents, critical CVEs/patches, breaches, security research.
 - **Science & Internet Industry:** Quantum, space, biotech+AI, browsers, search, major platform shifts.
+- **Trending / Most-Starred GitHub Repositories:** Actively check GitHub Trending / high-velocity starred open-source repos (via live GitHub API or `trendshift.io` / `star-history.com`), verify live star counts and active maintenance, and cover standout projects with crisp short posts.
 
 ## 2. Candidate Record Schema (All 13 Fields Required)
 Record discovered candidates in `research/topic_candidates.json` with:

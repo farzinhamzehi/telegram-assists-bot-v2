@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-24_spacex-starship-flight-16-double-catch",
+  "title": "SpaceX Achieves First-Ever 'Double Catch' of Both Booster and Starship Upper Stage on Flight 16",
+  "pillar": "Science & Emerging Tech",
+  "audience": "General technology audience",
+  "format": "06-technology-news",
+  "credibility_status": "Confirmed",
+  "original_publication_date": "2026-12-22",
+  "event_date": "2026-12-21/2026-12-22",
+  "sources": [
+    "https://www.spacex.com/launches/starship-flight-16",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+    "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+    "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/"
+  ],
+  "media_paths": [
+    "media/generated/2026-12-24_spacex-starship-flight-16-double-catch.jpg"
+  ],
+  "parse_mode": "HTML"
+}

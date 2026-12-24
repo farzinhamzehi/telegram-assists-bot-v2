@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-23T18:33:46.743612+00:00",
-  "last_run_completed_at": "2026-12-23T18:36:22.556999+00:00",
-  "last_publish_at": "2026-12-23T18:36:22.556999+00:00",
-  "last_published_slug": "2026-12-23_anthropic-claude-5-6",
-  "last_message_id": 376,
-  "next_due_at": "2026-12-23T20:36:22.556999+00:00",
+  "last_run_started_at": "2026-12-24T07:53:07.114922+00:00",
+  "last_run_completed_at": "2026-12-24T08:05:54.896350+00:00",
+  "last_publish_at": "2026-12-24T08:05:54.896350+00:00",
+  "last_published_slug": "2026-12-24_github-avoid-ai-writing-skill",
+  "last_message_id": 384,
+  "next_due_at": "2026-12-24T09:05:54.896350+00:00",
   "in_progress": null,
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 3,
-    "published": 3,
+    "runs": 9,
+    "published": 11,
     "failed": 0,
     "skipped_cooldown": 0,
     "duplicates_blocked": 0,
-    "quality_failures": 0
+    "quality_failures": 7
   },
   "recent_runs": [
     {
@@ -38,6 +38,111 @@
       "slug": "2026-12-23_anthropic-claude-5-6",
       "message_id": 376,
       "detail": "Published via sendMessage"
+    },
+    {
+      "at": "2026-12-23T20:35:20.603512+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-23_kubernetes-v1-38-release",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-23T20:35:33.578409+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-23_kubernetes-v1-38-release",
+      "message_id": null,
+      "detail": "Media required: config/autonomous_config.json requires at least one verified image/media file in media_paths."
+    },
+    {
+      "at": "2026-12-23T20:36:43.390078+00:00",
+      "status": "published",
+      "slug": "2026-12-23_kubernetes-v1-38-release",
+      "message_id": 377,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-23T22:36:05.128642+00:00",
+      "status": "published",
+      "slug": "2026-12-23_ftc-doj-reverse-acquihire-statement",
+      "message_id": 378,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-24T00:36:26.028203+00:00",
+      "status": "published",
+      "slug": "2026-12-24_spacex-starship-flight-16-double-catch",
+      "message_id": 379,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-24T02:36:19.221626+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-24_chrome-ecdsa-p256-deprecation",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T02:36:32.974759+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-24_chrome-ecdsa-p256-deprecation",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T02:36:45.900906+00:00",
+      "status": "published",
+      "slug": "2026-12-24_chrome-ecdsa-p256-deprecation",
+      "message_id": 380,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-24T04:35:52.950567+00:00",
+      "status": "published",
+      "slug": "2026-12-24_openai-gpt-6-2-cyber-daybreak-red",
+      "message_id": 381,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-24T06:17:16.665131+00:00",
+      "status": "published",
+      "slug": "2026-12-24_github-trending-morluto-rea",
+      "message_id": 382,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-24T07:56:18.996857+00:00",
+      "status": "published",
+      "slug": "2026-12-24_apple-micron-us-lpddr5x-deal",
+      "message_id": 383,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-24T08:04:58.087319+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-24_github-avoid-ai-writing-skill",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T08:05:15.071424+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-24_github-avoid-ai-writing-skill",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T08:05:27.706592+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-24_github-avoid-ai-writing-skill",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T08:05:54.896350+00:00",
+      "status": "published",
+      "slug": "2026-12-24_github-avoid-ai-writing-skill",
+      "message_id": 384,
+      "detail": "Published via sendPhoto"
     }
   ]
 }

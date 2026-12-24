@@ -1,73 +1,39 @@
 [
   {
-    "topic_title": "Anthropic Launches Claude 5.6 (Opus 5.6 & Sonnet 5.6) with 3D Build Artifacts",
-    "category": "Artificial Intelligence",
-    "discovery_date": "2026-12-23",
-    "original_publication_date": "2026-12-21",
-    "source_links": [
-      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "https://www.anthropic.com/claude/opus",
-      "https://www.anthropic.com/claude/sonnet"
-    ],
-    "short_explanation": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 with 1M context, flat token pricing, major spatial/CAD benchmark leaps, and native Claude 3D Builds artifacts.",
-    "why_it_matters": "Marks a major shift from 2D text/code generation into interactive spatial reasoning, 3D/CAD prototyping, and long-running autonomous engineering agents at unchanged prices.",
-    "importance_score": 9.5,
-    "recency_score": 9.2,
-    "credibility_status": "Confirmed",
-    "recommended_format": "06-technology-news",
-    "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Explain what changed in Claude 5.6 (Opus & Sonnet), the BenchCAD leap and 3D Builds artifacts, unchanged API pricing, and why spatial intelligence matters."
-  },
-  {
-    "topic_title": "OpenAI Launches Voyager Program and Unreleased Frontier Model GPT-Ada",
-    "category": "Artificial Intelligence",
-    "discovery_date": "2026-12-23",
-    "original_publication_date": "2026-12-21",
-    "source_links": [
-      "https://openai.com/"
-    ],
-    "short_explanation": "OpenAI unveiled Voyager, an invitation-only early-access program for unreleased frontier models starting with GPT-Ada.",
-    "why_it_matters": "Signals a new tiered enterprise release model where frontier capabilities are offered to vetted organizations before general availability.",
-    "importance_score": 9.3,
-    "recency_score": 9.2,
-    "credibility_status": "Confirmed",
-    "recommended_format": "06-technology-news",
-    "target_audience": "Advanced",
-    "suggested_editorial_angle": "Cover Voyager and GPT-Ada's technical capabilities alongside implications of restricted frontier access."
-  },
-  {
-    "topic_title": "Kubernetes v1.38 ('The Lotus of the Heart') Releases with GA Pod-Level Resources",
-    "category": "Software Development & Programming",
-    "discovery_date": "2026-12-23",
+    "topic_title": "Apple and Micron Announce $8.5B Deal for First U.S.-Made LPDDR5X Memory",
+    "category": "Hardware & Computing",
+    "discovery_date": "2026-12-24",
     "original_publication_date": "2026-12-16",
     "source_links": [
-      "https://kubernetes.io/blog/"
+      "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
     ],
-    "short_explanation": "Kubernetes v1.38 shipped with 69 enhancements including GA pod-level resources, in-place resize, DRA improvements, and stable WebSocket kubectl streaming.",
-    "why_it_matters": "Substantially improves multi-container resource efficiency and GPU slicing in production clusters.",
-    "importance_score": 8.5,
-    "recency_score": 7.5,
+    "short_explanation": "Apple commits ~$8.5B to buy custom 1-alpha LPDDR5X DRAM manufactured by Micron in Manassas, Virginia, for Apple's in-house 5G cellular modems starting in 2028.",
+    "why_it_matters": "First domestic production of LPDDR5X in the U.S. and a major vertical integration step for Apple's custom 5G modem supply chain.",
+    "importance_score": 9,
+    "recency_score": 7,
     "credibility_status": "Confirmed",
-    "recommended_format": "06-technology-news",
-    "target_audience": "Intermediate",
-    "suggested_editorial_angle": "Summarize the key GA features operators should care about before upgrading."
+    "recommended_format": "News Analysis",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "What this $8.5B deal means for Apple's in-house 5G modems and U.S. semiconductor supply chain."
   },
   {
-    "topic_title": "Chrome & Windows Set P-256 CA Distrust Deadlines; Cloudflare Reissues 100M+ Certificates",
-    "category": "Internet & Digital Industry",
-    "discovery_date": "2026-12-23",
-    "original_publication_date": "2026-12-11",
+    "topic_title": "Quantinuum Demonstrates Real-Time GPU Quantum Error Decoding on Helios with NVIDIA",
+    "category": "Science & Emerging Tech",
+    "discovery_date": "2026-12-24",
+    "original_publication_date": "2026-12-02",
     "source_links": [
-      "https://www.cloudflare.com/",
-      "https://blog.google/"
+      "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+      "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
+      "https://arxiv.org/html/2612.02257v1"
     ],
-    "short_explanation": "Following NIST advisories, Chrome and Windows set early-2027 deadlines to distrust P-256 CA chains, triggering Cloudflare to reissue over 100M TLS certificates.",
-    "why_it_matters": "Affects roughly a quarter of unexpired publicly trusted TLS certificates worldwide.",
-    "importance_score": 9.0,
-    "recency_score": 7.0,
+    "short_explanation": "Quantinuum couples its 98-qubit Helios processor with NVIDIA Grace Hopper via NVQLink for real-time BP+OSD quantum error correction.",
+    "why_it_matters": "Marks a key hybrid quantum-classical milestone toward scalable fault-tolerant quantum computers.",
+    "importance_score": 9,
+    "recency_score": 5,
     "credibility_status": "Confirmed",
-    "recommended_format": "06-technology-news",
-    "target_audience": "Intermediate",
-    "suggested_editorial_angle": "Explain the deadline, what it impacts (CA chains vs leaf keys), and what site owners need to check."
+    "recommended_format": "News Analysis",
+    "target_audience": "Advanced",
+    "suggested_editorial_angle": "How real-time GPU decoding helps break the latency bottleneck in quantum error correction."
   }
 ]

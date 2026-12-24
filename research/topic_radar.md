@@ -1,43 +1,25 @@
 # CodeHub Topic Radar (`research/topic_radar.md`)
 
-- **Eligible Ranked Stories:** 4
+- **Eligible Ranked Stories:** 2
 - **Filtered / Held Back (Low-Value or Unverified):** 0
 - **Duplicates Merged:** 0
 
 ## Ranked Editorial Candidates
 
-### 1. Anthropic Launches Claude 5.6 (Opus 5.6 & Sonnet 5.6) with 3D Build Artifacts (Priority: 8.73/5.0)
-- **Category:** Artificial Intelligence | **Target Audience:** `General technology audience` | **Format:** 06-technology-news
-- **Dates:** Published `2026-12-21` | Discovered `2026-12-23`
-- **Scores:** Importance `9.5/5`, Recency `9.2/5`, Credibility `Confirmed`
-- **Summary:** Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 with 1M context, flat token pricing, major spatial/CAD benchmark leaps, and native Claude 3D Builds artifacts.
-- **Why It Matters:** Marks a major shift from 2D text/code generation into interactive spatial reasoning, 3D/CAD prototyping, and long-running autonomous engineering agents at unchanged prices.
-- **Editorial Angle:** Explain what changed in Claude 5.6 (Opus & Sonnet), the BenchCAD leap and 3D Builds artifacts, unchanged API pricing, and why spatial intelligence matters.
-- **Sources:** https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6, https://www.anthropic.com/claude/opus, https://www.anthropic.com/claude/sonnet
+### 1. Apple and Micron Announce $8.5B Deal for First U.S.-Made LPDDR5X Memory (Priority: 7.8/5.0)
+- **Category:** Hardware & Computing | **Target Audience:** `General technology audience` | **Format:** News Analysis
+- **Dates:** Published `2026-12-16` | Discovered `2026-12-24`
+- **Scores:** Importance `9/5`, Recency `7/5`, Credibility `Confirmed`
+- **Summary:** Apple commits ~$8.5B to buy custom 1-alpha LPDDR5X DRAM manufactured by Micron in Manassas, Virginia, for Apple's in-house 5G cellular modems starting in 2028.
+- **Why It Matters:** First domestic production of LPDDR5X in the U.S. and a major vertical integration step for Apple's custom 5G modem supply chain.
+- **Editorial Angle:** What this $8.5B deal means for Apple's in-house 5G modems and U.S. semiconductor supply chain.
+- **Sources:** https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/, https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal
 
-### 2. OpenAI Launches Voyager Program and Unreleased Frontier Model GPT-Ada (Priority: 8.62/5.0)
-- **Category:** Artificial Intelligence | **Target Audience:** `Advanced` | **Format:** 06-technology-news
-- **Dates:** Published `2026-12-21` | Discovered `2026-12-23`
-- **Scores:** Importance `9.3/5`, Recency `9.2/5`, Credibility `Confirmed`
-- **Summary:** OpenAI unveiled Voyager, an invitation-only early-access program for unreleased frontier models starting with GPT-Ada.
-- **Why It Matters:** Signals a new tiered enterprise release model where frontier capabilities are offered to vetted organizations before general availability.
-- **Editorial Angle:** Cover Voyager and GPT-Ada's technical capabilities alongside implications of restricted frontier access.
-- **Sources:** https://openai.com/
-
-### 3. Chrome & Windows Set P-256 CA Distrust Deadlines; Cloudflare Reissues 100M+ Certificates (Priority: 7.8/5.0)
-- **Category:** Internet & Digital Industry | **Target Audience:** `Intermediate` | **Format:** 06-technology-news
-- **Dates:** Published `2026-12-11` | Discovered `2026-12-23`
-- **Scores:** Importance `9.0/5`, Recency `7.0/5`, Credibility `Confirmed`
-- **Summary:** Following NIST advisories, Chrome and Windows set early-2027 deadlines to distrust P-256 CA chains, triggering Cloudflare to reissue over 100M TLS certificates.
-- **Why It Matters:** Affects roughly a quarter of unexpired publicly trusted TLS certificates worldwide.
-- **Editorial Angle:** Explain the deadline, what it impacts (CA chains vs leaf keys), and what site owners need to check.
-- **Sources:** https://www.cloudflare.com/, https://blog.google/
-
-### 4. Kubernetes v1.38 ('The Lotus of the Heart') Releases with GA Pod-Level Resources (Priority: 7.68/5.0)
-- **Category:** Software Development & Programming | **Target Audience:** `Intermediate` | **Format:** 06-technology-news
-- **Dates:** Published `2026-12-16` | Discovered `2026-12-23`
-- **Scores:** Importance `8.5/5`, Recency `7.5/5`, Credibility `Confirmed`
-- **Summary:** Kubernetes v1.38 shipped with 69 enhancements including GA pod-level resources, in-place resize, DRA improvements, and stable WebSocket kubectl streaming.
-- **Why It Matters:** Substantially improves multi-container resource efficiency and GPU slicing in production clusters.
-- **Editorial Angle:** Summarize the key GA features operators should care about before upgrading.
-- **Sources:** https://kubernetes.io/blog/
+### 2. Quantinuum Demonstrates Real-Time GPU Quantum Error Decoding on Helios with NVIDIA (Priority: 7.2/5.0)
+- **Category:** Science & Emerging Tech | **Target Audience:** `Advanced` | **Format:** News Analysis
+- **Dates:** Published `2026-12-02` | Discovered `2026-12-24`
+- **Scores:** Importance `9/5`, Recency `5/5`, Credibility `Confirmed`
+- **Summary:** Quantinuum couples its 98-qubit Helios processor with NVIDIA Grace Hopper via NVQLink for real-time BP+OSD quantum error correction.
+- **Why It Matters:** Marks a key hybrid quantum-classical milestone toward scalable fault-tolerant quantum computers.
+- **Editorial Angle:** How real-time GPU decoding helps break the latency bottleneck in quantum error correction.
+- **Sources:** https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding, https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/, https://arxiv.org/html/2612.02257v1
