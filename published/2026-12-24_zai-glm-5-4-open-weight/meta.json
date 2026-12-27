@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-24_zai-glm-5-4-open-weight",
+  "title": "Z.ai Releases GLM-5.4 Open-Weight 754B Loop Transformer with 1M Context",
+  "pillar": "Artificial Intelligence",
+  "content_type": "news_explainer",
+  "template": "templates/06-technology-news.md",
+  "target_audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-23",
+  "publication_date": "2026-12-23",
+  "sources": [
+    "https://z.ai/blog/glm-5.4",
+    "https://huggingface.co/zai-org/GLM-5.4",
+    "https://docs.z.ai/guides/llm/glm-5.4"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-24_zai-glm-5-4-open-weight.jpg"
+  ],
+  "parse_mode": "HTML"
+}

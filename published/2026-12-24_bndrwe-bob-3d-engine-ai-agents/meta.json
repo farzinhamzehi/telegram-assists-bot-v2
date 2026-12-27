@@ -1,0 +1,30 @@
+{
+  "slug": "2026-12-24_bndrwe-bob-3d-engine-ai-agents",
+  "title": "موتور سه‌بعدی ۱.۲۵ مگابایتی مخصوص ایجنت‌های هوش مصنوعی (Bndrwe/bob v1.3)",
+  "topic_category": "Software Development",
+  "domain": "Software Development",
+  "primary_audience": "Intermediate",
+  "content_type": "News Brief",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-24",
+  "publication_date": "2026-12-24",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-24_bndrwe-bob-3d-engine-ai-agents.jpg"
+  ],
+  "source_urls": [
+    "https://github.com/Bndrwe/bob",
+    "https://github.com/Bndrwe/bob/releases/tag/v1.3"
+  ],
+  "sources": [
+    "https://github.com/Bndrwe/bob",
+    "https://github.com/Bndrwe/bob/releases/tag/v1.3"
+  ],
+  "hashtags": [
+    "#ابزار_توسعه",
+    "#ایجنت_هوش_مصنوعی",
+    "#متن_باز",
+    "#گیت‌هاب"
+  ],
+  "language": "fa"
+}

@@ -1,36 +1,372 @@
 {
   "schema_version": 1,
-  "last_run_started_at": null,
-  "last_run_completed_at": "2026-12-25T19:33:12.024445+00:00",
-  "last_publish_at": "2026-12-25T19:33:12.024445+00:00",
-  "last_published_slug": "rattlecraft-photoshop-rattle",
-  "last_message_id": 419,
-  "next_due_at": "2026-12-25T21:33:12.024445+00:00",
-  "in_progress": null,
+  "last_run_started_at": "2026-12-27T14:58:22.796519+00:00",
+  "last_run_completed_at": "2026-12-27T15:01:04.976892+00:00",
+  "last_publish_at": "2026-12-27T15:01:04.976892+00:00",
+  "last_published_slug": "2026-12-27_fermion-neutrino-2-compression",
+  "last_message_id": 461,
+  "next_due_at": "2026-12-27T16:01:04.976892+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 0,
-    "published": 1,
+    "runs": 86,
+    "published": 87,
     "failed": 0,
     "skipped_cooldown": 0,
-    "duplicates_blocked": 0,
-    "quality_failures": 1
+    "duplicates_blocked": 4,
+    "quality_failures": 20
   },
   "recent_runs": [
     {
-      "at": "2026-12-25T19:32:57.782319+00:00",
+      "at": "2026-12-25T21:59:33.989299+00:00",
       "status": "quality_failed",
-      "slug": "rattlecraft-photoshop-rattle",
+      "slug": "2026-12-25_sam-altman-federal-ai-agency",
       "message_id": null,
-      "detail": "Autonomous publish blocked: review.md does not explicitly record Status: PASS."
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
     },
     {
-      "at": "2026-12-25T19:33:12.024445+00:00",
+      "at": "2026-12-25T21:59:48.673451+00:00",
       "status": "published",
-      "slug": "rattlecraft-photoshop-rattle",
-      "message_id": 419,
+      "slug": "2026-12-25_sam-altman-federal-ai-agency",
+      "message_id": 422,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-25T22:59:36.338193+00:00",
+      "status": "published",
+      "slug": "2026-12-25_artex-ai-agents-us-gov",
+      "message_id": 423,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-25T23:58:55.618527+00:00",
+      "status": "published",
+      "slug": "2026-12-25_ruby-4-1-0-christmas-release",
+      "message_id": 424,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T00:59:05.642143+00:00",
+      "status": "published",
+      "slug": "2026-12-26_nature-ai-hallucinated-citations",
+      "message_id": 425,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T02:00:01.097655+00:00",
+      "status": "published",
+      "slug": "2026-12-26_spacex-250b-nvidia-order",
+      "message_id": 426,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T02:59:43.099488+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-26_spip-cve-2026-111796-xss",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-26T02:59:55.439545+00:00",
+      "status": "published",
+      "slug": "2026-12-26_spip-cve-2026-111796-xss",
+      "message_id": 427,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T03:59:47.207631+00:00",
+      "status": "published",
+      "slug": "2026-12-26_azakhary-humanoit-3d-editor",
+      "message_id": 428,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T04:59:30.524066+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-26_us-export-controls-cloud-ai-chips",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-26T04:59:38.670793+00:00",
+      "status": "published",
+      "slug": "2026-12-26_us-export-controls-cloud-ai-chips",
+      "message_id": 429,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T06:00:21.314203+00:00",
+      "status": "published",
+      "slug": "2026-12-26_palo-alto-terra-security-acquisition",
+      "message_id": 430,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T07:00:18.266954+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-26_anthropic-oss-scanner-results",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-26T07:00:26.155799+00:00",
+      "status": "published",
+      "slug": "2026-12-26_anthropic-oss-scanner-results",
+      "message_id": 431,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T08:01:32.063826+00:00",
+      "status": "published",
+      "slug": "2026-12-26_mit-google-quantum-ai-lab",
+      "message_id": 432,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T08:59:27.783307+00:00",
+      "status": "published",
+      "slug": "2026-12-26_yetone-alma-agent-harness",
+      "message_id": 433,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T10:00:08.230249+00:00",
+      "status": "published",
+      "slug": "2026-12-26_nvidia-nano-code2video",
+      "message_id": 434,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T10:59:47.736676+00:00",
+      "status": "published",
+      "slug": "2026-12-26_sk-hynix-10b-ai-fund",
+      "message_id": 435,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T12:00:18.725274+00:00",
+      "status": "published",
+      "slug": "2026-12-26_nodejs-cve-2026-143945",
+      "message_id": 436,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T13:01:44.534049+00:00",
+      "status": "published",
+      "slug": "2026-12-26_eff-just-the-links",
+      "message_id": 437,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T14:00:54.149422+00:00",
+      "status": "published",
+      "slug": "2026-12-26_yougov-transatlantic-ai-distrust-poll",
+      "message_id": 438,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T16:00:02.362322+00:00",
+      "status": "published",
+      "slug": "2026-12-26_fursonek-smooth-rust-win11",
+      "message_id": 439,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T17:00:19.950557+00:00",
+      "status": "published",
+      "slug": "2026-12-26_python-3-16-alpha3-pep-824",
+      "message_id": 440,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T18:01:51.004380+00:00",
+      "status": "published",
+      "slug": "2026-12-26_neel-nanda-leaves-deepmind-metr",
+      "message_id": 441,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T19:00:08.249432+00:00",
+      "status": "duplicate_blocked",
+      "slug": "2026-12-26_trellix-hx-cve-2026-13403",
+      "message_id": null,
+      "detail": "Duplicate canonical source URL already published in 2026-12-24_apple-zero-day-cve-2026-145459: cve.org/CVERecord"
+    },
+    {
+      "at": "2026-12-26T19:00:25.720762+00:00",
+      "status": "published",
+      "slug": "2026-12-26_trellix-hx-cve-2026-13403",
+      "message_id": 442,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T21:01:12.685829+00:00",
+      "status": "duplicate_blocked",
+      "slug": "2026-12-26_science-ai-medical-pushback",
+      "message_id": null,
+      "detail": "High title similarity (0.57) with published post 2026-12-24_ai-chatbots-abandon-medical-advice: AI Chatbots Abandon Safe Medical Advice Under Patient Pushback"
+    },
+    {
+      "at": "2026-12-26T21:02:08.836078+00:00",
+      "status": "published",
+      "slug": "2026-12-26_bloodshot-code-first-film-studio",
+      "message_id": 443,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T21:59:58.500779+00:00",
+      "status": "published",
+      "slug": "2026-12-26_cognition-devin-ios-ipados",
+      "message_id": 444,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-26T23:00:21.606296+00:00",
+      "status": "published",
+      "slug": "2026-12-26_cloudflare-infire-rust-inference",
+      "message_id": 445,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T00:00:15.108483+00:00",
+      "status": "published",
+      "slug": "2026-12-26_renesas-atom-humanoid-chips",
+      "message_id": 446,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T01:01:03.375432+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-27_anthropic-nasdaq-100",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-27T01:01:14.757214+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-27_anthropic-nasdaq-100",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-27T01:01:26.985501+00:00",
+      "status": "published",
+      "slug": "2026-12-27_anthropic-nasdaq-100",
+      "message_id": 447,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T02:01:07.264448+00:00",
+      "status": "published",
+      "slug": "2026-12-27_mit-quantum-cantilever",
+      "message_id": 448,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T03:00:50.177028+00:00",
+      "status": "published",
+      "slug": "2026-12-27_barracuda-esg-cve-2026-151754",
+      "message_id": 449,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T04:00:50.576053+00:00",
+      "status": "published",
+      "slug": "2026-12-27_sk-hynix-hbm4e-mass-production",
+      "message_id": 450,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T05:00:48.404923+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-27_epoch-ai-laptop-open-models-lag",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-27T05:01:04.900087+00:00",
+      "status": "published",
+      "slug": "2026-12-27_epoch-ai-laptop-open-models-lag",
+      "message_id": 451,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T06:01:07.626978+00:00",
+      "status": "published",
+      "slug": "2026-12-27_weavon-v0-3-3-rust-pandoc",
+      "message_id": 452,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T07:00:19.553917+00:00",
+      "status": "published",
+      "slug": "2026-12-27_rozz-games-ai-clone-indie-debate",
+      "message_id": 453,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T08:02:13.792569+00:00",
+      "status": "published",
+      "slug": "2026-12-27_tiann-idroid-ios-on-android",
+      "message_id": 454,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T09:02:28.419870+00:00",
+      "status": "published",
+      "slug": "2026-12-27_coinbase-deposit-bug-theft",
+      "message_id": 455,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T10:00:17.118644+00:00",
+      "status": "published",
+      "slug": "2026-12-27_big-tech-data-center-community-managers",
+      "message_id": 456,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T11:01:01.570546+00:00",
+      "status": "published",
+      "slug": "2026-12-27_springer-nature-cyberattack-outage",
+      "message_id": 457,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T12:00:50.982422+00:00",
+      "status": "published",
+      "slug": "2026-12-27_skyfall-local-macos-agent",
+      "message_id": 458,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T13:02:24.004705+00:00",
+      "status": "quality_failed",
+      "slug": "2026-12-27_blood-browser-mcp",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-27T13:02:42.020226+00:00",
+      "status": "published",
+      "slug": "2026-12-27_blood-browser-mcp",
+      "message_id": 459,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T14:01:17.669906+00:00",
+      "status": "published",
+      "slug": "2026-12-27_nsa-cisa-post-quantum-advisory",
+      "message_id": 460,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T15:01:04.976892+00:00",
+      "status": "published",
+      "slug": "2026-12-27_fermion-neutrino-2-compression",
+      "message_id": 461,
       "detail": "Published via sendPhoto"
     }
-  ]
+  ],
+  "in_progress": null
 }

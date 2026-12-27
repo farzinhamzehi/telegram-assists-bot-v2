@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-23_ftc-doj-reverse-acquihire-statement",
+  "title": "FTC and DOJ Issue Joint Policy Statement Requiring Antitrust Review for Big Tech 'Reverse Acquihires'",
+  "pillar": "Technology Companies & Industry",
+  "audience": "General technology audience",
+  "format": "06-technology-news",
+  "credibility_status": "Confirmed",
+  "original_publication_date": "2026-12-17",
+  "event_date": "2026-12-17",
+  "sources": [
+    "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf"
+  ],
+  "media_paths": [
+    "media/generated/2026-12-23_ftc-doj-reverse-acquihire-statement.jpg"
+  ],
+  "parse_mode": "HTML"
+}

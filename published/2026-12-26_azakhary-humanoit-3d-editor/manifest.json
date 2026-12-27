@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_azakhary-humanoit-3d-editor",
+  "title": "azakhary/humanoit: Open-Source 3D Character Editor with MCP Server Hits 7.8K GitHub Stars",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 691,
+  "media_paths": [
+    "media/generated/humanoit-banner.webp"
+  ],
+  "sha256": "434191f7b036a85df82905a83f091ac188ea5e4f329a07626b8fc777bf30efd8",
+  "prepared_at": "2026-12-26T03:59:47.203035+00:00",
+  "mode": "autonomous"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-23_kubernetes-v1-38-release",
+  "title": "Kubernetes v1.38 ('The Lotus of the Heart') Releases with GA Pod-Level Resources & In-Place Resize",
+  "pillar": "Software Development & Programming",
+  "audience": "Intermediate",
+  "format": "06-technology-news",
+  "credibility_status": "Confirmed",
+  "original_publication_date": "2026-12-16",
+  "event_date": "2026-12-16",
+  "sources": [
+    "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+    "https://kubernetes.io/releases/"
+  ],
+  "media_paths": [
+    "media/generated/2026-12-23_kubernetes-v1-38-release.jpg"
+  ],
+  "parse_mode": "HTML"
+}

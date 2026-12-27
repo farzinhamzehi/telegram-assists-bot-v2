@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-25_metr-anthropic-safety-audit",
+  "title": "ممیزی مستقل METR در شرکت Anthropic: عبور ۸۵ درصد حمله‌های شبیه‌سازی‌شده از فیلترهای خودکار",
+  "category": "Artificial Intelligence",
+  "template": "06-technology-news.md",
+  "target_audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-22",
+  "original_publication_date": "2026-12-22",
+  "discovery_date": "2026-12-25",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "drafts/2026-12-25_metr-anthropic-safety-audit/cover.png"
+  ],
+  "source_links": [
+    "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+  ],
+  "tags": [
+    "هوش_مصنوعی",
+    "ایمنی_هوش_مصنوعی",
+    "ایجنت_هوشمند"
+  ]
+}

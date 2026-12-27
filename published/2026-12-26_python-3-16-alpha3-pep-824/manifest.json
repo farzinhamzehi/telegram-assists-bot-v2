@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_python-3-16-alpha3-pep-824",
+  "title": "Python 3.16.0a3 lands PEP 824 None-coalescing operator ??",
+  "pillar": "",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 603,
+  "media_paths": [
+    "media/generated/2026-12-26_python-3-16-alpha3-pep-824.png"
+  ],
+  "sha256": "e150ebdcac9d143f4ba8e457c52ccdc63ea7e36d6cf5fc54b68ecd94b3dd78e7",
+  "prepared_at": "2026-12-26T17:00:19.945874+00:00",
+  "mode": "autonomous"
+}

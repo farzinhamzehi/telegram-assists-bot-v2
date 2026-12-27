@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-27_skyfall-local-macos-agent",
+  "title": "Skyfall: Local-first macOS computer-use agent powered by Gemma 4 E2B and Apple Core AI",
+  "pillar": "",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 624,
+  "media_paths": [
+    "drafts/2026-12-27_skyfall-local-macos-agent/media.jpg"
+  ],
+  "sha256": "b770ba1abff433df01e90166e4968d237ab576e75c8115d62932dcad1e966c6b",
+  "prepared_at": "2026-12-27T12:00:50.970048+00:00",
+  "mode": "autonomous"
+}

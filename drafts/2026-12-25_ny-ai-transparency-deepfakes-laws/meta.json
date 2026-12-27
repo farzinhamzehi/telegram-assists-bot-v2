@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-25_ny-ai-transparency-deepfakes-laws",
+  "title": "New York Signs AI Training Data Transparency & Stop Deepfakes Acts",
+  "category": "Internet & Digital Industry",
+  "content_type": "News + Explainer",
+  "target_audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-19",
+  "publication_date": "2026-12-25",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "drafts/2026-12-25_ny-ai-transparency-deepfakes-laws/visual.jpg"
+  ],
+  "source_urls": [
+    "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency",
+    "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A06578&term=&Summary=Y&Memo=Y&Text=Y",
+    "https://assembly.state.ny.us/leg/?default_fld=&bn=S6954&term=2025&Text=Y"
+  ],
+  "research_file": "research/2026-12-25_ny-ai-transparency-deepfakes-laws.md"
+}

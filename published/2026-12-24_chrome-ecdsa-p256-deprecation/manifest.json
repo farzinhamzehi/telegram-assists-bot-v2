@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-24_chrome-ecdsa-p256-deprecation",
+  "title": "Google Chrome to Stop Trusting ECDSA P-256 CA Keys in Chrome Root Store on March 15, 2027",
+  "pillar": "Internet & Digital Industry",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 661,
+  "media_paths": [
+    "media/generated/2026-12-24_chrome-ecdsa-p256-deprecation.png"
+  ],
+  "sha256": "ef6d92d575fbb6e807c61bf4f28c1e56f2e862c7d701053aa1640f34badf9fb2",
+  "prepared_at": "2026-12-24T02:36:45.897934+00:00",
+  "mode": "autonomous"
+}

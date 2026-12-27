@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_ruby-4-1-0-christmas-release",
+  "title": "نسخه ۴.۱.۰ زبان Ruby منتشر شد؛ ۱۶ درصد رم کمتر و ۸.۶ برابر سریع‌تر در اجرای موازی",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 606,
+  "media_paths": [
+    "media/generated/2026-12-25_ruby-4-1-0-christmas-release.png"
+  ],
+  "sha256": "f7d0e6170583e24edbfe98d9e6fbe0fb31226df816ed97f8ffd4442b2b5bd757",
+  "prepared_at": "2026-12-25T23:58:55.614798+00:00",
+  "mode": "autonomous"
+}

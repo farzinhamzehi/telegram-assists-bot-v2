@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-25_linux-74-apple-m4-amd-hdmi21",
+  "title": "Linux Kernel 7.4 Releases with Default AMD HDMI 2.1, Apple M4 Support, and Rust Binder",
+  "domain": "Software Development",
+  "category": "Software Development",
+  "target_audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-20",
+  "coverage_date": "2026-12-20",
+  "published_at_target": "2026-12-25",
+  "format": "Short Tech News Post + Editorial Image",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-25_linux-74-apple-m4-amd-hdmi21.jpg"
+  ],
+  "sources": [
+    "https://www.kernel.org/",
+    "https://www.phoronix.com/news/Linux-7.4-Released",
+    "https://www.zdnet.com/tech/linux-7-4-release-torvalds/"
+  ],
+  "template": "06-technology-news.md",
+  "hashtags": [
+    "#لینوکس",
+    "#سخت‌افزار",
+    "#متن‌باز",
+    "#راست"
+  ]
+}

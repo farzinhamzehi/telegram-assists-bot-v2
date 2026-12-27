@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_tencent-hy41-flash-open-weight",
+  "title": "Tencent Releases Open-Weight Hy4.1 Flash: 220B MoE (12B Active) with 1M Context",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 732,
+  "media_paths": [
+    "media/source/hy41-flash-workindex.png"
+  ],
+  "sha256": "7b9521e589b7c61f2804e442b5ea8a5cc76f80f3cf54cf819dd7c89a32ba2ff1",
+  "prepared_at": "2026-12-25T07:58:50.315694+00:00",
+  "mode": "autonomous"
+}

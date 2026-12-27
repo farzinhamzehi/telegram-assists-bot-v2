@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_renesas-atom-humanoid-chips",
+  "title": "Renesas and Atom Sign MOU for Humanoid Robot Chips and Fab Trials",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 643,
+  "media_paths": [
+    "media/2026-12-26_renesas-atom-humanoid-chips.jpg"
+  ],
+  "sha256": "10f1fee5f111723f975250c77c11ac7587078f4d05082dcd3d01f204a6906498",
+  "prepared_at": "2026-12-27T00:00:15.103775+00:00",
+  "mode": "autonomous"
+}

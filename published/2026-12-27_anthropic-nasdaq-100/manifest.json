@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-27_anthropic-nasdaq-100",
+  "title": "Anthropic Joins the Nasdaq-100 Index via Fast Entry",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 573,
+  "media_paths": [
+    "media/2026-12-27_anthropic-nasdaq-100.jpg"
+  ],
+  "sha256": "5469ab7e4eb120c39efcf0bec34f8c8a46325749031135b2dd8b45e288727abd",
+  "prepared_at": "2026-12-27T01:01:26.977230+00:00",
+  "mode": "autonomous"
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_quantum-catdv-zero-days-cisa",
+  "title": "CISA Warns of Actively Exploited Quantum CatDV Zero-Days (CVE-2026-156441, CVE-2026-156442)",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 685,
+  "media_paths": [
+    "media/generated/2026-12-25_quantum-catdv-zero-days-cisa.png"
+  ],
+  "sha256": "8bc562fb7d34e108e1b84285702312af984d008a382e76487b8777771ff493a0",
+  "prepared_at": "2026-12-25T10:00:02.794003+00:00",
+  "mode": "autonomous"
+}

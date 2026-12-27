@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-25_anthropic-rattle-verified-language",
+  "title": "Anthropic Rattle: Experimental Rust-like Formally Verified Language Hits 33k GitHub Stars",
+  "domain": "Software Development",
+  "category": "Software Development",
+  "target_audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-17",
+  "coverage_date": "2026-12-17",
+  "published_at_target": "2026-12-25",
+  "format": "Short Tech News Post + Editorial Image",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-25_anthropic-rattle-verified-language.jpg"
+  ],
+  "sources": [
+    "https://github.com/anthropics/rattle"
+  ],
+  "template": "06-technology-news.md",
+  "hashtags": [
+    "#برنامه‌نویسی",
+    "#هوش_مصنوعی",
+    "#متن_باز",
+    "#گیتهاب"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_nature-ai-hallucinated-citations",
+  "title": "Nature Study: Over 128K AI-Hallucinated Citations Entered Scientific Papers in 2025",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 604,
+  "media_paths": [
+    "drafts/2026-12-26_nature-ai-hallucinated-citations/hero.png"
+  ],
+  "sha256": "e27dea1f653e3e2217a022ee363ff364193c5c27d78c7d4beedfd9b086942fbb",
+  "prepared_at": "2026-12-26T00:59:05.637376+00:00",
+  "mode": "autonomous"
+}

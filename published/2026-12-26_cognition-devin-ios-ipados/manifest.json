@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_cognition-devin-ios-ipados",
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "pillar": "",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 632,
+  "media_paths": [
+    "media/generated/2026-12-26_cognition-devin-ios-ipados.jpg"
+  ],
+  "sha256": "4d5a9c999c449100e2de02af06ef70022235e88db2946258baefa41374ea2728",
+  "prepared_at": "2026-12-26T21:59:58.495565+00:00",
+  "mode": "autonomous"
+}

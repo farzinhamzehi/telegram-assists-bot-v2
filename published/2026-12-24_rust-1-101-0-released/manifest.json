@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-24_rust-1-101-0-released",
+  "title": "Rust 1.101.0 Released: Per-Function #[optimize] and Cargo trim-paths",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 573,
+  "media_paths": [
+    "media/2026-12-24_rust-1-101-0-released/cover.jpg"
+  ],
+  "sha256": "6fc658693827b039f8797b4cb17924d196b7d8d4d0859f7fb3018ef74eecc1d6",
+  "prepared_at": "2026-12-24T17:55:36.365821+00:00",
+  "mode": "autonomous"
+}

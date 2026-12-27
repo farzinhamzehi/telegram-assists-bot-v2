@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-23_w3c-security-incident-nu-html-checker",
+  "title": "W3C Discloses Security Incident After Attackers Exploited Nu HTML Checker (GHSA-h42g-x9f9-rgvr)",
+  "pillar": "Cybersecurity & Privacy",
+  "audience": "Intermediate",
+  "format": "Security Alert",
+  "template": "07-security-alert.md",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-19/2026-12-20",
+  "original_publication_date": "2026-12-21",
+  "sources": [
+    "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+    "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+    "https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html"
+  ],
+  "media_paths": [],
+  "hashtags": [
+    "#امنیت",
+    "#وب",
+    "#خبر",
+    "#W3C"
+  ],
+  "human_writing_checked": true,
+  "rtl_checked": true,
+  "created_at": "2026-12-23T16:35:00+00:00"
+}

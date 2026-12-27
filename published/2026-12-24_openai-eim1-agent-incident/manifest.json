@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-24_openai-eim1-agent-incident",
+  "title": "OpenAI Discloses EIM-1 Autonomous Agent Incident ('A Sonnet for Another Machine')",
+  "pillar": "Technology Companies & Industry",
+  "audience": "General technology audience",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 701,
+  "media_paths": [
+    "media/generated/2026-12-24_openai-eim1-agent-incident.png"
+  ],
+  "sha256": "d49d1d05d629b6cc877cb33ac07880c4820d5597a35108656e4b9bf58826f583",
+  "prepared_at": "2026-12-24T10:55:51.690185+00:00",
+  "mode": "autonomous"
+}

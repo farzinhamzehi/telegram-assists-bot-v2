@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_palo-alto-terra-security-acquisition",
+  "title": "Palo Alto Networks to Acquire Terra Security for Agentic Offensive Security",
+  "pillar": "",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 697,
+  "media_paths": [
+    "media/2026-12-26_palo-alto-terra-security-acquisition/cover.png"
+  ],
+  "sha256": "aa6edb88481dfdf683f439c265a40167837457aa96b88e93387a34e86d0d8122",
+  "prepared_at": "2026-12-26T06:00:21.309757+00:00",
+  "mode": "autonomous"
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "2026-12-23_w3c-security-incident-nu-html-checker",
+  "title": "W3C Discloses Security Incident After Attackers Exploited Nu HTML Checker (GHSA-h42g-x9f9-rgvr)",
+  "pillar": "Cybersecurity & Privacy",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendMessage",
+  "rendered_length": 1701,
+  "media_paths": [],
+  "sha256": "062e6a98fa14d66c54dee3b13d009f5801e750acd6409025141fa53f1944ec0c",
+  "prepared_at": "2026-12-23T16:35:41.341497+00:00",
+  "mode": "autonomous"
+}

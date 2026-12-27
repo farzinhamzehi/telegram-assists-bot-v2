@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-24_nomodem-esp32-s3-lte",
+  "title": "NoModem: Software-Defined 4G LTE & SoftSIM on a $5 ESP32-S3",
+  "pillar": "Software Development & Programming",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 548,
+  "media_paths": [
+    "media/generated/2026-12-24_nomodem-esp32-s3-lte.jpg"
+  ],
+  "sha256": "ece39ae9b4e195eb9d53716d072520116f7faaf28b8163ab005b07bd5e11ef10",
+  "prepared_at": "2026-12-24T11:55:40.966934+00:00",
+  "mode": "autonomous"
+}

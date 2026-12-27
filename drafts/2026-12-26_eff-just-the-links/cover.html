@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1600px;
+    height: 900px;
+    background: #0A0E17;
+    color: #F8FAFC;
+    font-family: 'Inter', 'DejaVu Sans', system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 68px 84px 58px;
+  }
+  .bg-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(148,163,184,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148,163,184,0.06) 1px, transparent 1px);
+    background-size: 64px 64px;
+    pointer-events: none;
+  }
+  .glow-red {
+    position: absolute;
+    top: -180px;
+    right: -120px;
+    width: 720px;
+    height: 720px;
+    background: radial-gradient(circle, rgba(239,68,68,0.22) 0%, rgba(239,68,68,0) 70%);
+    pointer-events: none;
+  }
+  .glow-emerald {
+    position: absolute;
+    bottom: -200px;
+    left: -120px;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(16,185,129,0.2) 0%, rgba(16,185,129,0) 70%);
+    pointer-events: none;
+  }
+  .content { position: relative; z-index: 2; }
+  .top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 38px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: rgba(16,185,129,0.14);
+    border: 1.5px solid rgba(16,185,129,0.5);
+    color: #6EE7B7;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #10B981;
+    box-shadow: 0 0 14px #10B981;
+  }
+  .brand {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #94A3B8;
+  }
+  .brand span { color: #10B981; }
+  .grid {
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 56px;
+    align-items: center;
+  }
+  h1 {
+    font-size: 66px;
+    line-height: 1.06;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    margin-bottom: 22px;
+  }
+  h1 .accent {
+    background: linear-gradient(90deg, #34D399 0%, #38BDF8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .subtitle {
+    font-size: 25px;
+    line-height: 1.45;
+    color: #94A3B8;
+    font-weight: 500;
+    margin-bottom: 34px;
+    max-width: 680px;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .badge {
+    padding: 12px 20px;
+    border-radius: 12px;
+    background: rgba(15,23,42,0.86);
+    border: 1.5px solid rgba(148,163,184,0.2);
+    font-size: 19px;
+    font-weight: 700;
+    color: #E2E8F0;
+  }
+  .badge.green { border-color: rgba(16,185,129,0.45); color: #6EE7B7; }
+  .mock-card {
+    background: #111827;
+    border: 1.5px solid rgba(148,163,184,0.2);
+    border-radius: 26px;
+    padding: 32px;
+    box-shadow: 0 28px 60px rgba(0,0,0,0.5);
+  }
+  .search-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0B1220;
+    border: 1.5px solid rgba(148,163,184,0.25);
+    border-radius: 14px;
+    padding: 14px 20px;
+    margin-bottom: 24px;
+    font-size: 18px;
+    color: #CBD5E1;
+    font-family: 'DejaVu Sans Mono', monospace;
+  }
+  .url-param {
+    color: #34D399;
+    font-weight: 700;
+  }
+  .ai-box {
+    position: relative;
+    background: rgba(239,68,68,0.08);
+    border: 1.5px dashed rgba(239,68,68,0.5);
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+  .ai-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 17px;
+    font-weight: 800;
+    color: #F87171;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .blocked-pill {
+    background: #EF4444;
+    color: #FFF;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 800;
+  }
+  .skeleton {
+    height: 12px;
+    border-radius: 6px;
+    background: rgba(248,113,113,0.2);
+    margin-bottom: 10px;
+  }
+  .skeleton.s2 { width: 82%; }
+  .skeleton.s3 { width: 64%; margin-bottom: 0; }
+  .result-row {
+    background: rgba(16,185,129,0.08);
+    border: 1.5px solid rgba(16,185,129,0.35);
+    border-radius: 16px;
+    padding: 18px 22px;
+    margin-bottom: 14px;
+  }
+  .result-row:last-child { margin-bottom: 0; }
+  .res-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #6EE7B7;
+    margin-bottom: 6px;
+  }
+  .res-bar {
+    height: 10px;
+    width: 88%;
+    border-radius: 5px;
+    background: rgba(148,163,184,0.28);
+  }
+  .footer {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 22px;
+    border-top: 1px solid rgba(148,163,184,0.16);
+    font-size: 20px;
+    color: #64748B;
+    font-weight: 600;
+  }
+  .footer strong { color: #CBD5E1; }
+</style>
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="glow-red"></div>
+  <div class="glow-emerald"></div>
+
+  <div class="content">
+    <div class="top-row">
+      <div class="pill"><span class="dot"></span> Open Source · EFF Browser Extension</div>
+      <div class="brand">&lt;<span>CodeHub</span>/&gt;</div>
+    </div>
+
+    <div class="grid">
+      <div>
+        <h1>Just the Links:<br><span class="accent">No AI Overviews</span></h1>
+        <div class="subtitle">Free, privacy-first extension from the EFF that hides mandatory AI summaries on Google and Bing via clean URL rewriting.</div>
+        <div class="badges">
+          <span class="badge green">GPL-3.0 Open Source</span>
+          <span class="badge">Zero Tracking</span>
+          <span class="badge">Chrome · Firefox · Safari · Edge</span>
+        </div>
+      </div>
+
+      <div class="mock-card">
+        <div class="search-bar">
+          <span>search?q=linux</span>
+          <span class="url-param">&amp;tbs=1 / &amp;noAI=1</span>
+        </div>
+
+        <div class="ai-box">
+          <div class="ai-label">
+            <span>AI Overview</span>
+            <span class="blocked-pill">HIDDEN</span>
+          </div>
+          <div class="skeleton"></div>
+          <div class="skeleton s2"></div>
+          <div class="skeleton s3"></div>
+        </div>
+
+        <div class="result-row">
+          <div class="res-title">Direct Source Link #1</div>
+          <div class="res-bar"></div>
+        </div>
+        <div class="result-row">
+          <div class="res-title">Direct Source Link #2</div>
+          <div class="res-bar" style="width:72%;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Source: <strong>eff.org · github.com/EFForg/just-the-links</strong></span>
+    <span>Standard search layouts &amp; maps preserved</span>
+  </div>
+</body>
+</html>

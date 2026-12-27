@@ -1,0 +1,27 @@
+{
+  "slug": "2026-12-25_cloudflare-radar-2026-bots",
+  "title": "Cloudflare Radar 2026 Year in Review: Bots Hit 60% of HTML Requests, Claude Leads AI Agents",
+  "domain": "Internet & Digital Industry",
+  "category": "Internet & Digital Industry",
+  "target_audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-16",
+  "coverage_date": "2026-12-16",
+  "published_at_target": "2026-12-25",
+  "format": "Short Tech News Post + Editorial Image",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-25_cloudflare-radar-2026-bots.jpg"
+  ],
+  "sources": [
+    "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "https://radar.cloudflare.com/year-in-review/2026"
+  ],
+  "template": "06-technology-news.md",
+  "hashtags": [
+    "#اینترنت",
+    "#هوش_مصنوعی",
+    "#امنیت_سایبری",
+    "#کلودفلر"
+  ]
+}

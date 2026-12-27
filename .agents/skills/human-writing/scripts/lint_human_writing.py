@@ -24,12 +24,25 @@ BANNED_PHRASES = [
     "امیدوارم براتون مفید باشه",
     "به ارمغان می‌آورد",
     "مورد بهره‌برداری قرار می‌گیرد",
+    # Narrated candor / fake authenticity
+    "بذارید روراست باشم",
+    "صادقانه بخوام بگم",
+    "حقیقتش اینه که",
+    # Generic share-post framing
+    "این پست رو حتماً سیو کنید",
+    "این پست رو حتما سیو کنید",
+    "اگر این مطلب براتون جالب بود",
+    # Trailing hype / vague grandiosity
+    "تحولی عظیم در",
+    "گامی بزرگ در جهت",
+    "آینده را متحول می‌کند",
 ]
 
 AD_COPY_PATTERNS = [
     re.compile(r"اگر\s+از\s+.{3,80}\s+خسته\s+شدید"),
     re.compile(r"چرا\s+خیلی\s+از\s+تیم‌ها\s+به\s+.{2,40}\s+مهاجرت"),
     re.compile(r"بهترین\s+ابزار\s+دنیا|انقلابی‌ترین|صددرصد\s+تضمینی"),
+    re.compile(r"فقط\s+یک\s+.{2,40}\s+نیست[؛;،,]\s*(?:یک\s+)?(?:انقلاب|تحول|دگرگونی)"),
 ]
 
 # Common decorative emojis used as AI bullet/line prefixes (excluding footer 🔴)

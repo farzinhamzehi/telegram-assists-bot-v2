@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-26_cloudflare-infire-rust-inference",
+  "title": "Cloudflare open-sources Infire, a Rust LLM inference engine with disaggregated prefill/decode over RDMA",
+  "domain": "software",
+  "template": "06-technology-news.md",
+  "audience": "Advanced",
+  "credibility": "Confirmed",
+  "event_date": "2026-12-11",
+  "sources": [
+    "https://blog.cloudflare.com/open-sourcing-infire",
+    "https://github.com/cloudflareresearch/infire",
+    "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/2026-12-26_cloudflare-infire-rust-inference/cover.jpg"
+  ],
+  "created_at": "2026-12-26T22:59:00+00:00"
+}

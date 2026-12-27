@@ -1,0 +1,25 @@
+{
+  "slug": "2026-12-27_fermion-neutrino-2-compression",
+  "title": "مدل استدلالی ۲۶.۴ میلیارد پارامتری در ۴.۸ گیگابایت (Neutrino-2)",
+  "category": "AI",
+  "template": "06-technology-news.md",
+  "audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "original_publication_date": "2026-12-23",
+  "discovery_date": "2026-12-27",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/fermion-neutrino-2-compression.jpg"
+  ],
+  "sources": [
+    "https://www.fermionresearch.com/models/neutrino-2/",
+    "https://huggingface.co/FermionResearch/Neutrino-2",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops"
+  ],
+  "hashtags": [
+    "#هوش_مصنوعی",
+    "#مدل_محلی",
+    "#کوانتیزاسیون",
+    "#کدهاب"
+  ]
+}

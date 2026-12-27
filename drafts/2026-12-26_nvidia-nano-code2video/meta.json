@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-26_nvidia-nano-code2video",
+  "title": "Nvidia Open-Sources nano-code2video for Code-to-3D Scene Generation",
+  "category": "Artificial Intelligence",
+  "primary_audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-26",
+  "publication_date": "2026-12-26",
+  "sources": [
+    "https://github.com/NVlabs/nanolize",
+    "https://arxiv.org/abs/2612.10354"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/nano-code2video-hero.jpg"
+  ],
+  "parse_mode": "HTML"
+}

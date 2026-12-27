@@ -1,0 +1,27 @@
+{
+  "slug": "2026-12-25_freefall-opensource-skydive",
+  "title": "walidboulanouar/freefall: Open-Source Alternative to OpenAI Skydive Surges Past 42.9K GitHub Stars",
+  "domain": "Software Development & Programming",
+  "category": "Software Development & Programming",
+  "target_audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-15",
+  "coverage_date": "2026-12-25",
+  "published_at_target": "2026-12-25",
+  "format": "Technology News + Editorial Image",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-25_freefall-opensource-skydive.jpg"
+  ],
+  "sources": [
+    "https://github.com/walidboulanouar/freefall",
+    "https://github.com/walidboulanouar/freefall/releases"
+  ],
+  "template": "06-technology-news.md",
+  "hashtags": [
+    "#اوپن_سورس",
+    "#هوش_مصنوعی",
+    "#گیت_هاب",
+    "#برنامه‌نویسی"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_artex-ai-agents-us-gov",
+  "title": "Exposed servers reveal autonomous AI agents running ARTEX probed 51 U.S. government organizations",
+  "pillar": "",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 673,
+  "media_paths": [
+    "media/generated/2026-12-25_artex-ai-agents-us-gov.png"
+  ],
+  "sha256": "91ee1aa1988adc486f3f53bcb1a0e3a625244d2f5c3309c5a22f66f7b6b2d99f",
+  "prepared_at": "2026-12-25T22:59:36.331349+00:00",
+  "mode": "autonomous"
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-24_github-trending-morluto-rea",
+  "title": "morluto/rea: Reverse Engineer Anything Hits 509K+ GitHub Stars",
+  "pillar": "Software Development & Programming",
+  "template": "04-github-repo-discovery.md",
+  "audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-24_morluto-rea.png"
+  ],
+  "sources": [
+    "https://github.com/morluto/rea"
+  ]
+}

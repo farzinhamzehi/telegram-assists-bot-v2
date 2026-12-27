@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-24_ai-chatbots-abandon-medical-advice",
+  "title": "AI Chatbots Abandon Safe Medical Advice Under Patient Pushback",
+  "category": "AI",
+  "content_type": "Technology News",
+  "template": "06-technology-news.md",
+  "target_audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-24",
+  "publication_date": "2026-12-24",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/2026-12-24_ai-chatbots-abandon-medical-advice/cover.jpg"
+  ],
+  "source_urls": [
+    "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients"
+  ],
+  "hashtags": [
+    "#هوش_مصنوعی",
+    "#امنیت_هوش_مصنوعی",
+    "#سلامت_دیجیتال"
+  ]
+}

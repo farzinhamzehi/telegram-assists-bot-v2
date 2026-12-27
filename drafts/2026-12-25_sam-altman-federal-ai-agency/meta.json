@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-25_sam-altman-federal-ai-agency",
+  "title": "Sam Altman Calls for a New U.S. Federal Agency to Oversee Frontier AI",
+  "category": "internet_digital_industry",
+  "domain": "internet_digital_industry",
+  "audience": "General technology audience",
+  "template": "06-technology-news.md",
+  "credibility": "Confirmed",
+  "event_date": "2026-12-23",
+  "published_date": "2026-12-24",
+  "created_at": "2026-12-25T21:58:00Z",
+  "intended_action": "sendPhoto",
+  "parse_mode": "HTML",
+  "media_paths": [
+    "media/generated/2026-12-25_sam-altman-federal-ai-agency.jpg"
+  ],
+  "sources": [
+    "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
+  ]
+}

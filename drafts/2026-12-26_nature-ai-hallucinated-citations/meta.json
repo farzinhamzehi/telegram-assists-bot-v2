@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-26_nature-ai-hallucinated-citations",
+  "title": "Nature Study: Over 128K AI-Hallucinated Citations Entered Scientific Papers in 2025",
+  "domain": "Science & Emerging Tech",
+  "category": "Science & Emerging Tech",
+  "format": "06-technology-news",
+  "target_audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "original_publication_date": "2026-12-23",
+  "event_date": "2026-12-23",
+  "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/43234968/",
+    "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/",
+    "https://www.courthousenews.com/articles/fake-ai-generated-citations-are-creeping-into-scientific-papers"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "drafts/2026-12-26_nature-ai-hallucinated-citations/hero.png"
+  ],
+  "created_at": "2026-12-26T00:59:00Z"
+}

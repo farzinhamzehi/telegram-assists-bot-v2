@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_vllm-v0-36-0-release",
+  "title": "vLLM v0.36.0 Releases with Native Qwen4 MoE, Humming WNA16 Kernels, and Anthropic-Compatible Rust Frontend",
+  "pillar": "",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 681,
+  "media_paths": [
+    "media/2026-12-25_vllm-v0-36-0-release.png"
+  ],
+  "sha256": "b436e2b1c0f7dff58c4a33918f3887b5cf1cebb53be7c7f201e05593b78f44f7",
+  "prepared_at": "2026-12-25T16:58:32.757886+00:00",
+  "mode": "autonomous"
+}

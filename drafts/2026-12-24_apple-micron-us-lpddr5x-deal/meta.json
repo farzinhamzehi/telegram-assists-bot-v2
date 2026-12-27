@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-24_apple-micron-us-lpddr5x-deal",
+  "title": "Apple and Micron Announce $8.5B Deal for First U.S.-Made LPDDR5X Memory",
+  "pillar": "Hardware & Computing",
+  "template": "06-technology-news.md",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-24_apple-micron-us-lpddr5x-deal.jpg"
+  ],
+  "sources": [
+    "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+  ]
+}

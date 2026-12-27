@@ -1,0 +1,17 @@
+{
+  "slug": "2026-12-26_bloodshot-code-first-film-studio",
+  "title": "Anomaly releases Bloodshot, a code-first 3D film studio written in Blood",
+  "domain": "software",
+  "template": "06-technology-news.md",
+  "audience": "Intermediate",
+  "credibility": "Confirmed",
+  "event_date": "2026-12-25",
+  "sources": [
+    "https://github.com/anomalyco/bloodshot"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-26_bloodshot-code-first-film-studio.jpg"
+  ],
+  "created_at": "2026-12-26T21:02:00+00:00"
+}

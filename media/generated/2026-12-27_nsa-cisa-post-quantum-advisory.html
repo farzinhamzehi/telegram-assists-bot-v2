@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1280px;
+    height: 720px;
+    overflow: hidden;
+    background: #070b14;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  }
+  .canvas {
+    position: relative;
+    width: 1280px;
+    height: 720px;
+    background:
+      radial-gradient(680px 520px at 73% 50%, rgba(34, 211, 238, 0.22), transparent 68%),
+      radial-gradient(560px 440px at 26% 52%, rgba(239, 68, 68, 0.16), transparent 66%),
+      radial-gradient(900px 600px at 50% 100%, rgba(37, 99, 235, 0.14), transparent 70%),
+      linear-gradient(135deg, #050811 0%, #09101f 52%, #070c17 100%);
+  }
+  .grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 85% 80% at 50% 50%, #000 35%, transparent 98%);
+  }
+  svg {
+    position: absolute;
+    inset: 0;
+    width: 1280px;
+    height: 720px;
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="grid"></div>
+  <svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="glowCyan" x="-40%" y="-40%" width="180%" height="180%">
+        <feGaussianBlur stdDeviation="8" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <filter id="glowRed" x="-40%" y="-40%" width="180%" height="180%">
+        <feGaussianBlur stdDeviation="7" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#ef4444" stop-opacity="0.85"/>
+        <stop offset="48%" stop-color="#60a5fa" stop-opacity="0.9"/>
+        <stop offset="100%" stop-color="#22d3ee" stop-opacity="1"/>
+      </linearGradient>
+      <linearGradient id="shieldFill" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
+        <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.12"/>
+        <stop offset="100%" stop-color="#0f172a" stop-opacity="0.45"/>
+      </linearGradient>
+      <linearGradient id="lockFill" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ef4444" stop-opacity="0.16"/>
+        <stop offset="100%" stop-color="#0f172a" stop-opacity="0.5"/>
+      </linearGradient>
+      <radialGradient id="corePulse" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.95"/>
+        <stop offset="35%" stop-color="#22d3ee" stop-opacity="0.35"/>
+        <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+
+    <!-- Subtle framing arcs -->
+    <circle cx="920" cy="360" r="265" fill="none" stroke="rgba(34,211,238,0.12)" stroke-width="1.2" stroke-dasharray="6 10"/>
+    <circle cx="920" cy="360" r="210" fill="none" stroke="rgba(59,130,246,0.16)" stroke-width="1"/>
+    <circle cx="330" cy="360" r="195" fill="none" stroke="rgba(239,68,68,0.14)" stroke-width="1.2" stroke-dasharray="4 10"/>
+
+    <!-- Transition streams (left fractured sphere -> right lattice shield) -->
+    <g stroke="url(#flowGrad)" fill="none" stroke-linecap="round">
+      <path d="M 435 280 C 555 260, 625 225, 745 245" stroke-width="2" opacity="0.72"/>
+      <path d="M 455 320 C 570 308, 635 292, 745 308" stroke-width="2.6" opacity="0.88"/>
+      <path d="M 465 360 C 585 360, 630 360, 745 360" stroke-width="3.2" filter="url(#glowCyan)"/>
+      <path d="M 455 400 C 570 412, 635 428, 745 412" stroke-width="2.6" opacity="0.88"/>
+      <path d="M 435 440 C 555 460, 625 495, 745 475" stroke-width="2" opacity="0.72"/>
+    </g>
+
+    <!-- Stream packets / nodes -->
+    <g fill="#e0f2fe" filter="url(#glowCyan)">
+      <circle cx="560" cy="259" r="3.5"/>
+      <circle cx="622" cy="304" r="4"/>
+      <circle cx="595" cy="360" r="5.5" fill="#67e8f9"/>
+      <circle cx="655" cy="419" r="4"/>
+      <circle cx="578" cy="466" r="3.5"/>
+    </g>
+
+    <!-- LEFT: Classical fractured glass lock / sphere -->
+    <g transform="translate(330, 360)">
+      <circle r="132" fill="url(#lockFill)" stroke="rgba(248,113,113,0.45)" stroke-width="1.8"/>
+      <circle r="108" fill="none" stroke="rgba(239,68,68,0.28)" stroke-width="1" stroke-dasharray="14 8"/>
+      <!-- Padlock shackle -->
+      <path d="M -38 -16 V -54 A 38 38 0 0 1 38 -54 V -16" fill="none" stroke="#fca5a5" stroke-width="6" stroke-linecap="round" filter="url(#glowRed)"/>
+      <!-- Fracture break on shackle -->
+      <path d="M 28 -44 L 46 -56 M 34 -28 L 54 -34" stroke="#ef4444" stroke-width="2.2" opacity="0.9"/>
+      <!-- Padlock body -->
+      <rect x="-56" y="-16" width="112" height="92" rx="16" fill="rgba(15,23,42,0.85)" stroke="#f87171" stroke-width="2.4"/>
+      <!-- Keyhole -->
+      <circle cx="0" cy="22" r="11" fill="#ef4444" filter="url(#glowRed)"/>
+      <path d="M -5 28 L 5 28 L 9 54 L -9 54 Z" fill="#ef4444"/>
+      <!-- Fracture shards escaping right -->
+      <polygon points="62,-42 84,-52 76,-28" fill="rgba(248,113,113,0.6)"/>
+      <polygon points="78,12 102,4 94,26" fill="rgba(251,146,60,0.55)"/>
+      <polygon points="66,58 88,52 78,74" fill="rgba(239,68,68,0.55)"/>
+      <!-- Subtle crack across body -->
+      <path d="M -18 -16 L -4 6 L 14 2 L 26 28 L 48 22" fill="none" stroke="#fecaca" stroke-width="1.8" opacity="0.85"/>
+    </g>
+
+    <!-- RIGHT: Post-Quantum 3D Geometric Lattice Shield -->
+    <g transform="translate(920, 360)">
+      <circle r="175" fill="url(#corePulse)"/>
+      <!-- Outer shield silhouette -->
+      <path d="M 0 -178 L 152 -112 L 136 48 C 122 128 66 172 0 198 C -66 172 -122 128 -136 48 L -152 -112 Z"
+            fill="url(#shieldFill)" stroke="#22d3ee" stroke-width="3" filter="url(#glowCyan)"/>
+      <!-- Inner shield frame -->
+      <path d="M 0 -142 L 118 -88 L 106 38 C 94 102 52 138 0 158 C -52 138 -94 102 -106 38 L -118 -88 Z"
+            fill="none" stroke="rgba(125,211,252,0.45)" stroke-width="1.5"/>
+
+      <!-- Crisp 3D lattice mesh inside shield -->
+      <g stroke="#38bdf8" stroke-width="1.5" opacity="0.78">
+        <!-- Horizontal/diagonal lattice -->
+        <line x1="0" y1="-112" x2="-78" y2="-56"/>
+        <line x1="0" y1="-112" x2="78" y2="-56"/>
+        <line x1="0" y1="-112" x2="0" y2="-32"/>
+
+        <line x1="-78" y1="-56" x2="0" y2="-32"/>
+        <line x1="78" y1="-56" x2="0" y2="-32"/>
+        <line x1="-78" y1="-56" x2="-82" y2="26"/>
+        <line x1="78" y1="-56" x2="82" y2="26"/>
+        <line x1="-78" y1="-56" x2="-40" y2="12"/>
+        <line x1="78" y1="-56" x2="40" y2="12"/>
+
+        <line x1="0" y1="-32" x2="-40" y2="12"/>
+        <line x1="0" y1="-32" x2="40" y2="12"/>
+        <line x1="0" y1="-32" x2="0" y2="58"/>
+
+        <line x1="-40" y1="12" x2="40" y2="12"/>
+        <line x1="-40" y1="12" x2="0" y2="58"/>
+        <line x1="40" y1="12" x2="0" y2="58"/>
+        <line x1="-40" y1="12" x2="-82" y2="26"/>
+        <line x1="40" y1="12" x2="82" y2="26"/>
+
+        <line x1="-82" y1="26" x2="-42" y2="96"/>
+        <line x1="82" y1="26" x2="42" y2="96"/>
+        <line x1="-82" y1="26" x2="0" y2="58"/>
+        <line x1="82" y1="26" x2="0" y2="58"/>
+        <line x1="0" y1="58" x2="-42" y2="96"/>
+        <line x1="0" y1="58" x2="42" y2="96"/>
+        <line x1="0" y1="58" x2="0" y2="128"/>
+        <line x1="-42" y1="96" x2="0" y2="128"/>
+        <line x1="42" y1="96" x2="0" y2="128"/>
+      </g>
+
+      <!-- Lattice nodes -->
+      <g filter="url(#glowCyan)">
+        <circle cx="0" cy="-112" r="6" fill="#e0f2fe"/>
+        <circle cx="-78" cy="-56" r="5" fill="#22d3ee"/>
+        <circle cx="78" cy="-56" r="5" fill="#22d3ee"/>
+        <circle cx="0" cy="-32" r="7" fill="#67e8f9"/>
+        <circle cx="-40" cy="12" r="5.5" fill="#e0f2fe"/>
+        <circle cx="40" cy="12" r="5.5" fill="#e0f2fe"/>
+        <circle cx="-82" cy="26" r="5" fill="#38bdf8"/>
+        <circle cx="82" cy="26" r="5" fill="#38bdf8"/>
+        <circle cx="0" cy="58" r="7.5" fill="#67e8f9"/>
+        <circle cx="-42" cy="96" r="5" fill="#22d3ee"/>
+        <circle cx="42" cy="96" r="5" fill="#22d3ee"/>
+        <circle cx="0" cy="128" r="6" fill="#e0f2fe"/>
+      </g>
+
+      <!-- Minimal crimson urgency accent ring corner -->
+      <path d="M 118 -132 A 185 185 0 0 1 174 -48" fill="none" stroke="#ef4444" stroke-width="3.2" stroke-linecap="round" filter="url(#glowRed)"/>
+      <path d="M -174 48 A 185 185 0 0 0 -118 132" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" filter="url(#glowCyan)"/>
+    </g>
+
+    <!-- Subtle decorative corner ticks -->
+    <g stroke="rgba(148,163,184,0.32)" stroke-width="2">
+      <path d="M 48 64 V 48 H 64"/>
+      <path d="M 1216 48 H 1232 V 64"/>
+      <path d="M 48 656 V 672 H 64"/>
+      <path d="M 1216 672 H 1232 V 656"/>
+    </g>
+
+    <!-- Minimal red accent dot (subtle CodeHub signature, zero text) -->
+    <circle cx="1220" cy="60" r="5" fill="#ef4444" filter="url(#glowRed)"/>
+  </svg>
+</div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_nasa-aircraft-quantum-photon-link",
+  "title": "NASA Achieves Single-Photon Quantum Link Between Aircraft and Ground Station",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 659,
+  "media_paths": [
+    "media/source/nasa-grc-2026-c-06732.jpg"
+  ],
+  "sha256": "8313fc8f63413f606874513be1679d726d0977d48fa030143e03c22725c739ab",
+  "prepared_at": "2026-12-25T13:00:09.715123+00:00",
+  "mode": "autonomous"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-26_cognition-devin-ios-ipados",
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "domain": "ai",
+  "template": "06-technology-news.md",
+  "audience": "Intermediate",
+  "credibility": "Confirmed",
+  "event_date": "2026-12-22",
+  "sources": [
+    "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "https://apps.apple.com/us/app/devin/id6803634474"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-26_cognition-devin-ios-ipados.jpg"
+  ],
+  "created_at": "2026-12-26T22:00:00+00:00"
+}

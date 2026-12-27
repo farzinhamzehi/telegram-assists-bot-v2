@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-27_tiann-idroid-ios-on-android",
+  "title": "iDroid: Run Unmodified iOS Natively on Android Without Root or Emulation",
+  "pillar": "Software Development & Programming",
+  "audience": "Intermediate",
+  "template": "06-technology-news.md",
+  "credibility": "Confirmed",
+  "event_date": "2026-12-27",
+  "sources": [
+    "https://github.com/tiann/iDroid",
+    "https://idroid.run/",
+    "https://youtube.com/shorts/Af5EwiU-crM"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-27_tiann-idroid-ios-on-android.png"
+  ]
+}

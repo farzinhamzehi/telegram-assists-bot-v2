@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-24_github-avoid-ai-writing-skill",
+  "title": "conorbronsdon/avoid-ai-writing: Agent Skill to Remove AI Writing Patterns",
+  "pillar": "Artificial Intelligence",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 443,
+  "media_paths": [
+    "media/generated/2026-12-24_avoid-ai-writing.png"
+  ],
+  "sha256": "08fdef022ea932dec4ee53d3803d6067a70d6aef3bd79137b57efec4ef849a3e",
+  "prepared_at": "2026-12-24T08:05:54.893384+00:00",
+  "mode": "autonomous"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-26_neel-nanda-leaves-deepmind-metr",
+  "title": "Neel Nanda Resigns From Google DeepMind Interpretability Team to Join METR",
+  "domain": "ai",
+  "template": "06-technology-news.md",
+  "audience": "General technology audience",
+  "credibility": "Confirmed",
+  "event_date": "2026-12-18",
+  "sources": [
+    "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+    "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-26_neel-nanda-leaves-deepmind-metr.jpg"
+  ],
+  "created_at": "2026-12-26T18:01:00+00:00"
+}

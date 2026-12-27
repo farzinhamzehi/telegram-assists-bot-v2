@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_us-export-controls-cloud-ai-chips",
+  "title": "US Export Controls Modernization Act (S. 6088) Extends AI Chip Bans to Cloud Remote Access",
+  "pillar": "",
+  "audience": "General technology audience",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 626,
+  "media_paths": [
+    "media/2026-12-26_us-export-controls-cloud-ai-chips/cover.png"
+  ],
+  "sha256": "181ee1720f8eb939803b94c7c5f3bb3a3a22b1b27168bccdb7ce22166e1e010d",
+  "prepared_at": "2026-12-26T04:59:38.666318+00:00",
+  "mode": "autonomous"
+}

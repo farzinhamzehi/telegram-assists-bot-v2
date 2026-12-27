@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-27_fermion-neutrino-2-compression",
+  "title": "مدل استدلالی ۲۶.۴ میلیارد پارامتری در ۴.۸ گیگابایت (Neutrino-2)",
+  "pillar": "",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 570,
+  "media_paths": [
+    "media/generated/fermion-neutrino-2-compression.jpg"
+  ],
+  "sha256": "55d56bf6a8cd1dedb221264183d6d79882b6fc925f04144f643bf19cd3de18a5",
+  "prepared_at": "2026-12-27T15:01:04.970639+00:00",
+  "mode": "autonomous"
+}

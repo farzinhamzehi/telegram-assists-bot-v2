@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-25_tencent-hy41-flash-open-weight",
+  "title": "Tencent Releases Open-Weight Hy4.1 Flash: 220B MoE (12B Active) with 1M Context",
+  "domain": "AI",
+  "category": "AI",
+  "target_audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-24",
+  "coverage_date": "2026-12-24",
+  "published_at_target": "2026-12-25",
+  "format": "Short Tech News Post + Editorial Image",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/source/hy41-flash-workindex.png"
+  ],
+  "sources": [
+    "https://huggingface.co/tencent/Hy4.1-flash",
+    "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+    "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+  ],
+  "template": "06-technology-news.md",
+  "hashtags": [
+    "#هوش_مصنوعی",
+    "#مدل_باز",
+    "#برنامه‌نویسی",
+    "#تنسنت"
+  ]
+}

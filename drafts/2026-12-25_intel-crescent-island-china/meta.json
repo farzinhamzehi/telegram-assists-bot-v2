@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-25_intel-crescent-island-china",
+  "title": "Intel Reportedly Lands $16B-$22B in Early China Commitments for Crescent Island AI GPUs",
+  "domain": "Hardware & Computing",
+  "category": "Hardware & Computing",
+  "target_audience": "General technology audience",
+  "credibility_status": "Reported",
+  "event_date": "2026-12-22",
+  "coverage_date": "2026-12-22",
+  "published_at_target": "2026-12-25",
+  "format": "Short Tech News Post + Editorial Image",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-25_intel-crescent-island-china.jpg"
+  ],
+  "sources": [
+    "https://www.reuters.com/technology/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+    "https://www.techtarget.com/news/intel-reportedly-lands-up-to-22b-in-china-ai-chip-commitments/886619/"
+  ],
+  "template": "06-technology-news.md",
+  "hashtags": [
+    "#سخت‌افزار",
+    "#هوش_مصنوعی",
+    "#تراشه",
+    "#اینتل"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_delft-diamond-chip-qubits-science",
+  "title": "QuTech/TU Delft Links Two Diamond Spin Qubits Without Optical Cavities Using 8,336 Broadband Waveguides",
+  "pillar": "",
+  "audience": "General technology audience",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 688,
+  "media_paths": [
+    "drafts/2026-12-25_delft-diamond-chip-qubits-science/cover.png"
+  ],
+  "sha256": "c43b8a04b9e308f910e753d4910dcaddff2f45013389c910efdbbd38b1254626",
+  "prepared_at": "2026-12-25T17:59:37.618036+00:00",
+  "mode": "autonomous"
+}

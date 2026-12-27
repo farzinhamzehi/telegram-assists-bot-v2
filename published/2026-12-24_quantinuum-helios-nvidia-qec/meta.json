@@ -1,0 +1,25 @@
+{
+  "slug": "2026-12-24_quantinuum-helios-nvidia-qec",
+  "title": "Quantinuum Demonstrates Real-Time GPU Decoding on Helios 98-Qubit Quantum Computer",
+  "pillar": "Science & Emerging Tech",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "discovery_date": "2026-12-24",
+  "original_publication_date": "2026-12-02",
+  "event_date": "2026-12-02",
+  "sources": [
+    "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+    "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
+    "https://arxiv.org/abs/2511.05465"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-24_quantinuum-helios-nvidia-qec.jpg"
+  ],
+  "hashtags": [
+    "#کوانتوم",
+    "#انویدیا",
+    "#فناوری"
+  ],
+  "mode": "autonomous"
+}

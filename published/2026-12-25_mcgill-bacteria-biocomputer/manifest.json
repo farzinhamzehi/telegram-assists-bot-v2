@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_mcgill-bacteria-biocomputer",
+  "title": "McGill University Researchers Build Living Biocomputer Powered by Dividing Bacteria",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 609,
+  "media_paths": [
+    "media/generated/2026-12-25_mcgill-bacteria-biocomputer.jpg"
+  ],
+  "sha256": "a6b65f38420c9d424659bc83f1ddf2f419573522a388796102a0a9910537e4eb",
+  "prepared_at": "2026-12-25T00:59:03.651048+00:00",
+  "mode": "autonomous"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-27_weavon-v0-3-3-rust-pandoc",
+  "title": "Weavon v0.3.3: Drop-in Pandoc 3.15 Replacement in Safe Rust",
+  "domain": "Software Development",
+  "audience": "Intermediate",
+  "template": "templates/06-technology-news.md",
+  "credibility": "Confirmed",
+  "event_date": "2026-12-27",
+  "published_at_source": "2026-12-27T04:32:19Z",
+  "sources": [
+    "https://github.com/weavon/weavon/releases/tag/v0.3.3",
+    "https://github.com/weavon/weavon"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-27_weavon-v0-3-3-rust-pandoc.jpg"
+  ],
+  "hashtags": [
+    "#برنامه‌نویسی",
+    "#متن_باز",
+    "#مستندسازی",
+    "#Rust"
+  ]
+}
