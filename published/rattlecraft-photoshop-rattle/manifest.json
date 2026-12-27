@@ -1,0 +1,16 @@
+{
+  "slug": "rattlecraft-photoshop-rattle",
+  "title": "RattleCraft: ویرایشگر تصویر متن‌باز با هسته Rattle و اثبات ریاضی",
+  "pillar": "Software Development & Programming",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 909,
+  "media_paths": [
+    "media/rattlecraft-main.png"
+  ],
+  "sha256": "e5758a788069905ad2c0a178d9fb98c1361d371e7bb17df3fafe0a3d775124c4",
+  "prepared_at": "2026-12-25T19:33:12.019159+00:00",
+  "mode": "autonomous"
+}

@@ -1,21 +1,36 @@
 {
   "schema_version": 1,
   "last_run_started_at": null,
-  "last_run_completed_at": null,
-  "last_publish_at": "2026-12-19T14:30:20.571899+00:00",
-  "last_published_slug": "2026-12-19_nextjs-december-2026-security-release",
-  "last_message_id": 333,
-  "next_due_at": "2026-12-19T16:30:20.571899+00:00",
+  "last_run_completed_at": "2026-12-25T19:33:12.024445+00:00",
+  "last_publish_at": "2026-12-25T19:33:12.024445+00:00",
+  "last_published_slug": "rattlecraft-photoshop-rattle",
+  "last_message_id": 419,
+  "next_due_at": "2026-12-25T21:33:12.024445+00:00",
   "in_progress": null,
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
     "runs": 0,
-    "published": 0,
+    "published": 1,
     "failed": 0,
     "skipped_cooldown": 0,
     "duplicates_blocked": 0,
-    "quality_failures": 0
+    "quality_failures": 1
   },
-  "recent_runs": []
+  "recent_runs": [
+    {
+      "at": "2026-12-25T19:32:57.782319+00:00",
+      "status": "quality_failed",
+      "slug": "rattlecraft-photoshop-rattle",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: review.md does not explicitly record Status: PASS."
+    },
+    {
+      "at": "2026-12-25T19:33:12.024445+00:00",
+      "status": "published",
+      "slug": "rattlecraft-photoshop-rattle",
+      "message_id": 419,
+      "detail": "Published via sendPhoto"
+    }
+  ]
 }

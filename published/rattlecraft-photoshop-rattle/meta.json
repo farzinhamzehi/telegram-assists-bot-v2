@@ -1,0 +1,18 @@
+{
+  "title": "RattleCraft: ویرایشگر تصویر متن‌باز با هسته Rattle و اثبات ریاضی",
+  "slug": "rattlecraft-photoshop-rattle",
+  "pillar": "Software Development & Programming",
+  "template": "github-repo",
+  "audience": "Intermediate",
+  "parse_mode": "HTML",
+  "intended_action": "publish_photo",
+  "media_paths": [
+    "media/rattlecraft-main.png"
+  ],
+  "sources": [
+    "https://github.com/codejunkie99/rattlecraft",
+    "https://raw.githubusercontent.com/codejunkie99/rattlecraft/main/README.md",
+    "https://raw.githubusercontent.com/codejunkie99/rattlecraft/main/docs/BENCHMARK.md",
+    "https://raw.githubusercontent.com/codejunkie99/rattlecraft/main/docs/studio5/verification.md"
+  ]
+}

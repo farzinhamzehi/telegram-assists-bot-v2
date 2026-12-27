@@ -54,8 +54,33 @@
       "sha256": "e576bd288936946b9fc7b4f20784447e33438d8ce557936d99c6aa631b885814",
       "message_id": 332,
       "published_at": "2026-12-19T11:39:23.540069+00:00"
+    },
+    {
+      "slug": "rattlecraft-photoshop-rattle",
+      "title": "RattleCraft: ویرایشگر تصویر متن‌باز با هسته Rattle و اثبات ریاضی",
+      "pillar": "Software Development & Programming",
+      "audience": "Intermediate",
+      "sources": [
+        "https://github.com/codejunkie99/rattlecraft",
+        "https://raw.githubusercontent.com/codejunkie99/rattlecraft/main/README.md",
+        "https://raw.githubusercontent.com/codejunkie99/rattlecraft/main/docs/BENCHMARK.md",
+        "https://raw.githubusercontent.com/codejunkie99/rattlecraft/main/docs/studio5/verification.md"
+      ],
+      "media_paths": [
+        "media/rattlecraft-main.png"
+      ],
+      "sha256": "e5758a788069905ad2c0a178d9fb98c1361d371e7bb17df3fafe0a3d775124c4",
+      "message_id": 419,
+      "published_at": "2026-12-25T19:33:12.019159+00:00"
     }
   ],
   "rejected": [],
-  "errors": []
+  "errors": [
+    {
+      "at": "2026-12-25T19:32:57.781488+00:00",
+      "stage": "quality_gate",
+      "slug": "rattlecraft-photoshop-rattle",
+      "detail": "Autonomous publish blocked: review.md does not explicitly record Status: PASS."
+    }
+  ]
 }
