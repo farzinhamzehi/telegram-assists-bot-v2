@@ -1,24 +1,26 @@
 ---
 name: autonomous-pipeline
 description: >-
-  End-to-end 24/7 autonomous 2-hour CodeHub publishing runbook. Executes
+  End-to-end 24/7 autonomous 1-hour CodeHub publishing runbook. Executes
   DISCOVER -> RESEARCH -> SELECT -> WRITE -> HUMANIZE -> FORMAT RTL -> CREATE
-  MEDIA -> QUALITY CHECK -> PUBLISH -> RECORD -> MONITOR without manual approval.
+  MEDIA -> PREFLIGHT & QUALITY CHECK -> PUBLISH -> RECORD -> MONITOR without manual approval.
 ---
 
-# CodeHub Autonomous 2-Hour Pipeline (`autonomous-pipeline`)
+# CodeHub Autonomous 1-Hour Pipeline (`autonomous-pipeline`)
 
-This skill governs every scheduled 2-hour autonomous run of **CodeHub** (`@codeeehub`). Manual approval is **not** required for scheduled runs; instead, every automated editorial, factual, style, RTL, duplicate, and safety gate MUST pass before publishing.
+This skill governs every scheduled 1-hour autonomous run of **CodeHub** (`@codeeehub`). Manual approval is **not** required for scheduled runs; instead, every automated editorial, factual, style, RTL, hashtag, schema, media, duplicate, and safety gate MUST pass before publishing.
 
 ---
 
-## Step 0: Guard Check & Lock (Prevent Flooding / Overlap)
+## Step 0: Guard Check, Balance & Lock (Prevent Flooding / Overlap)
 1. Run:
    ```bash
-   python3 scripts/autonomous_ops.py --seed-history
+   python3 scripts/autonomous_ops.py --seed-history --refresh-existing
    python3 scripts/autonomous_ops.py --check-due
+   python3 scripts/autonomous_ops.py --balance
    ```
-   - If exit code is `10` (`SKIPPED_COOLDOWN`, `SKIPPED` in-progress lock, or `BLOCKED` uncertain timeout), **stop immediately** and do not publish. Never flood the channel after a restart or outage.
+   - If `--check-due` exits `10` (`SKIPPED_COOLDOWN`, `SKIPPED` in-progress lock, or `BLOCKED` uncertain timeout), **stop immediately** and do not publish. Never flood the channel after a restart or outage.
+   - Use `--balance` to prioritize under-represented domains (AI, Tech Companies) and audiences (`Beginner`, `Advanced`).
 2. Acquire the run lock:
    ```bash
    python3 scripts/autonomous_ops.py --acquire-lock
@@ -49,7 +51,8 @@ This skill governs every scheduled 2-hour autonomous run of **CodeHub** (`@codee
 
 ## Step 4: WRITE (`post-writing`)
 - Select the matching template in `templates/` (`06-technology-news.md`, `07-security-alert.md`, `14-industry-analysis.md`, `01-educational-tutorial.md`, `08-technical-comparison.md`, etc.).
-- Draft `drafts/<slug>/post.html` and `drafts/<slug>/meta.json` in natural CodeHub Persian (`محاوره‌ایِ فنی و طبیعی`), explaining *why it matters*, with direct canonical source links, 3–5 Persian-first canonical hashtags, and footer `🔴 <a href="https://t.me/codeeehub">&lt;CodeHub/&gt;</a>`.
+- Draft `drafts/<slug>/post.html` (target **350–650 rendered chars**, hard cap **`<= 750`** or **`<= 900`** with `<pre>`) and canonical `drafts/<slug>/meta.json` (`slug`, `title`, `category`, `audience`, `credibility_status`, `template`, `event_date`, `publication_date`, `research_notes`, `sources`, `parse_mode: "HTML"`, `intended_action: "sendPhoto"`, `media_paths`, `created_at`).
+- Use direct canonical article/advisory/repo links (never shorteners or generic news homepages), 3–5 Persian-first **underscore** hashtags (NO ZWNJ inside hashtags!), and footer `🔴 <a href="https://t.me/codeeehub">&lt;CodeHub/&gt;</a>`.
 
 ## Step 5: HUMANIZE & FORMAT RTL (`human-writing` + `persian-rtl-formatting`)
 - Rewrite for human rhythm and zero AI clichés, then run:
@@ -60,14 +63,17 @@ This skill governs every scheduled 2-hour autonomous run of **CodeHub** (`@codee
   ```
 - Fix every reported issue until both scripts exit `0`.
 
-## Step 6: CREATE MEDIA (`visual-production`, Only When Useful)
-- Attach media ONLY if it materially improves the post (never fabricate UI screenshots; keep generated graphics text-free or short English labels; verify via `read_file`; enforce `<= 1,024` rendered caption chars for photo/video posts).
-- For fast-moving news, security alerts, and concise industry analysis, text-only (`media_paths: []`) is preferred.
+## Step 6: CREATE MEDIA (`visual-production`, MANDATORY per `config/autonomous_config.json`)
+- `require_media` is `true`: every autonomous post MUST attach a verified **16:9 dark-mode PNG/JPG** asset saved under `media/generated/<slug>.jpg` (or `.png`) or a real official screenshot under `media/source/` (never inside `drafts/.../media/`, never `.webp` for `sendPhoto`).
+- Never fabricate real UI screenshots; keep generated art text-free or short exact English labels; inspect every final asset via `read_file`; update `media_paths` and `intended_action: "sendPhoto"` in `drafts/<slug>/meta.json`.
 
-## Step 7: QUALITY GATE (`quality-review`)
-- Audit facts, dates, credibility, audience calibration, Persian fluency, RTL rendering, links, HTML balance, and Telegram character limits.
-- Write `drafts/<slug>/review.md` with explicit `**Status:** \`PASS\`` (or `FAIL`).
-- If `FAIL`, fix the draft or select the next candidate; never publish a failed draft.
+## Step 7: PREFLIGHT & QUALITY GATE (`quality-review`)
+- Run the non-mutating full preflight check first (does NOT pollute `quality_failures` or `topic_history.errors`):
+  ```bash
+  python3 .agents/skills/telegram-approval-publishing/scripts/publish_telegram.py --preflight drafts/<slug>
+  ```
+- Audit facts, dates, credibility, audience calibration, Persian fluency, RTL & hashtag safety, links, media via `read_file`, and UTF-16 + editorial caps.
+- Write `drafts/<slug>/review.md` with explicit `**Status:** \`PASS\`` (or `FAIL`). Never invoke `--auto-publish` before `review.md` exists and records `PASS`.
 
 ## Step 8: PUBLISH & RECORD (`publish_telegram.py --auto-publish`)
 - Run:

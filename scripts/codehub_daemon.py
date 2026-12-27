@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Persistent 2-hour CodeHub autonomous scheduler daemon (restart-safe, anti-flood)."""
+"""Persistent 1-hour CodeHub autonomous scheduler daemon (restart-safe, anti-flood)."""
 
 from __future__ import annotations
 
@@ -8,6 +8,7 @@ import datetime as dt
 import logging
 import os
 import shlex
+import shutil
 import signal
 import subprocess
 import sys
@@ -23,12 +24,14 @@ import autonomous_ops  # noqa: E402
 LOG_FILE = ROOT / "logs" / "scheduler_daemon.log"
 
 DEFAULT_AGENT_PROMPT = (
-    "Execute one complete CodeHub autonomous 2-hour publishing cycle following "
-    ".agents/skills/autonomous-pipeline/SKILL.md. "
-    "First run `python3 scripts/autonomous_ops.py --check-due` and if skipped/locked, exit cleanly without publishing. "
-    "Otherwise run DISCOVER -> RESEARCH -> SELECT -> WRITE -> HUMANIZE -> FORMAT RTL -> CREATE MEDIA (only if it adds real value) "
-    "-> QUALITY CHECK -> PUBLISH via `publish_telegram.py --auto-publish drafts/<slug>` -> RECORD & DAILY SUMMARY. "
-    "Never publish unverified rumors, duplicates, or test posts."
+    "Execute one complete CodeHub autonomous 1-hour publishing cycle following "
+    ".agents/skills/autonomous-pipeline/SKILL.md and .agents/subagents/README.md. "
+    "First run `python3 scripts/autonomous_ops.py --seed-history --refresh-existing && "
+    "python3 scripts/autonomous_ops.py --check-due` and if skipped/locked (exit 10), exit cleanly without publishing. "
+    "Otherwise run --balance, then DISCOVER -> RESEARCH -> SELECT -> WRITE -> HUMANIZE -> FORMAT RTL "
+    "-> CREATE MEDIA (MANDATORY 16:9 dark-mode editorial asset or verified official screenshot) "
+    "-> QUALITY CHECK (`--preflight` + `review.md` = PASS) -> PUBLISH via `publish_telegram.py --auto-publish drafts/<slug>` "
+    "-> RECORD & DAILY SUMMARY. Never publish unverified rumors, duplicates, ZWNJ hashtags, or test posts."
 )
 
 _STOP = False
@@ -83,13 +86,13 @@ def run_cycle(
         )
         if proc.returncode == 0:
             logger.info("Cycle command exited 0.")
-            # Clear lock if the child command didn't already record a result
+            # Clear lock if the child command didn't already record a result — NEVER falsely record 'published'!
             st = autonomous_ops.load_state(state_file)
             if st.get("in_progress") is not None:
                 autonomous_ops.record_run_result(
-                    "published",
+                    "completed_no_publish",
                     slug="daemon-cycle",
-                    detail=proc.stdout.strip()[:200],
+                    detail=(proc.stdout.strip()[:200] or "Child exited 0 without recording a publish"),
                     state_file=state_file,
                     config_path=config_path,
                 )
@@ -130,14 +133,14 @@ def main() -> int:
     args = parser.parse_args()
 
     cfg = autonomous_ops.load_config(args.config)
-    interval = args.interval_seconds or int(cfg.get("publish_interval_seconds", 7200))
+    interval = args.interval_seconds or int(cfg.get("publish_interval_seconds", 3600))
     tz = ZoneInfo(cfg["timezone"])
     logger = setup_logging(args.log_file)
 
     if args.test_cmd:
         cmd = shlex.split(args.test_cmd)
     else:
-        agy_bin = os.environ.get("AGY_BIN", "/home/desktop2/.local/bin/agy")
+        agy_bin = os.environ.get("AGY_BIN") or shutil.which("agy") or "/home/desktop2/.local/bin/agy"
         cmd = [agy_bin, "-p", DEFAULT_AGENT_PROMPT, "--dangerously-skip-permissions"]
 
     logger.info(

@@ -10,7 +10,8 @@
   "media_paths": [
     "media/2026-12-26_cloudflare-infire-rust-inference/cover.jpg"
   ],
-  "sha256": "d49c1fb7c6043185dbbb8cd21ae6f6ee7abe639ff5d5fe14d5b574147dab8c2d",
+  "sha256": "17ff44262d744cf620fd3a1f3a6eef4a01a84f3157e15c6857b06aeed02d40b7",
   "prepared_at": "2026-12-26T23:00:21.597419+00:00",
-  "mode": "autonomous"
+  "mode": "autonomous",
+  "hashtags_fixed_at": "2026-12-27T21:09:55.320602+00:00"
 }

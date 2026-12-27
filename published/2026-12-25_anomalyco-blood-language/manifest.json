@@ -10,7 +10,8 @@
   "media_paths": [
     "media/2026-12-25_anomalyco-blood-language.png"
   ],
-  "sha256": "b8f59d001cbbfd8c570ea65b2b4c17f277125beae4ff96a04de082b8a5d27484",
+  "sha256": "6aefe279a04aebcc6f335508ec2c10159c77d8c5febb66b178eb3b3fd071b568",
   "prepared_at": "2026-12-25T20:59:18.742539+00:00",
-  "mode": "autonomous"
+  "mode": "autonomous",
+  "hashtags_fixed_at": "2026-12-27T21:09:55.320602+00:00"
 }

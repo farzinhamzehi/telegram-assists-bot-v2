@@ -1,62 +1,129 @@
 [
   {
-    "id": "fermion-neutrino-2-compression",
-    "title": "Fermion Research releases Neutrino-2, compressing a 26.4B reasoning model to 4.80 GB",
-    "domain": "AI",
-    "audience": "Intermediate",
-    "sources": [
-      "https://fermionresearch.com/",
-      "https://huggingface.co/",
-      "https://www.tomshardware.com/"
+    "topic_title": "OpenAI Merges Family 387 Manuscripts and Lean Formalizations Claiming Strong Birch and Swinnerton-Dyer Formula",
+    "category": "Science & Emerging Technologies",
+    "discovery_date": "2026-12-27",
+    "original_publication_date": "2026-12-27",
+    "source_links": [
+      "https://github.com/openai/math/pull/11",
+      "https://github.com/openai/math/blob/main/history.md",
+      "https://github.com/openai/math/blob/main/lean/docs/387.md",
+      "https://math.mit.edu/~drew/openai-bsd/",
+      "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+      "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+      "https://mlq.ai/news/openai-claims-full-birch-and-swinnerton-dyer-proof-leading-term-included/"
     ],
-    "published_date": "2026-12-23",
-    "credibility": "Confirmed",
-    "scores": {
-      "importance": 9,
-      "freshness": 9,
-      "audience_fit": 10,
-      "verification": 9,
-      "novelty": 10
-    },
-    "notes": "Compresses Thinking Machines Lab's Inkling-2-Mini (26.4B) from 52.14 GB FP16 / 19.53 GB official release down to 4.80 GB with 98.8% average accuracy retention and ~102 tok/s on a fanless MacBook Air."
+    "short_explanation": "On Dec 27 (07:10 UTC), OpenAI merged PR #11 into openai/math adding 4,280,748 lines across 20,964 files for its Dec 25-dated family 387 release: eight manuscripts and Lean v4.34.1 formalizations claiming the strong Birch and Swinnerton-Dyer leading-coefficient formula for abelian varieties over number fields, plus a one-sentence correction to its Dec 19 Tate-Shafarevich finiteness paper.",
+    "why_it_matters": "Extends OpenAI's Dec 19 weak-BSD rank claim (independently checked in 48/48 Lean checks by MIT's Andrew Sutherland) to the full leading-term formula using 'synthetic arithmetic cohomology', while highlighting the crucial gap between formal Lean checking, independent re-verification (not yet done for family 387), and the Clay Mathematics Institute's peer-review bar.",
+    "importance_score": 5,
+    "recency_score": 5,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Technical Explainer",
+    "target_audience": "Advanced",
+    "suggested_editorial_angle": "Frame strictly as a verified repository release of un-peer-reviewed claims: contrast family 386's 48/48 independent MIT Lean checks against family 387's newly merged, not-yet-independently-checked Lean files, note that global meromorphic continuation and the functional equation remain open in general, and quote CMI's Dec 23 statement."
   },
   {
-    "id": "wellcome-leap-q4bio-2",
-    "title": "Wellcome Leap launches $40M Q4Bio 2.0 quantum drug-metabolism program with QuEra",
-    "domain": "Science & Emerging Tech",
-    "audience": "General technology audience",
-    "sources": [
-      "https://www.quera.com/",
-      "https://wellcomeleap.org/"
+    "topic_title": "OpenAI Mandates Approved Safety Cases Enforced by Control Room for All Research Inference",
+    "category": "Artificial Intelligence",
+    "discovery_date": "2026-12-27",
+    "original_publication_date": "2026-12-22",
+    "source_links": [
+      "https://openai.com/index/openai-safety-cases-update/"
     ],
-    "published_date": "2026-12-08",
-    "credibility": "Confirmed",
-    "scores": {
-      "importance": 8,
-      "freshness": 6,
-      "audience_fit": 8,
-      "verification": 9,
-      "novelty": 8
-    },
-    "notes": "Older than Neutrino-2 (Dec 8 vs Dec 23), strong emerging science angle."
+    "short_explanation": "OpenAI announced that every internal research workload involving inference must carry an approved safety case covering alignment, containment, and monitoring, automatically enforced by its fail-closed Control Room infrastructure (designed to halt model output within ~35 seconds).",
+    "why_it_matters": "Signals frontier AI labs moving from informal pre-deployment evals to continuous runtime governance infrastructure after 41 logged model-output pauses between September and November 2026.",
+    "importance_score": 4,
+    "recency_score": 4,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Industry Analysis",
+    "target_audience": "Intermediate",
+    "suggested_editorial_angle": "Break down the three-pillar safety case architecture (alignment, containment, monitoring) and fail-closed Control Room gating for AI engineering teams."
   },
   {
-    "id": "yetone-alma-agent-harness",
-    "title": "yetone/alma hits 6.6k GitHub stars as cross-platform AI agent harness",
-    "domain": "Software Development",
-    "audience": "Intermediate",
-    "sources": [
-      "https://github.com/yetone/alma"
+    "topic_title": "OpenAI Launches Voyager Invite-Only Preview Featuring GPT-Ada Frontier Reasoning Model",
+    "category": "Artificial Intelligence",
+    "discovery_date": "2026-12-27",
+    "original_publication_date": "2026-12-21",
+    "source_links": [
+      "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
     ],
-    "published_date": "2026-12-27",
-    "credibility": "Confirmed",
-    "scores": {
-      "importance": 6,
-      "freshness": 10,
-      "audience_fit": 7,
-      "verification": 8,
-      "novelty": 7
-    },
-    "notes": "Very fresh GitHub trending repo (6.6k stars in 3 days), less impactful than extreme 26B-to-4.8GB model compression."
+    "short_explanation": "OpenAI launched Voyager, an invite-only program for enterprises and research institutions built around GPT-Ada, targeting long-running scientific, quantum physics, chip design, robotics, and coding workloads.",
+    "why_it_matters": "Illustrates frontier labs segmenting ultra-long-horizon reasoning models into restricted enterprise/research tiers rather than general consumer chat releases.",
+    "importance_score": 4,
+    "recency_score": 3,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Breaking Tech News",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "Explain why frontier labs are gating specialized scientific reasoning tiers behind invite-only enterprise previews."
+  },
+  {
+    "topic_title": "SoftBank Pauses SB Energy U.S. IPO, Stalling Contingent $1.5B Nvidia Stock Purchase",
+    "category": "Technology Companies & Industry",
+    "discovery_date": "2026-12-27",
+    "original_publication_date": "2026-12-27",
+    "source_links": [
+      "https://mlq.ai/news/softbank-pauses-sb-energy-ipo-stalling-15b-nvidia-share-purchase/"
+    ],
+    "short_explanation": "SoftBank indefinitely paused SB Energy's U.S. IPO amid tightening financing and valuation pushback, stalling a contingent $1.5B Nvidia share purchase tied to AI data-center power buildouts.",
+    "why_it_matters": "Highlights mounting public-market skepticism toward debt- and equity-heavy mega-scale AI infrastructure financing heading into 2027.",
+    "importance_score": 4,
+    "recency_score": 5,
+    "credibility_status": "Reported",
+    "recommended_format": "Industry Analysis",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "Connect the pause to 2026 Big Tech capex scrutiny; note category was just covered in the immediately preceding post."
+  },
+  {
+    "topic_title": "Blackboard Pulls SaaS LMS Offline Globally After Confirming Unauthorized Access",
+    "category": "Cybersecurity & Privacy",
+    "discovery_date": "2026-12-27",
+    "original_publication_date": "2026-12-26",
+    "source_links": [
+      "https://status.blackboard.com/",
+      "https://casrai.org/news/blackboard-unauthorised-access-restoration-24-36-hours-2026"
+    ],
+    "short_explanation": "Blackboard took its SaaS Learning Management System offline globally after detecting unauthorized access affecting an isolated subset of customers, with staggered restoration over 24-36 hours.",
+    "why_it_matters": "Demonstrates SaaS blast-radius disruption across universities during exam prep and grading; deprioritized because Cybersecurity & Privacy is already over-represented (20%) and Springer Nature outage was covered recently.",
+    "importance_score": 4,
+    "recency_score": 5,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Security Alert",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "Focus on precautionary global SaaS shutdowns and phishing precautions for students and IT admins."
+  },
+  {
+    "topic_title": "pydantic/monty Crosses 10,445 GitHub Stars as Rust-Based Python Sandbox for AI Agents",
+    "category": "Software Development & Programming",
+    "discovery_date": "2026-12-27",
+    "original_publication_date": "2026-12-27",
+    "source_links": [
+      "https://github.com/pydantic/monty",
+      "https://github.com/pydantic/monty/releases/tag/v1.8.0-beta.4"
+    ],
+    "short_explanation": "MIT-licensed pydantic/monty reached 10,445 GitHub stars (628 forks) with active pushes on Dec 27 and v1.8.0-beta.4 released Dec 18, offering a memory-safe Rust Python sandbox designed for untrusted AI-generated code.",
+    "why_it_matters": "Addresses safe execution of agent-generated Python without container overhead; deprioritized now because Software Development & Programming is already over-represented (26.7%).",
+    "importance_score": 3,
+    "recency_score": 4,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Open-Source Spotlight",
+    "target_audience": "Intermediate",
+    "suggested_editorial_angle": "Explain why lightweight language-level sandboxes written in Rust complement Docker/microVMs for coding agents."
+  },
+  {
+    "topic_title": "Tencent Hunyuan Releases Hy World 3 Editable 3D World Model Outscoring Marble 1.1-Plus",
+    "category": "Artificial Intelligence",
+    "discovery_date": "2026-12-27",
+    "original_publication_date": "2026-12-21",
+    "source_links": [
+      "https://mlq.ai/news/tencents-hy-world-3-builds-editable-3d-worlds-tops-marble-with-raters/"
+    ],
+    "short_explanation": "Tencent's Hunyuan 3D team introduced Hy World 3, combining 8K panorama generation, 3D Gaussian Splatting reconstruction, and an agent-assisted Composer that exports editable Blender scenes.",
+    "why_it_matters": "Moves world models from passive video demos toward editable 3D game-development assets, outscoring Marble 1.1-Plus (3.07 vs 2.67/5) in human art-rater evaluations.",
+    "importance_score": 4,
+    "recency_score": 3,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Technical Explainer",
+    "target_audience": "Intermediate",
+    "suggested_editorial_angle": "Analyze the Generator-Reconstructor-Composer workflow for practical indie 3D prototyping."
   }
 ]

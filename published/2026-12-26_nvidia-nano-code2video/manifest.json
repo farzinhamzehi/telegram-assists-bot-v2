@@ -10,7 +10,8 @@
   "media_paths": [
     "drafts/2026-12-26_nvidia-nano-code2video/media/nano-code2video-hero.jpg"
   ],
-  "sha256": "1451b2f4c37ec6f395d8678ea300b4817fee9f3e10ff51295cb62db0ea754a25",
+  "sha256": "01564ff4d9ec1f2902b22f6b21410beb7f64a03530e7cb22cd6c420213f9bd09",
   "prepared_at": "2026-12-26T10:00:08.225431+00:00",
-  "mode": "autonomous"
+  "mode": "autonomous",
+  "hashtags_fixed_at": "2026-12-27T21:09:55.320602+00:00"
 }

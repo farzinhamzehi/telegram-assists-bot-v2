@@ -71,16 +71,18 @@ Open-source projects and developer tools are covered **only** when they carry ge
 
 ### Emoji & Hashtag Rules
 - **Emojis:** Purposeful visual anchors only (1 hook emoji + optional 3–5 bullet markers like `✅`, `🔹`, `🚨`, `👉`). Never spam emojis mid-sentence.
-- **Hashtags:** Use **3 to 5** canonical hashtags at the end of the post (or omit for pure memes if appropriate). Normalize variants:
-  - Use `#جاوااسکریپت` (not `#جاوا_اسکریپت`), `#هوش_مصنوعی`, `#امنیت`, `#گیت_هاب`, `#اوپن_سورس`, `#برنامه‌نویسی`, `#ابزار`, `#فرانت_اند`, `#فکت`, `#فان`, `#آموزش`, `#خبر`.
+- **Hashtags:** Use **3 to 5** canonical hashtags at the end of the post (or omit for pure memes if appropriate), **Persian hashtags first**. **CRITICAL Telegram Rule — NEVER put ZWNJ (`U+200C` / `نیم‌فاصله`) inside hashtags!** Telegram splits hashtag entities on `U+200C` (e.g., `#برنامه‌نویسی` breaks into `#برنامه`). Always use underscores (`_`) instead of ZWNJ inside hashtags:
+  - Canonical tags: `#هوش_مصنوعی`, `#امنیت_سایبری` / `#امنیت`, `#گیت_هاب`, `#اوپن_سورس`, `#متن_باز`, `#برنامه_نویسی`, `#سخت_افزار`, `#آسیب_پذیری`, `#توسعه_نرم_افزار`, `#مهندسی_نرم_افزار`, `#شرکت_های_فناوری`, `#قانون_گذاری`, `#نیمه_رسانا`, `#روز_صفر`, `#جاوااسکریپت`, `#فرانت_اند`, `#بک_اند`, `#ابزار`, `#فکت`, `#فان`, `#آموزش`, `#خبر`.
+- **Canonical `meta.json` Schema (Required Keys):**
+  - `slug` (`YYYY-MM-DD_<short-slug>`), `title`, `category` (exact one of the 7 domains in `EDITORIAL_MIX.md`), `audience` (`Beginner` | `Intermediate` | `Advanced` | `General technology audience`), `credibility_status` (`Confirmed` | `Reported`), `template`, `event_date` (`YYYY-MM-DD`), `publication_date` (`YYYY-MM-DD`), `research_notes` (`research/<slug>.md`), `sources` (direct canonical article/advisory/repo URLs — never shorteners or generic news homepages), `parse_mode` (`"HTML"`), `intended_action` (`"sendPhoto"` | `"sendVideo"` | `"sendMessage"` | `"sendMediaGroup"`), `media_paths` (repo-relative `media/generated/...` or `media/source/...`, PNG/JPG only for `sendPhoto`), `created_at` (ISO-8601 UTC).
 
 ---
 
 ## 5. Post Formatting & Telegram Limits
 
-- **Photo / Video Caption Limit:** **Maximum 1,024 rendered characters** (Telegram Bot API hard limit). Target **500–900 characters** for media posts so captions stay crisp and never truncate or fail `sendPhoto`.
-- **Text-Only Post Limit:** Up to **4,096 characters** (recommended **400–1,400 characters** for readability on mobile).
-- **Formatting:** Use Telegram HTML (`<b>`, `<i>`, `<code>`, `<pre>`, `<a href="...">`, `<blockquote>`) cleanly. Avoid broken Markdown escapes.
+- **CodeHub Editorial Length Policy (Autonomous Mode):** Target **350–650 rendered characters**, hard cap **`<= 750` chars** (`<= 900` chars only when containing a `<pre>` code block).
+- **Telegram Bot API Hard Limits:** Photo / video caption **`<= 1,024` UTF-16 code units** (text-only `<= 4,096`). Both Unicode codepoints and UTF-16 units are enforced automatically.
+- **Formatting:** Use Telegram HTML (`<b>`, `<i>`, `<code>`, `<pre>`, `<a href="...">`, `<blockquote>`, `<tg-spoiler>`) cleanly. Escape literal `<`, `>`, and `&` (`&amp;` inside `href` query strings). Avoid broken Markdown escapes.
 - **Links:** Always use direct canonical URLs (`https://github.com/...`, `https://docs...`). **Never use opaque URL shorteners** (`b2n.ir`, `bit.ly`, etc.). Always disable Telegram link preview cards (`link_preview_options: {"is_disabled": true}`) on `sendMessage` so external website preview images do not clutter posts.
 - **Footer Signature:** Use `🔴 <a href="https://t.me/codeeehub">&lt;CodeHub/&gt;</a>` consistently (which renders in Telegram as `🔴 <CodeHub/>` linked to `@codeeehub`). Note: in Telegram HTML, `<` and `>` inside `<CodeHub/>` **must** be escaped as `&lt;CodeHub/&gt;`.
 

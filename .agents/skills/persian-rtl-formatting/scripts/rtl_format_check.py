@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Persian RTL & Unicode Bidirectional validator/normalizer for CodeHub Telegram HTML."""
+"""Persian RTL, Telegram hashtag safety, orthography, & Unicode BiDi validator/normalizer."""
 
 from __future__ import annotations
 
@@ -9,6 +9,11 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[4]
+if str(ROOT / "scripts") not in sys.path:
+    sys.path.insert(0, str(ROOT / "scripts"))
+import codehub_schema  # noqa: E402
 
 LRI = "\u2066"
 RLI = "\u2067"
@@ -29,7 +34,6 @@ PERSIAN_CHAR_RE = re.compile(r"[\u0600-\u06ff]")
 LATIN_WORD_RE = re.compile(r"[A-Za-z][A-Za-z0-9_.+-]*")
 
 # Tokens with internal/trailing symbols that often misorder in RTL
-# Must capture FULL version/dotted tokens (e.g. GPT-Live-1.2, GPT-6.3, Claude-3.5-Sonnet, Next.js, C++, C#, .NET, CVE-2026-126187)
 AMBIGUOUS_LTR_TOKEN_RE = re.compile(
     r"(?<![A-Za-z0-9\u2066\u2068/.])"
     r"(?:C\+\+|C#|\.[A-Za-z][A-Za-z0-9.+-]*|[A-Za-z][A-Za-z0-9]*(?:[-.][A-Za-z0-9]+)+)"
@@ -37,6 +41,12 @@ AMBIGUOUS_LTR_TOKEN_RE = re.compile(
 )
 
 HTML_TOKEN_RE = re.compile(r"(<[^>]+>)")
+PROTECTED_SPAN_RE = re.compile(r"(https?://[^\s<>\"']+|#[A-Za-z0-9_\u0600-\u06ff\u200c]+)")
+ARABIC_CHARS_MAP = str.maketrans({"ي": "ی", "ك": "ک", "ة": "ه"})
+MISSING_ZWNJ_MI_RE = re.compile(r"(?<![\u0600-\u06ff\u200c])(ن?می) +([\u0600-\u06ff]{2,})")
+SPACE_BEFORE_PUNCT_RE = re.compile(r"([\u0600-\u06ff]) +([،؛؟!]|\.(?!\.))")
+ASCII_COMMA_BETWEEN_FA_RE = re.compile(r"([\u0600-\u06ff\u06f0-\u06f9]) *, *([\u0600-\u06ff\u06f0-\u06f9])")
+PERSIAN_THOUSANDS_ASCII_COMMA_RE = re.compile(r"([\u06f0-\u06f9]),([\u06f0-\u06f9]{3})(?![\u06f0-\u06f9])")
 
 
 def first_strong_bidi(text: str) -> tuple[str | None, str]:
@@ -82,23 +92,46 @@ def check_balanced_isolates(text: str) -> list[str]:
 
 def check_protected_spans(raw_html: str) -> list[str]:
     issues: list[str] = []
-    # Check href URLs
     for m in re.finditer(r'href="([^"]*)"', raw_html):
         if any(c in ALL_BIDI_CHARS for c in m.group(1)):
             issues.append(f"Invisible BiDi character inside URL href: {m.group(1)!r}")
-    # Check bare URLs
     for m in re.finditer(r"https?://[^\s<>\"']+", raw_html):
         if any(c in ALL_BIDI_CHARS for c in m.group(0)):
             issues.append(f"Invisible BiDi character inside bare URL: {m.group(0)!r}")
-    # Check hashtags
     for m in re.finditer(r"#[^\s<>]+", strip_html(raw_html)):
         if any(c in ALL_BIDI_CHARS for c in m.group(0)):
             issues.append(f"Invisible BiDi character inside hashtag: {m.group(0)!r}")
-    # Check code/pre blocks
-    for m in re.finditer(r"<(code|pre)>(.*?)</\1>", raw_html, re.S):
+    for m in re.finditer(r"<(code|pre)(?:\s[^>]*)?>(.*?)</\1>", raw_html, re.S):
         if any(c in ALL_BIDI_CHARS for c in m.group(2)):
             issues.append(f"Invisible BiDi character inside <{m.group(1)}> block.")
     return issues
+
+
+def check_hashtags(raw_html: str) -> list[str]:
+    """Check Telegram hashtag compatibility (no U+200C ZWNJ!) and canonical spelling."""
+    issues: list[str] = []
+    tags = codehub_schema.extract_hashtags(raw_html)
+    for tag in tags:
+        if "\u200c" in tag:
+            suggested = codehub_schema.normalize_hashtag_token(tag)
+            issues.append(
+                f"Hashtag '#{tag}' contains ZWNJ (U+200C), which breaks Telegram clickable hashtags. Use '#{suggested}'."
+            )
+            continue
+        canonical = codehub_schema.normalize_hashtag_token(tag)
+        if canonical != tag:
+            issues.append(
+                f"Non-canonical hashtag '#{tag}' detected; normalize to '#{canonical}'."
+            )
+    return issues
+
+
+def _mask_protected_inline(raw_line: str) -> str:
+    """Replace href URLs, bare URLs, and <code>...</code> inner text with neutral Latin placeholders."""
+    line = re.sub(r'href="[^"]*"', "", raw_line)
+    line = re.sub(r"<code(?:\s[^>]*)?>.*?</code>", "CODE", line, flags=re.S)
+    line = re.sub(r"https?://\S+", "URL", line)
+    return strip_html(line)
 
 
 def validate_rtl(raw_html: str) -> list[str]:
@@ -117,8 +150,11 @@ def validate_rtl(raw_html: str) -> list[str]:
     # 3. Protected spans (URLs, hashtags, code/pre)
     issues.extend(check_protected_spans(raw_html))
 
+    # 4. Telegram-safe & canonical hashtags (NO ZWNJ inside hashtags!)
+    issues.extend(check_hashtags(raw_html))
+
     # Mask <pre>...</pre> blocks before line-by-line Persian checks
-    no_pre = re.sub(r"<pre>.*?</pre>", "", raw_html, flags=re.S)
+    no_pre = re.sub(r"<pre(?:\s[^>]*)?>.*?</pre>", "", raw_html, flags=re.S)
 
     for line_no, raw_line in enumerate(no_pre.splitlines(), 1):
         plain = strip_html(raw_line).strip()
@@ -139,7 +175,7 @@ def validate_rtl(raw_html: str) -> list[str]:
         if not PERSIAN_CHAR_RE.search(plain):
             continue
 
-        # 4. Paragraph base direction (first strong character must be RTL)
+        # 5. Paragraph base direction (first strong character must be RTL)
         direction, ch = first_strong_bidi(plain)
         if direction == "L":
             lead_word = LATIN_WORD_RE.search(plain)
@@ -148,18 +184,19 @@ def validate_rtl(raw_html: str) -> list[str]:
                 f"Line {line_no}: Persian paragraph starts with English ({sample!r}), forcing LTR base direction. Introduce it in Persian first (e.g., 'شرکت {sample}' / 'مدل {sample}')."
             )
 
-        # 5. Mid-paragraph sentences starting with English after Persian sentence end
+        # 6. Mid-paragraph sentences starting with English after Persian sentence end
         for sent_m in re.finditer(r"(?:[\.؟!]\s+)([A-Za-z][A-Za-z0-9_.-]*)", plain):
-            # Ignore if preceded by a URL or domain or abbreviation like Next.js
             prefix = plain[max(0, sent_m.start() - 12) : sent_m.start()]
-            if re.search(r"[A-Za-z0-9]$", prefix):
+            # Exempt only genuine abbreviations/versions/decimals (e.g. Next.js, v1.2, 3.5)
+            # NOT sentences ending with a standalone year or number like '2026. OpenAI'
+            if re.search(r"(?:\b(?:Dr|Mr|Ms|vs|e\.g|i\.e|No|St)|\d+\.\d+|[A-Za-z])$", prefix):
                 continue
             word = sent_m.group(1)
             issues.append(
                 f"Line {line_no}: Persian sentence begins with English word {word!r}. Introduce it naturally with a Persian word first."
             )
 
-        # 6. Balanced parentheses & brackets on line
+        # 7. Balanced parentheses & brackets on line
         if plain.count("(") != plain.count(")"):
             issues.append(f"Line {line_no}: Unbalanced parentheses '(' / ')'.")
         if plain.count("[") != plain.count("]"):
@@ -167,13 +204,29 @@ def validate_rtl(raw_html: str) -> list[str]:
         if plain.count("«") != plain.count("»"):
             issues.append(f"Line {line_no}: Unbalanced Persian guillemets '«' / '»'.")
 
-        # 7. ASCII question mark directly after Persian word
-        if re.search(r"[\u0600-\u06ff]\s*\?", plain):
+        # 8. Orthography & punctuation inside Persian prose (excluding URLs & <code>)
+        prose = _mask_protected_inline(raw_line)
+        if re.search(r"[\u0600-\u06ff]\s*\?", prose):
+            issues.append(f"Line {line_no}: ASCII '?' used in Persian text; use Persian '؟'.")
+        if any(c in prose for c in ("ي", "ك", "ة")):
+            issues.append(f"Line {line_no}: Arabic keyboard letter (ي/ك/ة) used in Persian text; use ی/ک/ه.")
+        m_comma = ASCII_COMMA_BETWEEN_FA_RE.search(prose)
+        if m_comma:
             issues.append(
-                f"Line {line_no}: ASCII '?' used in Persian text; use Persian '؟'."
+                f"Line {line_no}: ASCII ',' inside Persian text ({m_comma.group(0)!r}); use '٬' for thousands or '،' between clauses."
+            )
+        m_space_p = SPACE_BEFORE_PUNCT_RE.search(prose)
+        if m_space_p:
+            issues.append(
+                f"Line {line_no}: Extra space before Persian punctuation ({m_space_p.group(0)!r})."
+            )
+        m_mi = MISSING_ZWNJ_MI_RE.search(prose)
+        if m_mi:
+            issues.append(
+                f"Line {line_no}: Missing ZWNJ (نیم‌فاصله) in '{m_mi.group(1)} {m_mi.group(2)}'; write '{m_mi.group(1)}\u200c{m_mi.group(2)}'."
             )
 
-        # 8. Excessive invisible BiDi marks (> 8 isolates per line signals blind insertion)
+        # 9. Excessive invisible BiDi marks
         bidi_count = sum(1 for c in raw_line if c in (LRI, RLI, FSI, PDI))
         if bidi_count > 12:
             issues.append(
@@ -183,9 +236,31 @@ def validate_rtl(raw_html: str) -> list[str]:
     return issues
 
 
+def _normalize_text_segment(seg: str) -> str:
+    """Normalize a non-HTML text segment while keeping embedded URLs and hashtags untouched by LRI/PDI."""
+    parts = PROTECTED_SPAN_RE.split(seg)
+    out: list[str] = []
+    for part in parts:
+        if not part:
+            continue
+        if part.startswith(("http://", "https://")):
+            out.append(part)
+        elif part.startswith("#"):
+            # Telegram-safe hashtag normalization (ZWNJ -> '_' + canonical spelling)
+            canon = codehub_schema.normalize_hashtag_token(part[1:])
+            out.append(f"#{canon}")
+        else:
+            s = part.translate(ARABIC_CHARS_MAP)
+            s = PERSIAN_THOUSANDS_ASCII_COMMA_RE.sub(r"\1٬\2", s)
+            s = SPACE_BEFORE_PUNCT_RE.sub(r"\1\2", s)
+            s = MISSING_ZWNJ_MI_RE.sub(lambda m: f"{m.group(1)}\u200c{m.group(2)}", s)
+            s = AMBIGUOUS_LTR_TOKEN_RE.sub(lambda m: f"{LRI}{m.group(0)}{PDI}", s)
+            out.append(s)
+    return "".join(out)
+
+
 def normalize_rtl(raw_html: str) -> str:
-    """Safely isolate ambiguous LTR-with-punctuation tokens using LRI/PDI outside tags/URLs/code/hashtags."""
-    # Remove forbidden overrides and existing LRI/PDI isolates before clean re-isolation
+    """Safely normalize BiDi isolates, hashtags (no ZWNJ), Arabic letters, and Persian punctuation."""
     cleaned = raw_html
     for ch in set(FORBIDDEN_BIDI) | {LRI, PDI}:
         cleaned = cleaned.replace(ch, "")
@@ -193,7 +268,7 @@ def normalize_rtl(raw_html: str) -> str:
     out_lines: list[str] = []
     in_pre = False
     for line in cleaned.splitlines():
-        if "<pre>" in line:
+        if re.search(r"<pre(?:\s[^>]*)?>", line):
             in_pre = True
         if in_pre:
             out_lines.append(line)
@@ -202,7 +277,23 @@ def normalize_rtl(raw_html: str) -> str:
             continue
 
         plain = strip_html(line).strip()
-        if not plain or is_footer_line(plain) or is_hashtag_line(plain) or not PERSIAN_CHAR_RE.search(plain):
+        if not plain or is_footer_line(plain):
+            out_lines.append(line)
+            continue
+
+        if is_hashtag_line(plain):
+            norm_tags = [
+                f"#{codehub_schema.normalize_hashtag_token(t[1:])}"
+                for t in plain.split()
+            ]
+            # Move Persian hashtags before English hashtags while preserving relative order
+            fa_tags = [t for t in norm_tags if PERSIAN_CHAR_RE.search(t)]
+            en_tags = [t for t in norm_tags if not PERSIAN_CHAR_RE.search(t)]
+            ordered = list(dict.fromkeys(fa_tags + en_tags))
+            out_lines.append(" ".join(ordered))
+            continue
+
+        if not PERSIAN_CHAR_RE.search(plain):
             out_lines.append(line)
             continue
 
@@ -223,16 +314,7 @@ def normalize_rtl(raw_html: str) -> str:
             if in_protected_tag:
                 new_parts.append(part)
                 continue
-            # Wrap ambiguous LTR-with-punctuation tokens if not already isolated and not part of URL/hashtag
-            def _wrap(m: re.Match[str]) -> str:
-                tok = m.group(0)
-                return f"{LRI}{tok}{PDI}"
-
-            # Skip segments containing http:// or https:// or #
-            if "http://" in part or "https://" in part or "#" in part:
-                new_parts.append(part)
-            else:
-                new_parts.append(AMBIGUOUS_LTR_TOKEN_RE.sub(_wrap, part))
+            new_parts.append(_normalize_text_segment(part))
         out_lines.append("".join(new_parts))
 
     return "\n".join(out_lines) + ("\n" if raw_html.endswith("\n") else "")
@@ -241,7 +323,7 @@ def normalize_rtl(raw_html: str) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Validate/normalize Persian RTL formatting for Telegram HTML.")
     parser.add_argument("path", type=Path, help="Path to post.html or draft directory")
-    parser.add_argument("--normalize", action="store_true", help="Apply safe LRI/PDI isolation in place before validating")
+    parser.add_argument("--normalize", action="store_true", help="Apply safe normalization in place before validating")
     args = parser.parse_args()
 
     target = args.path / "post.html" if args.path.is_dir() else args.path
@@ -255,7 +337,7 @@ def main() -> int:
         if normalized != raw:
             target.write_text(normalized, encoding="utf-8")
             raw = normalized
-            print(f"NORMALIZED ({target}): Applied targeted LRI/PDI isolation.")
+            print(f"NORMALIZED ({target}): Applied targeted RTL, hashtag, and orthography normalization.")
 
     issues = validate_rtl(raw)
     if issues:
@@ -264,7 +346,7 @@ def main() -> int:
             print(f"  - {item}", file=sys.stderr)
         return 1
 
-    print(f"PASS ({target}): Persian RTL directionality and BiDi hygiene verified.")
+    print(f"PASS ({target}): Persian RTL directionality, hashtag safety, and BiDi hygiene verified.")
     return 0
 
 

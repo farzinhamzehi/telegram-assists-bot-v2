@@ -34,7 +34,9 @@ Telegram computes paragraph base direction (`P2`/`P3` in the Unicode Bidirection
 3. **Persian Punctuation in Persian Prose:** Use Persian comma `،`, question mark `؟`, and semicolon `؛` (not ASCII `,`, `?`, `;`) inside Persian sentences.
 4. **Hashtag & Source Lines:**
    - Always place **Persian hashtags first** on the hashtag line (`#هوش_مصنوعی #خبر #OpenAI`, never `#OpenAI #هوش_مصنوعی`).
-   - Always start source lines with a Persian label (`منابع: ...`).
+   - **NEVER use ZWNJ (`U+200C`) inside hashtags** — Telegram breaks hashtag parsing on `U+200C`. Use underscores (`#برنامه_نویسی`, `#سخت_افزار`, `#آسیب_پذیری`, `#متن_باز`, `#گیت_هاب`).
+   - Always start source lines with a Persian label (`منابع: ...`, or `منبع: ...` for one link).
+   - Use Persian `ی`/`ک`/`ه` (never Arabic `ي`/`ك`/`ة`), Persian thousands separator `٬` (never ASCII `,` inside Persian numbers), and no extra spaces before `،`/`؛`/`؟`/`!`.
 
 ---
 

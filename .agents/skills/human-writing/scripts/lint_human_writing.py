@@ -54,6 +54,19 @@ BOLD_EMOJI_BULLET_RE = re.compile(
 )
 
 
+PLACEHOLDER_PATTERNS = [
+    re.compile(r"\b(?:TODO|TBD|FIXME)\b"),
+    re.compile(r"\[NEEDS VERIFICATION[^\]]*\]", re.IGNORECASE),
+    re.compile(r"\{\{[^}]+\}\}"),
+    re.compile(r"lorem ipsum", re.IGNORECASE),
+]
+
+
+def _normalize_match_text(s: str) -> str:
+    s = s.replace("ي", "ی").replace("ك", "ک").replace("ة", "ه")
+    return re.sub(r"[\u200c\s]+", "", s)
+
+
 def strip_footer(text: str) -> str:
     lines = text.strip().splitlines()
     while lines and (
@@ -69,15 +82,21 @@ def lint_text(raw_html: str) -> list[str]:
     issues: list[str] = []
     body_html = strip_footer(raw_html)
     body_plain = html.unescape(re.sub(r"<[^>]+>", "", body_html))
+    body_norm = _normalize_match_text(body_plain)
 
     for phrase in BANNED_PHRASES:
-        if phrase in body_plain:
+        if _normalize_match_text(phrase) in body_norm:
             issues.append(f"Banned AI cliché detected: {phrase!r}")
 
     for pat in AD_COPY_PATTERNS:
         m = pat.search(body_plain)
         if m:
             issues.append(f"Promotional / ad-copy hook detected: {m.group(0)!r}")
+
+    for pat in PLACEHOLDER_PATTERNS:
+        m = pat.search(body_plain)
+        if m:
+            issues.append(f"Unresolved placeholder/draft artifact detected: {m.group(0)!r}")
 
     bold_bullets = BOLD_EMOJI_BULLET_RE.findall(body_html)
     if len(bold_bullets) >= 3:

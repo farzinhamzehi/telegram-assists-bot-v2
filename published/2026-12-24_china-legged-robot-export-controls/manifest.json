@@ -10,7 +10,8 @@
   "media_paths": [
     "media/2026-12-24_china-legged-robot-export-controls/cover.jpg"
   ],
-  "sha256": "56dbb6b7836d9edcf343cf56199ee943315da4a53bf1bb3ffe92b438f6c50745",
+  "sha256": "fb430a04117a1e392a89b1677f585774862c4ab7615171e30968fc79d71c09e3",
   "prepared_at": "2026-12-24T18:58:55.534574+00:00",
-  "mode": "autonomous"
+  "mode": "autonomous",
+  "hashtags_fixed_at": "2026-12-27T21:09:55.320602+00:00"
 }

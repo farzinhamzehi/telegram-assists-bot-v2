@@ -16,8 +16,9 @@ description: >-
    - Include important technical details without overwhelming the declared audience.
    - Separate confirmed facts from editorial analysis, and link primary sources directly.
    - Format cleanly with Telegram HTML (`<b>`, `<i>`, `<code>`, `<pre>`, `<a href="...">`, `<blockquote>`), 3–5 normalized hashtags, and the channel signature (`🔴 <a href="https://t.me/codeeehub">&lt;CodeHub/&gt;</a>`).
-4. **Enforce Length Limits:**
-   - Media post (photo/video): **<= 1,024 rendered characters** (target 500–900).
-   - Text-only post: **<= 4,096 rendered characters** (target 400–1,400).
-5. **Save Draft Package:** Write `drafts/<slug>/post.html` and `drafts/<slug>/meta.json` (title, slug, pillar, template, audience, parse_mode="HTML", intended_action, media_paths, sources).
+4. **Enforce Length Limits & Telegram-Safe Hashtags:**
+   - Editorial cap: target **350–650 rendered chars**, hard cap **`<= 750`** (**`<= 900`** only with a `<pre>` code block). Telegram API hard cap: `<= 1,024` UTF-16 code units for media captions.
+   - **Hashtags:** 3–5 Persian-first hashtags using **underscores (`_`), NEVER ZWNJ (`U+200C`)** (Telegram breaks `#برنامه‌نویسی` into `#برنامه`; write `#برنامه_نویسی`, `#سخت_افزار`, `#آسیب_پذیری`, `#متن_باز`, `#گیت_هاب`).
+   - **Sources:** Start line with `منابع:` (or `منبع:` for 1 link) using direct canonical article/advisory/repo URLs (never shorteners or generic news homepages).
+5. **Save Draft Package (Canonical Schema):** Write `drafts/<slug>/post.html` and `drafts/<slug>/meta.json` with exact canonical keys: `slug`, `title`, `category` (one of the 7 domains in `EDITORIAL_MIX.md`), `audience`, `credibility_status` (`Confirmed` | `Reported`), `template`, `event_date`, `publication_date`, `research_notes` (`research/<slug>.md`), `sources`, `parse_mode: "HTML"`, `intended_action: "sendPhoto"`, `media_paths`, `created_at`.
 6. **Mandatory Handoff to `human-writing`:** Before sending any draft to `quality-review`, run the `human-writing` skill on `drafts/<slug>/post.html` to remove AI patterns, improve sentence rhythm and paragraph flow, and ensure natural CodeHub Persian without altering technical facts.

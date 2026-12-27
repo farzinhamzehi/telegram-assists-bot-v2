@@ -10,7 +10,8 @@
   "media_paths": [
     "media/generated/2026-12-25_quantum-catdv-zero-days-cisa.png"
   ],
-  "sha256": "8bc562fb7d34e108e1b84285702312af984d008a382e76487b8777771ff493a0",
+  "sha256": "62862465b940372f6c0657530f83e1e5d3efa8877fca964b316d9a53e4578ebd",
   "prepared_at": "2026-12-25T10:00:02.794003+00:00",
-  "mode": "autonomous"
+  "mode": "autonomous",
+  "hashtags_fixed_at": "2026-12-27T21:09:55.320602+00:00"
 }

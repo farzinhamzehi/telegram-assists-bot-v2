@@ -10,7 +10,8 @@
   "media_paths": [
     "media/generated/2026-12-27_coinbase-deposit-bug-theft.jpg"
   ],
-  "sha256": "3c3cd7b803e45b2720d203084a1811821f57b723d93900caed0d28376adabdea",
+  "sha256": "50cf196eaf49ce2ee8d0e58a89c24623ce965512de002ae0bc0d8853bcec9259",
   "prepared_at": "2026-12-27T09:02:28.413791+00:00",
-  "mode": "autonomous"
+  "mode": "autonomous",
+  "hashtags_fixed_at": "2026-12-27T21:09:55.320602+00:00"
 }

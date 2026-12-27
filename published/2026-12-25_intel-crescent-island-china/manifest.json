@@ -10,7 +10,8 @@
   "media_paths": [
     "media/generated/2026-12-25_intel-crescent-island-china.jpg"
   ],
-  "sha256": "771c058c3dbcc149cff8759d45341564e7c598f78d70ee506038f22666d18491",
+  "sha256": "dd92d0a933b187df4d5933254c212a5a24581f38f4b2c038552394898c712df4",
   "prepared_at": "2026-12-25T03:59:21.535638+00:00",
-  "mode": "autonomous"
+  "mode": "autonomous",
+  "hashtags_fixed_at": "2026-12-27T21:09:55.320602+00:00"
 }

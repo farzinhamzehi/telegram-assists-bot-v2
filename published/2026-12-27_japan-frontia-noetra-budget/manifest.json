@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-27_japan-frontia-noetra-budget",
+  "title": "Japan Cabinet Adopts ¥857.7B Draft FY2027 Budget for FRONTia/Noetra Physical AI & Robotics Foundation Models",
+  "pillar": "Technology Companies & Industry",
+  "audience": "General technology audience",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 689,
+  "media_paths": [
+    "media/generated/2026-12-27_japan-frontia-noetra-budget.jpg"
+  ],
+  "sha256": "6d0203aa0363e3d0430c1aaaaddc8e9d864692158570a98c2e3bbf137d7e7c2c",
+  "prepared_at": "2026-12-27T19:29:26.807796+00:00",
+  "mode": "autonomous"
+}

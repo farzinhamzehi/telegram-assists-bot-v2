@@ -1,43 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-27T14:58:22.796519+00:00",
-  "last_run_completed_at": "2026-12-27T15:01:04.976892+00:00",
-  "last_publish_at": "2026-12-27T15:01:04.976892+00:00",
-  "last_published_slug": "2026-12-27_fermion-neutrino-2-compression",
-  "last_message_id": 461,
-  "next_due_at": "2026-12-27T16:01:04.976892+00:00",
+  "last_run_started_at": "2026-12-27T20:35:46.304160+00:00",
+  "last_run_completed_at": "2026-12-27T20:47:37.385313+00:00",
+  "last_publish_at": "2026-12-27T19:29:26.814345+00:00",
+  "last_published_slug": "2026-12-27_japan-frontia-noetra-budget",
+  "last_message_id": 462,
+  "next_due_at": "2026-12-27T20:29:26.814345+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 86,
-    "published": 87,
-    "failed": 0,
+    "runs": 88,
+    "published": 88,
+    "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
-    "quality_failures": 20
+    "quality_failures": 20,
+    "completed_no_publish": 1
   },
   "recent_runs": [
-    {
-      "at": "2026-12-25T21:59:33.989299+00:00",
-      "status": "quality_failed",
-      "slug": "2026-12-25_sam-altman-federal-ai-agency",
-      "message_id": null,
-      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
-    },
-    {
-      "at": "2026-12-25T21:59:48.673451+00:00",
-      "status": "published",
-      "slug": "2026-12-25_sam-altman-federal-ai-agency",
-      "message_id": 422,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-25T22:59:36.338193+00:00",
-      "status": "published",
-      "slug": "2026-12-25_artex-ai-agents-us-gov",
-      "message_id": 423,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-25T23:58:55.618527+00:00",
       "status": "published",
@@ -366,6 +346,27 @@
       "slug": "2026-12-27_fermion-neutrino-2-compression",
       "message_id": 461,
       "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T19:26:20.055028+00:00",
+      "status": "failed",
+      "slug": "2026-12-27_japan-frontia-noetra-budget",
+      "message_id": null,
+      "detail": "Blocked: missing TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID (.env absent in worktree); review.md is PASS and ready to publish."
+    },
+    {
+      "at": "2026-12-27T19:29:26.814345+00:00",
+      "status": "published",
+      "slug": "2026-12-27_japan-frontia-noetra-budget",
+      "message_id": 462,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-27T20:47:37.385313+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
     }
   ],
   "in_progress": null

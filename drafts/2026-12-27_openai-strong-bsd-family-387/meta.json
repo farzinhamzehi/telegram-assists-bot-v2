@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-27_openai-strong-bsd-family-387",
+  "title": "OpenAI Merges Family 387 Manuscripts and Lean Formalizations Claiming Strong Birch and Swinnerton-Dyer Formula",
+  "category": "Science & Emerging Technologies",
+  "template": "templates/06-technology-news.md",
+  "audience": "Advanced",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-27",
+  "publication_date": "2026-12-27",
+  "research_notes": "research/2026-12-27_openai-strong-bsd-family-387.md",
+  "sources": [
+    "https://github.com/openai/math/pull/11",
+    "https://github.com/openai/math/blob/main/lean/docs/387.md",
+    "https://math.mit.edu/~drew/openai-bsd/",
+    "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+    "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-27_openai-strong-bsd-family-387.jpg"
+  ],
+  "created_at": "2026-12-27T20:43:39Z"
+}
