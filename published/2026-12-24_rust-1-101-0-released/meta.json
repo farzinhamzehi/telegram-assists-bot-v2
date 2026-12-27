@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-24_rust-1-101-0-released",
+  "title": "Rust 1.101.0 Released: Per-Function #[optimize] and Cargo trim-paths",
+  "category": "Software Development",
+  "template": "06-technology-news.md",
+  "primary_audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-24",
+  "publication_date": "2026-12-24",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/2026-12-24_rust-1-101-0-released/cover.jpg"
+  ],
+  "source_urls": [
+    "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"
+  ],
+  "hashtags": [
+    "#راست",
+    "#برنامه‌نویسی",
+    "#مهندسی_نرم‌افزار"
+  ]
+}

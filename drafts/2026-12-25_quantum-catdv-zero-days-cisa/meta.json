@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-25_quantum-catdv-zero-days-cisa",
+  "title": "CISA Warns of Actively Exploited Quantum CatDV Zero-Days (CVE-2026-156441, CVE-2026-156442)",
+  "domain": "Cybersecurity & Privacy",
+  "category": "Cybersecurity & Privacy",
+  "target_audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-23",
+  "coverage_date": "2026-12-25",
+  "published_at_target": "2026-12-25",
+  "format": "Security Alert + Editorial Image",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-25_quantum-catdv-zero-days-cisa.png"
+  ],
+  "sources": [
+    "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "https://nvd.nist.gov/vuln/detail/cve-2026-156441"
+  ],
+  "template": "07-security-alert.md",
+  "hashtags": [
+    "#امنیت_سایبری",
+    "#آسیب‌پذیری",
+    "#روزصفر",
+    "#سرور"
+  ]
+}

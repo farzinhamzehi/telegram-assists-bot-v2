@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_mit-google-quantum-ai-lab",
+  "title": "MIT Quantum Systems Lab to Host First On-Premises Google Quantum Computer at a University",
+  "pillar": "",
+  "audience": "General technology audience",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 700,
+  "media_paths": [
+    "media/2026-12-26_mit-google-quantum-ai-lab.jpg"
+  ],
+  "sha256": "38384a1c082d9865344ccc2d852fd11c73c17c12cb33053b6a222be0ba92a328",
+  "prepared_at": "2026-12-26T08:01:32.055999+00:00",
+  "mode": "autonomous"
+}

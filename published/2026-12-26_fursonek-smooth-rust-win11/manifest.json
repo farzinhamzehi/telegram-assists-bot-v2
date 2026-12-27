@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_fursonek-smooth-rust-win11",
+  "title": "Smooth: Native Rust Desktop Shell Replacement for Windows 11 Hits 5,300+ Stars in 2 Days",
+  "pillar": "",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 624,
+  "media_paths": [
+    "media/2026-12-26_fursonek-smooth-rust-win11/smooth-dark.jpg"
+  ],
+  "sha256": "1a0d6c5fd1f331789c9b8ee7d0447a7b74720bd86b4c53b0e44d7aa6b79fdb75",
+  "prepared_at": "2026-12-26T16:00:02.356324+00:00",
+  "mode": "autonomous"
+}

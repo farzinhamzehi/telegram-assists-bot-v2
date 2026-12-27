@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_papercut-ai-zero-day",
+  "title": "PaperCut Warns of Active AI-Generated Multi-Step Attacks on NG and MF Servers",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 641,
+  "media_paths": [
+    "media/generated/2026-12-25_papercut-ai-zero-day.jpg"
+  ],
+  "sha256": "ff00a54539140709d94813550d5da74669d66eb440982a21d6429ae4c2115295",
+  "prepared_at": "2026-12-25T04:58:47.995417+00:00",
+  "mode": "autonomous"
+}

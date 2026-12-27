@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_chipcell-esp32-lte-station",
+  "title": "پروژه ChipCell: دکل مخابراتی 4G LTE روی یک میکروکنترلر ESP32-S31",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 651,
+  "media_paths": [
+    "media/generated/2026-12-25_chipcell-esp32-lte-station.jpg"
+  ],
+  "sha256": "ad51f5677176e14c998dd805132867bd43346be233313b8f4b1b316d5535209e",
+  "prepared_at": "2026-12-25T11:58:20.821852+00:00",
+  "mode": "autonomous"
+}

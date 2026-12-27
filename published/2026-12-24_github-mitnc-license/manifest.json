@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-24_github-mitnc-license",
+  "title": "MITNC-1.0: MIT + No Claude Source-Available License Surges on GitHub",
+  "pillar": "Internet & Digital Industry",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 698,
+  "media_paths": [
+    "media/generated/2026-12-24_github-mitnc-license.jpg"
+  ],
+  "sha256": "0b20f81c34c9ab0c32299a97c2ef268d67bceb81e9c1985232ae2e7702692f9d",
+  "prepared_at": "2026-12-24T12:56:48.818631+00:00",
+  "mode": "autonomous"
+}

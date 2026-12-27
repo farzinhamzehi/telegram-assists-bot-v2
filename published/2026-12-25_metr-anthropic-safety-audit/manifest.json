@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_metr-anthropic-safety-audit",
+  "title": "ممیزی مستقل METR در شرکت Anthropic: عبور ۸۵ درصد حمله‌های شبیه‌سازی‌شده از فیلترهای خودکار",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 605,
+  "media_paths": [
+    "drafts/2026-12-25_metr-anthropic-safety-audit/cover.png"
+  ],
+  "sha256": "dc11fba867fe5141f6621b22b1d7468bbc67fc4179ff436d0b200c8298d0d978",
+  "prepared_at": "2026-12-25T14:59:36.230680+00:00",
+  "mode": "autonomous"
+}

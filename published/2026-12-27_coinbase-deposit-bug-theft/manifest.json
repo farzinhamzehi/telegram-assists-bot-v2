@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-27_coinbase-deposit-bug-theft",
+  "title": "Coinbase Confirms Deposit-Processing Bug Theft; On-Chain Analysts Estimate $85.6M Drained",
+  "pillar": "Cybersecurity & Privacy",
+  "audience": "General technology audience",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 660,
+  "media_paths": [
+    "media/generated/2026-12-27_coinbase-deposit-bug-theft.jpg"
+  ],
+  "sha256": "3c3cd7b803e45b2720d203084a1811821f57b723d93900caed0d28376adabdea",
+  "prepared_at": "2026-12-27T09:02:28.413791+00:00",
+  "mode": "autonomous"
+}

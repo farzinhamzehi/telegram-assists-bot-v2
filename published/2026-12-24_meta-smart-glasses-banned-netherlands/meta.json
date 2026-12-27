@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-24_meta-smart-glasses-banned-netherlands",
+  "title": "Dutch court bans sale of Meta smart glasses in the Netherlands over privacy risks",
+  "pillar": "Technology Companies & Industry",
+  "content_type": "technology_news",
+  "template": "templates/06-technology-news.md",
+  "target_audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-24",
+  "publication_date": "2026-12-24",
+  "sources": [
+    "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+    "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+    "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-24_meta-smart-glasses-banned-netherlands.jpg"
+  ],
+  "parse_mode": "HTML"
+}

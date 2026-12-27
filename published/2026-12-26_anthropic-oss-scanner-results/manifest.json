@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_anthropic-oss-scanner-results",
+  "title": "Anthropic OSS Scanner: 85,077 Automated Reports vs. Real Maintainer Triage",
+  "pillar": "",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 644,
+  "media_paths": [
+    "media/2026-12-26_anthropic-oss-scanner-results/cover.png"
+  ],
+  "sha256": "07c78c0f381c843ca22acd19cfdd20874532fb955553e34e4c9e12a9ca1f82ae",
+  "prepared_at": "2026-12-26T07:00:26.151489+00:00",
+  "mode": "autonomous"
+}

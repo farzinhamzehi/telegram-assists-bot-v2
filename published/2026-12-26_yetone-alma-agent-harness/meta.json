@@ -1,0 +1,29 @@
+{
+  "slug": "2026-12-26_yetone-alma-agent-harness",
+  "title": "مدیریت ایجنت‌های کدنویسی از گوشی با Alma",
+  "domain": "Software Development",
+  "category": "Software Development",
+  "sub_domain": "AI Agents & Developer Tools",
+  "template": "06-technology-news.md",
+  "target_audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-24",
+  "publication_date": "2026-12-26",
+  "intended_action": "sendPhoto",
+  "parse_mode": "HTML",
+  "source_links": [
+    "https://github.com/yetone/alma",
+    "https://alma.now",
+    "https://herdr.dev"
+  ],
+  "media_paths": [
+    "drafts/2026-12-26_yetone-alma-agent-harness/cover.png"
+  ],
+  "hashtags": [
+    "#هوش_مصنوعی",
+    "#برنامه‌نویسی",
+    "#متن_باز",
+    "#ابزار_توسعه"
+  ],
+  "notes": "Autonomous 1-hour cycle post covering yetone/alma (5,567 stars in 48 hours, MIT license)."
+}

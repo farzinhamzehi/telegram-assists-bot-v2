@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-27_sk-hynix-hbm4e-mass-production",
+  "title": "SK hynix Completes Development and Begins Mass Production of 8-High 32GB HBM4E",
+  "pillar": "",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 637,
+  "media_paths": [
+    "drafts/2026-12-27_sk-hynix-hbm4e-mass-production/media.jpg"
+  ],
+  "sha256": "02cc16fee58928bb065ceeacfec6aa2c618883f5225a90d32c59f0cffc88a6f8",
+  "prepared_at": "2026-12-27T04:00:50.569808+00:00",
+  "mode": "autonomous"
+}

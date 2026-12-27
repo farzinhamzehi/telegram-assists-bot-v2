@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_spacex-250b-nvidia-order",
+  "title": "NYT Reports SpaceX Plans $250B Nvidia AI Chip Purchase in 2027",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 552,
+  "media_paths": [
+    "drafts/2026-12-26_spacex-250b-nvidia-order/hero.png"
+  ],
+  "sha256": "a9cb7c28b0aa117269591a6f6ee22ec1992a2cb61bee0b86e038354f5ab1fcc4",
+  "prepared_at": "2026-12-26T02:00:01.093296+00:00",
+  "mode": "autonomous"
+}

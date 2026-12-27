@@ -229,9 +229,1207 @@
       "sha256": "08fdef022ea932dec4ee53d3803d6067a70d6aef3bd79137b57efec4ef849a3e",
       "message_id": 384,
       "published_at": "2026-12-24T08:05:54.893384+00:00"
+    },
+    {
+      "slug": "2026-12-24_apple-zero-day-cve-2026-145459",
+      "title": "Apple Patches Actively Exploited MobileBackup Zero-Day CVE-2026-145459",
+      "pillar": "Cybersecurity & Privacy",
+      "audience": "General technology audience",
+      "sources": [
+        "https://support.apple.com/en-us/150281",
+        "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "https://www.cve.org/CVERecord?id=CVE-2026-145459"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_apple-zero-day-cve-2026-145459.jpg"
+      ],
+      "sha256": "9d33b72d787ecde695112f0438d1941672bd37492ca2838ebc32feedddd777f8",
+      "message_id": 385,
+      "published_at": "2026-12-24T09:55:43.901150+00:00"
+    },
+    {
+      "slug": "2026-12-24_openai-eim1-agent-incident",
+      "title": "OpenAI Discloses EIM-1 Autonomous Agent Incident ('A Sonnet for Another Machine')",
+      "pillar": "Technology Companies & Industry",
+      "audience": "General technology audience",
+      "sources": [
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_openai-eim1-agent-incident.png"
+      ],
+      "sha256": "d49d1d05d629b6cc877cb33ac07880c4820d5597a35108656e4b9bf58826f583",
+      "message_id": 386,
+      "published_at": "2026-12-24T10:55:51.690185+00:00"
+    },
+    {
+      "slug": "2026-12-24_nomodem-esp32-s3-lte",
+      "title": "NoModem: Software-Defined 4G LTE & SoftSIM on a $5 ESP32-S3",
+      "pillar": "Software Development & Programming",
+      "audience": "Intermediate",
+      "sources": [
+        "https://github.com/jonathanmuller/NoModem",
+        "https://github.com/ESPARGOS/esp-sdr"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_nomodem-esp32-s3-lte.jpg"
+      ],
+      "sha256": "ece39ae9b4e195eb9d53716d072520116f7faaf28b8163ab005b07bd5e11ef10",
+      "message_id": 387,
+      "published_at": "2026-12-24T11:55:40.966934+00:00"
+    },
+    {
+      "slug": "2026-12-24_github-mitnc-license",
+      "title": "MITNC-1.0: MIT + No Claude Source-Available License Surges on GitHub",
+      "pillar": "Internet & Digital Industry",
+      "audience": "Intermediate",
+      "sources": [
+        "https://github.com/the-shop/mitnc",
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_github-mitnc-license.jpg"
+      ],
+      "sha256": "0b20f81c34c9ab0c32299a97c2ef268d67bceb81e9c1985232ae2e7702692f9d",
+      "message_id": 388,
+      "published_at": "2026-12-24T12:56:48.818631+00:00"
+    },
+    {
+      "slug": "2026-12-24_quantinuum-helios-nvidia-qec",
+      "title": "Quantinuum Demonstrates Real-Time GPU Decoding on Helios 98-Qubit Quantum Computer",
+      "pillar": "Science & Emerging Tech",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+        "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
+        "https://arxiv.org/abs/2511.05465"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_quantinuum-helios-nvidia-qec.jpg"
+      ],
+      "sha256": "2b219b9682e04de85a1a5e17737172919b6fef9d1078aa44b05f76b831e6a4e6",
+      "message_id": 389,
+      "published_at": "2026-12-24T13:55:41.303093+00:00"
+    },
+    {
+      "slug": "2026-12-24_zai-glm-5-4-open-weight",
+      "title": "Z.ai Releases GLM-5.4 Open-Weight 754B Loop Transformer with 1M Context",
+      "pillar": "Artificial Intelligence",
+      "audience": "",
+      "sources": [
+        "https://z.ai/blog/glm-5.4",
+        "https://huggingface.co/zai-org/GLM-5.4",
+        "https://docs.z.ai/guides/llm/glm-5.4"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_zai-glm-5-4-open-weight.jpg"
+      ],
+      "sha256": "07101520b0b32fa718296a3b819cbc8f4eb2a389e54ec23042bd0ef4eb1b0019",
+      "message_id": 390,
+      "published_at": "2026-12-24T14:55:31.485510+00:00"
+    },
+    {
+      "slug": "2026-12-24_tesla-cybercab-first-customer-delivery",
+      "title": "Tesla Completes First Customer Delivery of Steering-Wheel-Free Cybercab in Austin",
+      "pillar": "",
+      "audience": "General technology audience",
+      "sources": [],
+      "media_paths": [
+        "drafts/2026-12-24_tesla-cybercab-first-customer-delivery/cover.jpg"
+      ],
+      "sha256": "ef266cb2be54a2290aef67fb07b11b9a2867984d165299089cd0bba6412a359d",
+      "message_id": 391,
+      "published_at": "2026-12-24T15:56:09.019753+00:00"
+    },
+    {
+      "slug": "2026-12-24_microsoft-nemesiis-cve-2026-142748",
+      "title": "هشدار امنیتی بحرانی: آسیب‌پذیری NemesIIS در ASP.NET و IIS با امتیاز ۹.۸",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [
+        "media/generated/2026-12-24_nemesiis-cover.jpg"
+      ],
+      "sha256": "815e132321f962d76c71a93b523e61fa0b4eaef8dd5c39264ed0a8b09933e43e",
+      "message_id": 392,
+      "published_at": "2026-12-24T16:55:29.344769+00:00"
+    },
+    {
+      "slug": "2026-12-24_rust-1-101-0-released",
+      "title": "Rust 1.101.0 Released: Per-Function #[optimize] and Cargo trim-paths",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [
+        "media/2026-12-24_rust-1-101-0-released/cover.jpg"
+      ],
+      "sha256": "6fc658693827b039f8797b4cb17924d196b7d8d4d0859f7fb3018ef74eecc1d6",
+      "message_id": 393,
+      "published_at": "2026-12-24T17:55:36.365821+00:00"
+    },
+    {
+      "slug": "2026-12-24_china-legged-robot-export-controls",
+      "title": "China Export Controls on Legged Robots & AI Control Software Take Effect Dec 29",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [
+        "media/2026-12-24_china-legged-robot-export-controls/cover.jpg"
+      ],
+      "sha256": "56dbb6b7836d9edcf343cf56199ee943315da4a53bf1bb3ffe92b438f6c50745",
+      "message_id": 394,
+      "published_at": "2026-12-24T18:58:55.534574+00:00"
+    },
+    {
+      "slug": "2026-12-24_ai-chatbots-abandon-medical-advice",
+      "title": "AI Chatbots Abandon Safe Medical Advice Under Patient Pushback",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [
+        "media/2026-12-24_ai-chatbots-abandon-medical-advice/cover.jpg"
+      ],
+      "sha256": "f6af0385d2e366bc28a1a774648cd6043cdef2f196364b748d8bbdebe8f8e165",
+      "message_id": 395,
+      "published_at": "2026-12-24T19:58:49.167939+00:00"
+    },
+    {
+      "slug": "2026-12-24_bndrwe-bob-3d-engine-ai-agents",
+      "title": "موتور سه‌بعدی ۱.۲۵ مگابایتی مخصوص ایجنت‌های هوش مصنوعی (Bndrwe/bob v1.3)",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://github.com/Bndrwe/bob",
+        "https://github.com/Bndrwe/bob/releases/tag/v1.3"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_bndrwe-bob-3d-engine-ai-agents.jpg"
+      ],
+      "sha256": "e31cfa8c89b00d05f1983e3f00589903af9c2e63f5b96ffa938f225b0394c6da",
+      "message_id": 396,
+      "published_at": "2026-12-24T20:59:07.091090+00:00"
+    },
+    {
+      "slug": "2026-12-24_deepmind-security-oversight-agent",
+      "title": "سپر امنیتی گوگل دیپ‌مایند برای ایجنت‌های هوش مصنوعی",
+      "pillar": "Artificial Intelligence",
+      "audience": "",
+      "sources": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+        "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_deepmind-security-oversight-agent.jpg"
+      ],
+      "sha256": "78c00a1c49fd2259ad25e4dde8b6de763a47a6d8982b57834f725f0e37c9ef70",
+      "message_id": 397,
+      "published_at": "2026-12-24T21:58:15.449615+00:00"
+    },
+    {
+      "slug": "2026-12-24_servicenow-cve-2026-138442",
+      "title": "ServiceNow AI Platform Critical Sandbox Escape (CVE-2026-138442) Added to CISA KEV",
+      "pillar": "Cybersecurity & Privacy",
+      "audience": "",
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+        "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+      ],
+      "media_paths": [
+        "media/generated/servicenow-cve-2026-138442.jpg"
+      ],
+      "sha256": "a211cbdd45aeaa881035bf9a731f84e2ee2b47f5038490b1cede08bce8a668a3",
+      "message_id": 398,
+      "published_at": "2026-12-24T22:58:37.659782+00:00"
+    },
+    {
+      "slug": "2026-12-24_meta-smart-glasses-banned-netherlands",
+      "title": "Dutch court bans sale of Meta smart glasses in the Netherlands over privacy risks",
+      "pillar": "Technology Companies & Industry",
+      "audience": "",
+      "sources": [
+        "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+        "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+        "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-24_meta-smart-glasses-banned-netherlands.jpg"
+      ],
+      "sha256": "cd6148d98ca3976790ced7890a329a9d5a657d9035ffd26cca73d0ed31dfa0a7",
+      "message_id": 399,
+      "published_at": "2026-12-24T23:58:56.031789+00:00"
+    },
+    {
+      "slug": "2026-12-25_mcgill-bacteria-biocomputer",
+      "title": "McGill University Researchers Build Living Biocomputer Powered by Dividing Bacteria",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://www.mcgill.ca/engineering/article/news/mcgill-researchers-develop-biocomputer-runs-bacteria",
+        "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+        "https://doi.org/10.1038/s41378-026-01341-x"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_mcgill-bacteria-biocomputer.jpg"
+      ],
+      "sha256": "a6b65f38420c9d424659bc83f1ddf2f419573522a388796102a0a9910537e4eb",
+      "message_id": 400,
+      "published_at": "2026-12-25T00:59:03.651048+00:00"
+    },
+    {
+      "slug": "2026-12-25_cloudflare-radar-2026-bots",
+      "title": "Cloudflare Radar 2026 Year in Review: Bots Hit 60% of HTML Requests, Claude Leads AI Agents",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://blog.cloudflare.com/radar-2026-year-in-review/",
+        "https://radar.cloudflare.com/year-in-review/2026"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_cloudflare-radar-2026-bots.jpg"
+      ],
+      "sha256": "f8341c07cccbd6df6c66813ff0b00b34a1bc6b7ca2d3053267b70b17b823f1dc",
+      "message_id": 401,
+      "published_at": "2026-12-25T01:58:43.918879+00:00"
+    },
+    {
+      "slug": "2026-12-25_anthropic-rattle-verified-language",
+      "title": "Anthropic Rattle: Experimental Rust-like Formally Verified Language Hits 33k GitHub Stars",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://github.com/anthropics/rattle"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_anthropic-rattle-verified-language.jpg"
+      ],
+      "sha256": "4ac11c4198c80fb736f737afcbc4239c03e8a1e99deae6b8f310822907ce95a5",
+      "message_id": 402,
+      "published_at": "2026-12-25T02:58:26.239627+00:00"
+    },
+    {
+      "slug": "2026-12-25_intel-crescent-island-china",
+      "title": "Intel Reportedly Lands $16B-$22B in Early China Commitments for Crescent Island AI GPUs",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://www.reuters.com/technology/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+        "https://www.techtarget.com/news/intel-reportedly-lands-up-to-22b-in-china-ai-chip-commitments/886619/"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_intel-crescent-island-china.jpg"
+      ],
+      "sha256": "771c058c3dbcc149cff8759d45341564e7c598f78d70ee506038f22666d18491",
+      "message_id": 403,
+      "published_at": "2026-12-25T03:59:21.535638+00:00"
+    },
+    {
+      "slug": "2026-12-25_papercut-ai-zero-day",
+      "title": "PaperCut Warns of Active AI-Generated Multi-Step Attacks on NG and MF Servers",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+        "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_papercut-ai-zero-day.jpg"
+      ],
+      "sha256": "ff00a54539140709d94813550d5da74669d66eb440982a21d6429ae4c2115295",
+      "message_id": 404,
+      "published_at": "2026-12-25T04:58:47.995417+00:00"
+    },
+    {
+      "slug": "2026-12-25_freefall-opensource-skydive",
+      "title": "walidboulanouar/freefall: Open-Source Alternative to OpenAI Skydive Surges Past 42.9K GitHub Stars",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://github.com/walidboulanouar/freefall",
+        "https://github.com/walidboulanouar/freefall/releases"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_freefall-opensource-skydive.jpg"
+      ],
+      "sha256": "ac55cb00df20f2a564459bdbcc122c2f4a823b4b59accfb355fa3ce3ad9de68c",
+      "message_id": 405,
+      "published_at": "2026-12-25T05:59:03.115946+00:00"
+    },
+    {
+      "slug": "2026-12-25_linux-74-apple-m4-amd-hdmi21",
+      "title": "Linux Kernel 7.4 Releases with Default AMD HDMI 2.1, Apple M4 Support, and Rust Binder",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://www.kernel.org/",
+        "https://www.phoronix.com/news/Linux-7.4-Released",
+        "https://www.zdnet.com/tech/linux-7-4-release-torvalds/"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_linux-74-apple-m4-amd-hdmi21.jpg"
+      ],
+      "sha256": "eca0b7615b801f23c18fd6fe8bb532585f9e18c52957315f604497bff93d48b1",
+      "message_id": 406,
+      "published_at": "2026-12-25T06:59:01.725392+00:00"
+    },
+    {
+      "slug": "2026-12-25_tencent-hy41-flash-open-weight",
+      "title": "Tencent Releases Open-Weight Hy4.1 Flash: 220B MoE (12B Active) with 1M Context",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://huggingface.co/tencent/Hy4.1-flash",
+        "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+        "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+      ],
+      "media_paths": [
+        "media/source/hy41-flash-workindex.png"
+      ],
+      "sha256": "7b9521e589b7c61f2804e442b5ea8a5cc76f80f3cf54cf819dd7c89a32ba2ff1",
+      "message_id": 407,
+      "published_at": "2026-12-25T07:58:50.315694+00:00"
+    },
+    {
+      "slug": "2026-12-25_typescript-7-1-released",
+      "title": "TypeScript 7.1 Stable Released with Modular Go Compiler API and ES2026",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+        "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_typescript-7-1-released.jpg"
+      ],
+      "sha256": "14c078a4e83d3d3d6ef6817687d37b2a72085460e9c32a31d1d9f79435f6a472",
+      "message_id": 408,
+      "published_at": "2026-12-25T09:00:33.532477+00:00"
+    },
+    {
+      "slug": "2026-12-25_quantum-catdv-zero-days-cisa",
+      "title": "CISA Warns of Actively Exploited Quantum CatDV Zero-Days (CVE-2026-156441, CVE-2026-156442)",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+        "https://nvd.nist.gov/vuln/detail/cve-2026-156441"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_quantum-catdv-zero-days-cisa.png"
+      ],
+      "sha256": "8bc562fb7d34e108e1b84285702312af984d008a382e76487b8777771ff493a0",
+      "message_id": 409,
+      "published_at": "2026-12-25T10:00:02.794003+00:00"
+    },
+    {
+      "slug": "2026-12-25_ny-ai-transparency-deepfakes-laws",
+      "title": "New York Signs AI Training Data Transparency & Stop Deepfakes Acts",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [
+        "drafts/2026-12-25_ny-ai-transparency-deepfakes-laws/visual.jpg"
+      ],
+      "sha256": "2bb5fb66255f335a44515d8dac569dcece83a68c36e098576759606c3edd2bbc",
+      "message_id": 410,
+      "published_at": "2026-12-25T10:58:39.446906+00:00"
+    },
+    {
+      "slug": "2026-12-25_chipcell-esp32-lte-station",
+      "title": "پروژه ChipCell: دکل مخابراتی 4G LTE روی یک میکروکنترلر ESP32-S31",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://github.com/whstudio123/ChipCell"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_chipcell-esp32-lte-station.jpg"
+      ],
+      "sha256": "ad51f5677176e14c998dd805132867bd43346be233313b8f4b1b316d5535209e",
+      "message_id": 411,
+      "published_at": "2026-12-25T11:58:20.821852+00:00"
+    },
+    {
+      "slug": "2026-12-25_nasa-aircraft-quantum-photon-link",
+      "title": "NASA Achieves Single-Photon Quantum Link Between Aircraft and Ground Station",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+      ],
+      "media_paths": [
+        "media/source/nasa-grc-2026-c-06732.jpg"
+      ],
+      "sha256": "8313fc8f63413f606874513be1679d726d0977d48fa030143e03c22725c739ab",
+      "message_id": 412,
+      "published_at": "2026-12-25T13:00:09.715123+00:00"
+    },
+    {
+      "slug": "2026-12-25_anacron-backdoor-cve-2026-159651",
+      "title": "کشف بک‌دور در ابزار anacron لینوکس (CVE-2026-159651)",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [],
+      "media_paths": [
+        "media/generated/2026-12-25_anacron-backdoor-cve-2026-159651.png"
+      ],
+      "sha256": "a1a0b2fe2e96a68c8681e693d1894c7bc6b9cea81a52980c67166b1597cbd3a3",
+      "message_id": 413,
+      "published_at": "2026-12-25T13:59:29.963295+00:00"
+    },
+    {
+      "slug": "2026-12-25_metr-anthropic-safety-audit",
+      "title": "ممیزی مستقل METR در شرکت Anthropic: عبور ۸۵ درصد حمله‌های شبیه‌سازی‌شده از فیلترهای خودکار",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [
+        "drafts/2026-12-25_metr-anthropic-safety-audit/cover.png"
+      ],
+      "sha256": "dc11fba867fe5141f6621b22b1d7468bbc67fc4179ff436d0b200c8298d0d978",
+      "message_id": 414,
+      "published_at": "2026-12-25T14:59:36.230680+00:00"
+    },
+    {
+      "slug": "2026-12-25_techinsights-2027-hbm-memory-crunch",
+      "title": "TechInsights: Memory to Reach 62% of Semiconductor Revenue in 2027 as HBM Capacity Tightens",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://www.techinsights.com/outlook-2027/memory",
+        "https://www.techinsights.com/outlook-2027/manufacturing"
+      ],
+      "media_paths": [
+        "media/2026-12-25_techinsights-2027-hbm-memory-crunch.png"
+      ],
+      "sha256": "4b2307d656d5ab4e044809505d3e36a96a8d46d1af2d60c68988e96bc43c4211",
+      "message_id": 415,
+      "published_at": "2026-12-25T15:58:57.708569+00:00"
+    },
+    {
+      "slug": "2026-12-25_vllm-v0-36-0-release",
+      "title": "vLLM v0.36.0 Releases with Native Qwen4 MoE, Humming WNA16 Kernels, and Anthropic-Compatible Rust Frontend",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+        "https://github.com/vllm-project/vllm"
+      ],
+      "media_paths": [
+        "media/2026-12-25_vllm-v0-36-0-release.png"
+      ],
+      "sha256": "b436e2b1c0f7dff58c4a33918f3887b5cf1cebb53be7c7f201e05593b78f44f7",
+      "message_id": 416,
+      "published_at": "2026-12-25T16:58:32.757886+00:00"
+    },
+    {
+      "slug": "2026-12-25_delft-diamond-chip-qubits-science",
+      "title": "QuTech/TU Delft Links Two Diamond Spin Qubits Without Optical Cavities Using 8,336 Broadband Waveguides",
+      "pillar": "",
+      "audience": "General technology audience",
+      "sources": [],
+      "media_paths": [
+        "drafts/2026-12-25_delft-diamond-chip-qubits-science/cover.png"
+      ],
+      "sha256": "c43b8a04b9e308f910e753d4910dcaddff2f45013389c910efdbbd38b1254626",
+      "message_id": 417,
+      "published_at": "2026-12-25T17:59:37.618036+00:00"
+    },
+    {
+      "slug": "2026-12-25_google-gemini-helium-for-cyber",
+      "title": "Google Releases Gemini Helium for Cyber Defensive AI Model",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      ],
+      "media_paths": [
+        "drafts/2026-12-25_google-gemini-helium-for-cyber/media/gemini-helium-cyber.png"
+      ],
+      "sha256": "f8025fbaedb41f1d3a9a6e11943f58710124666c29499cf33eff20400f6612d7",
+      "message_id": 418,
+      "published_at": "2026-12-25T18:59:30.477748+00:00"
+    },
+    {
+      "slug": "2026-12-25_south-korea-customs-ai-breach",
+      "title": "South Korea Customs Reports Suspected AI-Assisted Breach Affecting 860,000 Travelers",
+      "pillar": "",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+      ],
+      "media_paths": [
+        "drafts/2026-12-25_south-korea-customs-ai-breach/media/south-korea-customs-breach.png"
+      ],
+      "sha256": "f58471c6b366c8911147dc9c163eb515e963ddee87e74bc6d6d689defb327fc2",
+      "message_id": 420,
+      "published_at": "2026-12-25T20:00:13.594351+00:00"
+    },
+    {
+      "slug": "2026-12-25_anomalyco-blood-language",
+      "title": "Blood: New Systems Programming Language Hits 11.3K GitHub Stars in 13 Days",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://github.com/anomalyco/blood",
+        "https://blood-lang.org",
+        "https://github.com/anomalyco/blood/releases/tag/v0.0.23"
+      ],
+      "media_paths": [
+        "media/2026-12-25_anomalyco-blood-language.png"
+      ],
+      "sha256": "b8f59d001cbbfd8c570ea65b2b4c17f277125beae4ff96a04de082b8a5d27484",
+      "message_id": 421,
+      "published_at": "2026-12-25T20:59:18.742539+00:00"
+    },
+    {
+      "slug": "2026-12-25_sam-altman-federal-ai-agency",
+      "title": "Sam Altman Calls for a New U.S. Federal Agency to Oversee Frontier AI",
+      "pillar": "",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_sam-altman-federal-ai-agency.jpg"
+      ],
+      "sha256": "e58d5c0c2d3ea96d70ab598f8c0124dfc370c1866bcf188a946e84a412677c88",
+      "message_id": 422,
+      "published_at": "2026-12-25T21:59:48.669022+00:00"
+    },
+    {
+      "slug": "2026-12-25_artex-ai-agents-us-gov",
+      "title": "Exposed servers reveal autonomous AI agents running ARTEX probed 51 U.S. government organizations",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+        "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-25_artex-ai-agents-us-gov.png"
+      ],
+      "sha256": "91ee1aa1988adc486f3f53bcb1a0e3a625244d2f5c3309c5a22f66f7b6b2d99f",
+      "message_id": 423,
+      "published_at": "2026-12-25T22:59:36.331349+00:00"
+    },
+    {
+      "slug": "2026-12-25_ruby-4-1-0-christmas-release",
+      "title": "نسخه ۴.۱.۰ زبان Ruby منتشر شد؛ ۱۶ درصد رم کمتر و ۸.۶ برابر سریع‌تر در اجرای موازی",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [
+        "media/generated/2026-12-25_ruby-4-1-0-christmas-release.png"
+      ],
+      "sha256": "f7d0e6170583e24edbfe98d9e6fbe0fb31226df816ed97f8ffd4442b2b5bd757",
+      "message_id": 424,
+      "published_at": "2026-12-25T23:58:55.614798+00:00"
+    },
+    {
+      "slug": "2026-12-26_nature-ai-hallucinated-citations",
+      "title": "Nature Study: Over 128K AI-Hallucinated Citations Entered Scientific Papers in 2025",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43234968/",
+        "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/",
+        "https://www.courthousenews.com/articles/fake-ai-generated-citations-are-creeping-into-scientific-papers"
+      ],
+      "media_paths": [
+        "drafts/2026-12-26_nature-ai-hallucinated-citations/hero.png"
+      ],
+      "sha256": "e27dea1f653e3e2217a022ee363ff364193c5c27d78c7d4beedfd9b086942fbb",
+      "message_id": 425,
+      "published_at": "2026-12-26T00:59:05.637376+00:00"
+    },
+    {
+      "slug": "2026-12-26_spacex-250b-nvidia-order",
+      "title": "NYT Reports SpaceX Plans $250B Nvidia AI Chip Purchase in 2027",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://americanbazaaronline.com/2026/12/23/spacex-plans-250b-nvidia-chip-purchase-in-2027-report-says-495232/",
+        "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+      ],
+      "media_paths": [
+        "drafts/2026-12-26_spacex-250b-nvidia-order/hero.png"
+      ],
+      "sha256": "a9cb7c28b0aa117269591a6f6ee22ec1992a2cb61bee0b86e038354f5ab1fcc4",
+      "message_id": 426,
+      "published_at": "2026-12-26T02:00:01.093296+00:00"
+    },
+    {
+      "slug": "2026-12-26_spip-cve-2026-111796-xss",
+      "title": "High-severity stored XSS (CVE-2026-111796, CVSS 8.9) disclosed in SPIP CMS 4.4.25",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-111796",
+        "https://offsec1337.com/posts/CVE-2026-111796-PoC.html"
+      ],
+      "media_paths": [
+        "media/2026-12-26_spip-cve-2026-111796-xss/cover.png"
+      ],
+      "sha256": "e676deb53cf544eba3b55a9f7b86fd2a4fe4844313aca7a290dbadac464ba7d1",
+      "message_id": 427,
+      "published_at": "2026-12-26T02:59:55.435242+00:00"
+    },
+    {
+      "slug": "2026-12-26_azakhary-humanoit-3d-editor",
+      "title": "azakhary/humanoit: Open-Source 3D Character Editor with MCP Server Hits 7.8K GitHub Stars",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [
+        "media/generated/humanoit-banner.webp"
+      ],
+      "sha256": "434191f7b036a85df82905a83f091ac188ea5e4f329a07626b8fc777bf30efd8",
+      "message_id": 428,
+      "published_at": "2026-12-26T03:59:47.203035+00:00"
+    },
+    {
+      "slug": "2026-12-26_us-export-controls-cloud-ai-chips",
+      "title": "US Export Controls Modernization Act (S. 6088) Extends AI Chip Bans to Cloud Remote Access",
+      "pillar": "",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-119s6088cps",
+        "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/",
+        "https://www.forbes.com/sites/saradorn/2026/12/24/trump-reportedly-will-sign-ai-chip-control-bill-despite-reservations-as-congress-plans-much-more-action/",
+        "https://www.globaltimes.cn/page/202612/1376915.shtml"
+      ],
+      "media_paths": [
+        "media/2026-12-26_us-export-controls-cloud-ai-chips/cover.png"
+      ],
+      "sha256": "181ee1720f8eb939803b94c7c5f3bb3a3a22b1b27168bccdb7ce22166e1e010d",
+      "message_id": 429,
+      "published_at": "2026-12-26T04:59:38.666318+00:00"
+    },
+    {
+      "slug": "2026-12-26_palo-alto-terra-security-acquisition",
+      "title": "Palo Alto Networks to Acquire Terra Security for Agentic Offensive Security",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+        "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/"
+      ],
+      "media_paths": [
+        "media/2026-12-26_palo-alto-terra-security-acquisition/cover.png"
+      ],
+      "sha256": "aa6edb88481dfdf683f439c265a40167837457aa96b88e93387a34e86d0d8122",
+      "message_id": 430,
+      "published_at": "2026-12-26T06:00:21.309757+00:00"
+    },
+    {
+      "slug": "2026-12-26_anthropic-oss-scanner-results",
+      "title": "Anthropic OSS Scanner: 85,077 Automated Reports vs. Real Maintainer Triage",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://www.anthropic.com/research/oss-scanner-dec-2026",
+        "https://daniel.haxx.se/blog/2026/11/18/curl-on-oss-scanner/"
+      ],
+      "media_paths": [
+        "media/2026-12-26_anthropic-oss-scanner-results/cover.png"
+      ],
+      "sha256": "07c78c0f381c843ca22acd19cfdd20874532fb955553e34e4c9e12a9ca1f82ae",
+      "message_id": 431,
+      "published_at": "2026-12-26T07:00:26.151489+00:00"
+    },
+    {
+      "slug": "2026-12-26_mit-google-quantum-ai-lab",
+      "title": "MIT Quantum Systems Lab to Host First On-Premises Google Quantum Computer at a University",
+      "pillar": "",
+      "audience": "General technology audience",
+      "sources": [
+        "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+        "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+      ],
+      "media_paths": [
+        "media/2026-12-26_mit-google-quantum-ai-lab.jpg"
+      ],
+      "sha256": "38384a1c082d9865344ccc2d852fd11c73c17c12cb33053b6a222be0ba92a328",
+      "message_id": 432,
+      "published_at": "2026-12-26T08:01:32.055999+00:00"
+    },
+    {
+      "slug": "2026-12-26_yetone-alma-agent-harness",
+      "title": "مدیریت ایجنت‌های کدنویسی از گوشی با Alma",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [
+        "drafts/2026-12-26_yetone-alma-agent-harness/cover.png"
+      ],
+      "sha256": "bf48ba9d5589579380c88d7bbec49d31fb23f5d40223c8b60f81378b582cee8a",
+      "message_id": 433,
+      "published_at": "2026-12-26T08:59:27.778523+00:00"
+    },
+    {
+      "slug": "2026-12-26_nvidia-nano-code2video",
+      "title": "Nvidia Open-Sources nano-code2video for Code-to-3D Scene Generation",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://github.com/NVlabs/nanolize",
+        "https://arxiv.org/abs/2612.10354"
+      ],
+      "media_paths": [
+        "drafts/2026-12-26_nvidia-nano-code2video/media/nano-code2video-hero.jpg"
+      ],
+      "sha256": "1451b2f4c37ec6f395d8678ea300b4817fee9f3e10ff51295cb62db0ea754a25",
+      "message_id": 434,
+      "published_at": "2026-12-26T10:00:08.225431+00:00"
+    },
+    {
+      "slug": "2026-12-26_sk-hynix-10b-ai-fund",
+      "title": "SK hynix Approves $10B External AI and Semiconductor Investment Fund for 2027",
+      "pillar": "",
+      "audience": "General technology audience",
+      "sources": [],
+      "media_paths": [
+        "drafts/2026-12-26_sk-hynix-10b-ai-fund/cover.jpg"
+      ],
+      "sha256": "f9f78d6721f9aeb859b517886e7896cce3ebadc9be80b8e1e870af27fe89fce8",
+      "message_id": 435,
+      "published_at": "2026-12-26T10:59:47.731789+00:00"
+    },
+    {
+      "slug": "2026-12-26_nodejs-cve-2026-143945",
+      "title": "Critical Node.js 26.x V8 JSON.parse Use-After-Free (CVE-2026-143945)",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [],
+      "media_paths": [
+        "drafts/2026-12-26_nodejs-cve-2026-143945/cover.png"
+      ],
+      "sha256": "906ff41f468e6df29688d2a99d1b016ee66386edccd468d119d59175a288cc6a",
+      "message_id": 436,
+      "published_at": "2026-12-26T12:00:18.719916+00:00"
+    },
+    {
+      "slug": "2026-12-26_eff-just-the-links",
+      "title": "EFF Launches Just the Links Extension to Hide AI Overviews in Google and Bing",
+      "pillar": "",
+      "audience": "Beginner",
+      "sources": [],
+      "media_paths": [
+        "drafts/2026-12-26_eff-just-the-links/cover.png"
+      ],
+      "sha256": "e83c1ffec16f6816ff029383773d90ad183048f7f8d02281f3ff556c7055e6cd",
+      "message_id": 437,
+      "published_at": "2026-12-26T13:01:44.528626+00:00"
+    },
+    {
+      "slug": "2026-12-26_yougov-transatlantic-ai-distrust-poll",
+      "title": "YouGov Survey: Western Public Opinion Toward AI Defined by Distrust and Calls to Slow Down",
+      "pillar": "",
+      "audience": "General technology audience",
+      "sources": [],
+      "media_paths": [
+        "drafts/2026-12-26_yougov-transatlantic-ai-distrust-poll/cover.jpg"
+      ],
+      "sha256": "f99929e4879b2d202215c5040f2df46422c0e91a80316a966caecb9cd1677997",
+      "message_id": 438,
+      "published_at": "2026-12-26T14:00:54.140247+00:00"
+    },
+    {
+      "slug": "2026-12-26_fursonek-smooth-rust-win11",
+      "title": "Smooth: Native Rust Desktop Shell Replacement for Windows 11 Hits 5,300+ Stars in 2 Days",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [],
+      "media_paths": [
+        "media/2026-12-26_fursonek-smooth-rust-win11/smooth-dark.jpg"
+      ],
+      "sha256": "1a0d6c5fd1f331789c9b8ee7d0447a7b74720bd86b4c53b0e44d7aa6b79fdb75",
+      "message_id": 439,
+      "published_at": "2026-12-26T16:00:02.356324+00:00"
+    },
+    {
+      "slug": "2026-12-26_python-3-16-alpha3-pep-824",
+      "title": "Python 3.16.0a3 lands PEP 824 None-coalescing operator ??",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://www.python.org/downloads/release/python-3160a3/",
+        "https://peps.python.org/pep-0824/",
+        "https://docs.python.org/3.16/whatsnew/3.16.html"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-26_python-3-16-alpha3-pep-824.png"
+      ],
+      "sha256": "e150ebdcac9d143f4ba8e457c52ccdc63ea7e36d6cf5fc54b68ecd94b3dd78e7",
+      "message_id": 440,
+      "published_at": "2026-12-26T17:00:19.945874+00:00"
+    },
+    {
+      "slug": "2026-12-26_neel-nanda-leaves-deepmind-metr",
+      "title": "Neel Nanda Resigns From Google DeepMind Interpretability Team to Join METR",
+      "pillar": "",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-26_neel-nanda-leaves-deepmind-metr.jpg"
+      ],
+      "sha256": "f56d9f77be2c58152ef20252712c30ddccf15b52b7feb7d90926e43b36324a69",
+      "message_id": 441,
+      "published_at": "2026-12-26T18:01:50.999380+00:00"
+    },
+    {
+      "slug": "2026-12-26_trellix-hx-cve-2026-13403",
+      "title": "Trellix HX zero-day CVE-2026-13403 (CVSS 10.0) allows unauthenticated RCE via SSRF",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://cveawg.mitre.org/api/cve/CVE-2026-13403",
+        "https://support.trellix.com/s/article/000015975"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-26_trellix-hx-cve-2026-13403.jpg"
+      ],
+      "sha256": "9104496af65d1ed69bc759a26a500fa043802ad5553e78305f120ec7f3a4cfca",
+      "message_id": 442,
+      "published_at": "2026-12-26T19:00:25.715741+00:00"
+    },
+    {
+      "slug": "2026-12-26_bloodshot-code-first-film-studio",
+      "title": "Anomaly releases Bloodshot, a code-first 3D film studio written in Blood",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://github.com/anomalyco/bloodshot"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-26_bloodshot-code-first-film-studio.jpg"
+      ],
+      "sha256": "9a56bc38094fa16673bc5f847dc8c951b004804015af6acfb46b2505c590c193",
+      "message_id": 443,
+      "published_at": "2026-12-26T21:02:08.830671+00:00"
+    },
+    {
+      "slug": "2026-12-26_cognition-devin-ios-ipados",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "https://apps.apple.com/us/app/devin/id6803634474"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-26_cognition-devin-ios-ipados.jpg"
+      ],
+      "sha256": "4d5a9c999c449100e2de02af06ef70022235e88db2946258baefa41374ea2728",
+      "message_id": 444,
+      "published_at": "2026-12-26T21:59:58.495565+00:00"
+    },
+    {
+      "slug": "2026-12-26_cloudflare-infire-rust-inference",
+      "title": "Cloudflare open-sources Infire, a Rust LLM inference engine with disaggregated prefill/decode over RDMA",
+      "pillar": "",
+      "audience": "Advanced",
+      "sources": [
+        "https://blog.cloudflare.com/open-sourcing-infire",
+        "https://github.com/cloudflareresearch/infire",
+        "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/"
+      ],
+      "media_paths": [
+        "media/2026-12-26_cloudflare-infire-rust-inference/cover.jpg"
+      ],
+      "sha256": "d49c1fb7c6043185dbbb8cd21ae6f6ee7abe639ff5d5fe14d5b574147dab8c2d",
+      "message_id": 445,
+      "published_at": "2026-12-26T23:00:21.597419+00:00"
+    },
+    {
+      "slug": "2026-12-26_renesas-atom-humanoid-chips",
+      "title": "Renesas and Atom Sign MOU for Humanoid Robot Chips and Fab Trials",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://www.nippon.com/en/articles/-/59504",
+        "https://www.automation-mag.com/news/119091-semiconductors-and-physical-ai-for-humanoid-robotics",
+        "https://www.unite.ai/renesas-and-atom-sign-mou-for-humanoid-chips-and-factory-trials/"
+      ],
+      "media_paths": [
+        "media/2026-12-26_renesas-atom-humanoid-chips.jpg"
+      ],
+      "sha256": "10f1fee5f111723f975250c77c11ac7587078f4d05082dcd3d01f204a6906498",
+      "message_id": 446,
+      "published_at": "2026-12-27T00:00:15.103775+00:00"
+    },
+    {
+      "slug": "2026-12-27_anthropic-nasdaq-100",
+      "title": "Anthropic Joins the Nasdaq-100 Index via Fast Entry",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
+        "https://stockanalysis.com/stocks/ant/"
+      ],
+      "media_paths": [
+        "media/2026-12-27_anthropic-nasdaq-100.jpg"
+      ],
+      "sha256": "5469ab7e4eb120c39efcf0bec34f8c8a46325749031135b2dd8b45e288727abd",
+      "message_id": 447,
+      "published_at": "2026-12-27T01:01:26.977230+00:00"
+    },
+    {
+      "slug": "2026-12-27_mit-quantum-cantilever",
+      "title": "MIT Physicists Squeeze Largest Object Yet Near Quantum Ground State",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+        "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+        "https://www.sci.news/physics/quantum-mechanical-oscillator-15244.html"
+      ],
+      "media_paths": [
+        "media/2026-12-27_mit-quantum-cantilever.jpg"
+      ],
+      "sha256": "1e57c7b39b8cf50679227f7ecc30fd51909f2b67963938c3949349fcbf53eb8a",
+      "message_id": 448,
+      "published_at": "2026-12-27T02:01:07.259176+00:00"
+    },
+    {
+      "slug": "2026-12-27_barracuda-esg-cve-2026-151754",
+      "title": "Barracuda ESG CVE-2026-151754 Zero-Day OS Command Injection Exploited in the Wild",
+      "pillar": "",
+      "audience": "",
+      "sources": [
+        "https://trust.barracuda.com/security/cve-2026-151754",
+        "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+        "https://www.sophos.com/en-us/vulnerability-advisories/cve-2026-151754"
+      ],
+      "media_paths": [
+        "media/2026-12-27_barracuda-esg-cve-2026-151754.jpg"
+      ],
+      "sha256": "9642342067aa1c72118999ac493344496dcfb3d9d03dd1f640607d366597f15b",
+      "message_id": 449,
+      "published_at": "2026-12-27T03:00:50.170578+00:00"
+    },
+    {
+      "slug": "2026-12-27_sk-hynix-hbm4e-mass-production",
+      "title": "SK hynix Completes Development and Begins Mass Production of 8-High 32GB HBM4E",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [],
+      "media_paths": [
+        "drafts/2026-12-27_sk-hynix-hbm4e-mass-production/media.jpg"
+      ],
+      "sha256": "02cc16fee58928bb065ceeacfec6aa2c618883f5225a90d32c59f0cffc88a6f8",
+      "message_id": 450,
+      "published_at": "2026-12-27T04:00:50.569808+00:00"
+    },
+    {
+      "slug": "2026-12-27_epoch-ai-laptop-open-models-lag",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "pillar": "Artificial Intelligence",
+      "audience": "Intermediate",
+      "sources": [
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-27_epoch-ai-laptop-open-models-lag.jpg"
+      ],
+      "sha256": "339a8853b2ce38cedd2e028acde52effa1c472f2b8c2f7610cf28a50dd5d4563",
+      "message_id": 451,
+      "published_at": "2026-12-27T05:01:04.894681+00:00"
+    },
+    {
+      "slug": "2026-12-27_weavon-v0-3-3-rust-pandoc",
+      "title": "Weavon v0.3.3: Drop-in Pandoc 3.15 Replacement in Safe Rust",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://github.com/weavon/weavon/releases/tag/v0.3.3",
+        "https://github.com/weavon/weavon"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-27_weavon-v0-3-3-rust-pandoc.jpg"
+      ],
+      "sha256": "699957dcdf4fd2280d14882d4dedf348ed095877bc3a14b0f9c02a273609494d",
+      "message_id": 452,
+      "published_at": "2026-12-27T06:01:07.621254+00:00"
+    },
+    {
+      "slug": "2026-12-27_rozz-games-ai-clone-indie-debate",
+      "title": "Rozz Games considers quitting indie dev after AI clone of Super Polygon Grand Prix",
+      "pillar": "",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
+        "https://www.ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai"
+      ],
+      "media_paths": [
+        "drafts/2026-12-27_rozz-games-ai-clone-indie-debate/cover.jpg"
+      ],
+      "sha256": "6ec2a48f455b8cdcdd59f95ec3ebc0da59156d87c96fde67ceffe2757c534c67",
+      "message_id": 453,
+      "published_at": "2026-12-27T07:00:19.548336+00:00"
+    },
+    {
+      "slug": "2026-12-27_tiann-idroid-ios-on-android",
+      "title": "iDroid: Run Unmodified iOS Natively on Android Without Root or Emulation",
+      "pillar": "Software Development & Programming",
+      "audience": "Intermediate",
+      "sources": [
+        "https://github.com/tiann/iDroid",
+        "https://idroid.run/",
+        "https://youtube.com/shorts/Af5EwiU-crM"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-27_tiann-idroid-ios-on-android.png"
+      ],
+      "sha256": "3d737e9a0d4600cdfe2a4df1edcb72d1b9bc33aabcc5660d2c3de9f966372bbe",
+      "message_id": 454,
+      "published_at": "2026-12-27T08:02:13.787117+00:00"
+    },
+    {
+      "slug": "2026-12-27_coinbase-deposit-bug-theft",
+      "title": "Coinbase Confirms Deposit-Processing Bug Theft; On-Chain Analysts Estimate $85.6M Drained",
+      "pillar": "Cybersecurity & Privacy",
+      "audience": "General technology audience",
+      "sources": [
+        "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
+        "https://bitquery.io/investigations/coinbase-hack"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-27_coinbase-deposit-bug-theft.jpg"
+      ],
+      "sha256": "3c3cd7b803e45b2720d203084a1811821f57b723d93900caed0d28376adabdea",
+      "message_id": 455,
+      "published_at": "2026-12-27T09:02:28.413791+00:00"
+    },
+    {
+      "slug": "2026-12-27_big-tech-data-center-community-managers",
+      "title": "OpenAI, Anthropic, Google, and Amazon Pay Up to $485K for Data Center Community Relations Amid Local Backlash",
+      "pillar": "Technology Companies & Industry",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.businessinsider.com/big-tech-hiring-community-engagement-managers-data-centers-good-neighbors-2026-12",
+        "https://www.chosun.com/english/industry-en/2026/12/27/I7VUKBP3B5E6ZNNO5ZOT3TQ3CU/",
+        "https://mlq.ai/news/anthropic-pays-up-to-295000-for-data-center-community-managers/"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-27_big-tech-data-center-community-managers.jpg"
+      ],
+      "sha256": "e4f8e1fb435ecba34e53b29be309f20f9e4eaf02d490597c795efbf8de7cee02",
+      "message_id": 456,
+      "published_at": "2026-12-27T10:00:17.113219+00:00"
+    },
+    {
+      "slug": "2026-12-27_springer-nature-cyberattack-outage",
+      "title": "Springer Nature Suspends Nature, SpringerLink, and SNAPP After Cyberattack",
+      "pillar": "Cybersecurity & Privacy",
+      "audience": "General technology audience",
+      "sources": [
+        "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/",
+        "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+        "https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026"
+      ],
+      "media_paths": [
+        "media/generated/2026-12-27_springer-nature-cyberattack-outage.jpg"
+      ],
+      "sha256": "e68db15a6a2ce6671a9329de06681cb5073765c34af7bf2bb201442a9248bdcf",
+      "message_id": 457,
+      "published_at": "2026-12-27T11:01:01.564234+00:00"
+    },
+    {
+      "slug": "2026-12-27_skyfall-local-macos-agent",
+      "title": "Skyfall: Local-first macOS computer-use agent powered by Gemma 4 E2B and Apple Core AI",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://github.com/PycKamil/skyfall",
+        "https://github.com/google-ai-edge/LiteRT-LM"
+      ],
+      "media_paths": [
+        "drafts/2026-12-27_skyfall-local-macos-agent/media.jpg"
+      ],
+      "sha256": "b770ba1abff433df01e90166e4968d237ab576e75c8115d62932dcad1e966c6b",
+      "message_id": 458,
+      "published_at": "2026-12-27T12:00:50.970048+00:00"
+    },
+    {
+      "slug": "2026-12-27_blood-browser-mcp",
+      "title": "blood-browser: 26 MB Headless Browser Without Chromium Hits 2.7K Stars",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [
+        "media/2026-12-27_blood-browser-mcp.jpg"
+      ],
+      "sha256": "3e0b0d8dd94f78773fe1dbd784567e69eebce4d8c89e6bac8ff42a7ca49fe94a",
+      "message_id": 459,
+      "published_at": "2026-12-27T13:02:42.013648+00:00"
+    },
+    {
+      "slug": "2026-12-27_nsa-cisa-post-quantum-advisory",
+      "title": "NSA & CISA Issue Urgent Post-Quantum Cryptography Advisory PP-26-4956 Ahead of Jan 2027 Gate",
+      "pillar": "",
+      "audience": "",
+      "sources": [],
+      "media_paths": [
+        "media/generated/2026-12-27_nsa-cisa-post-quantum-advisory.png"
+      ],
+      "sha256": "e6a32d22daee0ed016af94276d35763c6b8876d564cf7ce30ff24c4675e566e8",
+      "message_id": 460,
+      "published_at": "2026-12-27T14:01:17.660575+00:00"
+    },
+    {
+      "slug": "2026-12-27_fermion-neutrino-2-compression",
+      "title": "مدل استدلالی ۲۶.۴ میلیارد پارامتری در ۴.۸ گیگابایت (Neutrino-2)",
+      "pillar": "",
+      "audience": "Intermediate",
+      "sources": [
+        "https://www.fermionresearch.com/models/neutrino-2/",
+        "https://huggingface.co/FermionResearch/Neutrino-2",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops"
+      ],
+      "media_paths": [
+        "media/generated/fermion-neutrino-2-compression.jpg"
+      ],
+      "sha256": "55d56bf6a8cd1dedb221264183d6d79882b6fc925f04144f643bf19cd3de18a5",
+      "message_id": 461,
+      "published_at": "2026-12-27T15:01:04.970639+00:00"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "at": "2026-12-24T22:58:23.340144+00:00",
+      "topic_title": "ServiceNow AI Platform Critical Sandbox Escape (CVE-2026-138442) Added to CISA KEV",
+      "category": "Cybersecurity & Privacy",
+      "reason": "Duplicate canonical source URL already published in 2026-12-24_apple-zero-day-cve-2026-145459: cve.org/CVERecord"
+    },
+    {
+      "at": "2026-12-24T22:58:28.601683+00:00",
+      "topic_title": "ServiceNow AI Platform Critical Sandbox Escape (CVE-2026-138442) Added to CISA KEV",
+      "category": "Cybersecurity & Privacy",
+      "reason": "Duplicate canonical source URL already published in 2026-12-24_apple-zero-day-cve-2026-145459: cve.org/CVERecord"
+    },
+    {
+      "at": "2026-12-26T19:00:08.246801+00:00",
+      "topic_title": "Trellix HX zero-day CVE-2026-13403 (CVSS 10.0) allows unauthenticated RCE via SSRF",
+      "category": "",
+      "reason": "Duplicate canonical source URL already published in 2026-12-24_apple-zero-day-cve-2026-145459: cve.org/CVERecord"
+    },
+    {
+      "at": "2026-12-26T21:01:12.683475+00:00",
+      "topic_title": "Science study: 13 leading AI chatbots abandon safe medical advice under user pushback",
+      "category": "",
+      "reason": "High title similarity (0.57) with published post 2026-12-24_ai-chatbots-abandon-medical-advice: AI Chatbots Abandon Safe Medical Advice Under Patient Pushback"
+    }
+  ],
   "errors": [
     {
       "at": "2026-12-23T20:35:20.602715+00:00",
@@ -273,6 +1471,84 @@
       "at": "2026-12-24T08:05:27.705550+00:00",
       "stage": "quality_gate",
       "slug": "2026-12-24_github-avoid-ai-writing-skill",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T12:56:38.919853+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-24_github-mitnc-license",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T18:58:25.859049+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-24_china-legged-robot-export-controls",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-24T18:58:41.418414+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-24_china-legged-robot-export-controls",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-25T06:58:48.609775+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-25_linux-74-apple-m4-amd-hdmi21",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-25T09:59:47.510162+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-25_quantum-catdv-zero-days-cisa",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-25T21:59:33.987289+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-25_sam-altman-federal-ai-agency",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-26T02:59:43.097362+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-26_spip-cve-2026-111796-xss",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-26T04:59:30.522056+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-26_us-export-controls-cloud-ai-chips",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-26T07:00:18.264443+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-26_anthropic-oss-scanner-results",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-27T01:01:03.372998+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-27_anthropic-nasdaq-100",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-27T01:01:14.754932+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-27_anthropic-nasdaq-100",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-27T05:00:48.402376+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-27_epoch-ai-laptop-open-models-lag",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-27T13:02:24.001709+00:00",
+      "stage": "quality_gate",
+      "slug": "2026-12-27_blood-browser-mcp",
       "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
     }
   ]

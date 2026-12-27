@@ -1,0 +1,25 @@
+{
+  "slug": "2026-12-25_google-gemini-helium-for-cyber",
+  "title": "Google Releases Gemini Helium for Cyber Defensive AI Model",
+  "category": "Cybersecurity & Privacy",
+  "audience": "Intermediate",
+  "template": "06-technology-news.md",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-24",
+  "publication_date": "2026-12-24",
+  "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "drafts/2026-12-25_google-gemini-helium-for-cyber/media/gemini-helium-cyber.png"
+  ],
+  "hashtags": [
+    "#امنیت_سایبری",
+    "#هوش_مصنوعی",
+    "#مدل_Gemini",
+    "#گوگل"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-25T19:00:00Z"
+}

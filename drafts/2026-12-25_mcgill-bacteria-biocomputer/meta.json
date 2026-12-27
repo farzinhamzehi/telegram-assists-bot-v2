@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-25_mcgill-bacteria-biocomputer",
+  "title": "McGill University Researchers Build Living Biocomputer Powered by Dividing Bacteria",
+  "domain": "Science & Emerging Tech",
+  "category": "Science & Emerging Tech",
+  "target_audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-11-10",
+  "coverage_date": "2026-12-21",
+  "published_at_target": "2026-12-25",
+  "format": "Short Tech News Post + Editorial Image",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-25_mcgill-bacteria-biocomputer.jpg"
+  ],
+  "sources": [
+    "https://www.mcgill.ca/engineering/article/news/mcgill-researchers-develop-biocomputer-runs-bacteria",
+    "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+    "https://doi.org/10.1038/s41378-026-01341-x"
+  ],
+  "template": "06-technology-news.md",
+  "hashtags": [
+    "#فناوری_نوین",
+    "#محاسبات_زیستی",
+    "#سخت_افزار",
+    "#علم_و_فناوری"
+  ]
+}

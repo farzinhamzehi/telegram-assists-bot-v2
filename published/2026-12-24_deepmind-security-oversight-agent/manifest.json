@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-24_deepmind-security-oversight-agent",
+  "title": "سپر امنیتی گوگل دیپ‌مایند برای ایجنت‌های هوش مصنوعی",
+  "pillar": "Artificial Intelligence",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 631,
+  "media_paths": [
+    "media/generated/2026-12-24_deepmind-security-oversight-agent.jpg"
+  ],
+  "sha256": "78c00a1c49fd2259ad25e4dde8b6de763a47a6d8982b57834f725f0e37c9ef70",
+  "prepared_at": "2026-12-24T21:58:15.449615+00:00",
+  "mode": "autonomous"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-26_python-3-16-alpha3-pep-824",
+  "title": "Python 3.16.0a3 lands PEP 824 None-coalescing operator ??",
+  "domain": "Software Development",
+  "template": "06-technology-news",
+  "audience": "Intermediate",
+  "credibility": "Confirmed",
+  "event_date": "2026-12-15",
+  "published_date": "2026-12-26",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-26_python-3-16-alpha3-pep-824.png"
+  ],
+  "sources": [
+    "https://www.python.org/downloads/release/python-3160a3/",
+    "https://peps.python.org/pep-0824/",
+    "https://docs.python.org/3.16/whatsnew/3.16.html"
+  ]
+}

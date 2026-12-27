@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-27_skyfall-local-macos-agent",
+  "title": "Skyfall: Local-first macOS computer-use agent powered by Gemma 4 E2B and Apple Core AI",
+  "domain": "Artificial Intelligence",
+  "audience": "Intermediate",
+  "content_type": "Open-Source Tool / AI Agent",
+  "credibility": "Confirmed",
+  "event_date": "2026-12-19",
+  "verified_date": "2026-12-26",
+  "sources": [
+    "https://github.com/PycKamil/skyfall",
+    "https://github.com/google-ai-edge/LiteRT-LM"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "drafts/2026-12-27_skyfall-local-macos-agent/media.jpg"
+  ],
+  "hashtags": [
+    "#هوش_مصنوعی",
+    "#اوپن_سورس",
+    "#ابزار",
+    "#Gemma",
+    "#macOS"
+  ],
+  "language": "fa"
+}

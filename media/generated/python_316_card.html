@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1280px;
+    height: 720px;
+    overflow: hidden;
+    background: #070b14;
+    font-family: 'Liberation Sans', 'Noto Sans', -apple-system, sans-serif;
+    color: #f8fafc;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(59,130,246,0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(59,130,246,0.08) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse 75% 75% at 50% 50%, black 40%, transparent 100%);
+  }
+  .glow-blue {
+    position: absolute;
+    width: 680px;
+    height: 680px;
+    left: -120px;
+    top: -80px;
+    background: radial-gradient(circle, rgba(56,118,171,0.38) 0%, rgba(56,118,171,0) 68%);
+    filter: blur(20px);
+  }
+  .glow-gold {
+    position: absolute;
+    width: 620px;
+    height: 620px;
+    right: -100px;
+    bottom: -100px;
+    background: radial-gradient(circle, rgba(250,204,21,0.28) 0%, rgba(250,204,21,0) 68%);
+    filter: blur(20px);
+  }
+  .beam-left {
+    position: absolute;
+    left: 0;
+    top: 356px;
+    width: 440px;
+    height: 4px;
+    background: linear-gradient(90deg, rgba(148,163,184,0) 0%, rgba(148,163,184,0.45) 70%, rgba(59,130,246,0.9) 100%);
+  }
+  .beam-right {
+    position: absolute;
+    right: 0;
+    top: 356px;
+    width: 440px;
+    height: 6px;
+    background: linear-gradient(90deg, rgba(250,204,21,0.95) 0%, rgba(59,130,246,0.75) 55%, rgba(59,130,246,0) 100%);
+    box-shadow: 0 0 28px rgba(250,204,21,0.45);
+  }
+  .node-left {
+    position: absolute;
+    left: 220px;
+    top: 320px;
+    padding: 14px 26px;
+    border-radius: 14px;
+    background: rgba(15,23,42,0.85);
+    border: 1px dashed rgba(148,163,184,0.45);
+    font-family: 'Liberation Mono', monospace;
+    font-size: 28px;
+    color: #94a3b8;
+    letter-spacing: 1px;
+  }
+  .node-right {
+    position: absolute;
+    right: 200px;
+    top: 320px;
+    padding: 14px 28px;
+    border-radius: 14px;
+    background: rgba(15,23,42,0.92);
+    border: 1.5px solid rgba(250,204,21,0.7);
+    box-shadow: 0 0 36px rgba(250,204,21,0.18);
+    font-family: 'Liberation Mono', monospace;
+    font-size: 28px;
+    color: #fde047;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  .top-bar {
+    position: absolute;
+    top: 48px;
+    left: 64px;
+    right: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: rgba(15,23,42,0.75);
+    border: 1px solid rgba(59,130,246,0.4);
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #93c5fd;
+    text-transform: uppercase;
+  }
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #facc15;
+    box-shadow: 0 0 12px #facc15;
+  }
+  .brand {
+    font-family: 'Liberation Mono', monospace;
+    font-size: 22px;
+    font-weight: 700;
+    color: #e2e8f0;
+    letter-spacing: 0.5px;
+  }
+  .brand span { color: #ef4444; margin-right: 8px; }
+  .badge {
+    position: relative;
+    z-index: 10;
+    width: 340px;
+    height: 260px;
+    border-radius: 36px;
+    background: linear-gradient(145deg, rgba(30,41,59,0.88) 0%, rgba(15,23,42,0.92) 100%);
+    border: 2px solid rgba(147,197,253,0.42);
+    box-shadow:
+      0 30px 90px rgba(0,0,0,0.75),
+      0 0 80px rgba(59,130,246,0.28),
+      inset 0 1px 0 rgba(255,255,255,0.22);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .operator {
+    font-family: 'Liberation Mono', monospace;
+    font-size: 148px;
+    font-weight: 700;
+    line-height: 1;
+    background: linear-gradient(135deg, #60a5fa 0%, #38bdf8 40%, #facc15 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 6px 24px rgba(56,189,248,0.35));
+    letter-spacing: -6px;
+  }
+  .badge-sub {
+    margin-top: 8px;
+    font-family: 'Liberation Mono', monospace;
+    font-size: 17px;
+    letter-spacing: 3px;
+    color: #cbd5e1;
+    text-transform: uppercase;
+  }
+  .bottom {
+    position: absolute;
+    bottom: 54px;
+    left: 64px;
+    right: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .headline {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #f8fafc;
+  }
+  .headline span { color: #facc15; }
+  .subline {
+    margin-top: 8px;
+    font-size: 20px;
+    color: #94a3b8;
+    font-family: 'Liberation Mono', monospace;
+  }
+  .stats {
+    display: flex;
+    gap: 16px;
+  }
+  .stat {
+    padding: 12px 20px;
+    border-radius: 14px;
+    background: rgba(15,23,42,0.8);
+    border: 1px solid rgba(148,163,184,0.22);
+    text-align: right;
+  }
+  .stat-val {
+    font-family: 'Liberation Mono', monospace;
+    font-size: 22px;
+    font-weight: 700;
+    color: #60a5fa;
+  }
+  .stat-lbl {
+    font-size: 13px;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 2px;
+  }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="glow-blue"></div>
+  <div class="glow-gold"></div>
+  <div class="beam-left"></div>
+  <div class="beam-right"></div>
+  <div class="node-left">None</div>
+  <div class="node-right">fallback</div>
+
+  <div class="top-bar">
+    <div class="pill"><div class="dot"></div>PYTHON 3.16.0a3 &bull; PEP 824</div>
+    <div class="brand"><span>●</span>&lt;CodeHub/&gt;</div>
+  </div>
+
+  <div class="badge">
+    <div class="operator">??</div>
+    <div class="badge-sub">NONE-COALESCING</div>
+  </div>
+
+  <div class="bottom">
+    <div>
+      <div class="headline">Python Finally Gets <span>??</span></div>
+      <div class="subline">value ?? fallback  //  only replaces None, not 0 or False</div>
+    </div>
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-val">15–30x</div>
+        <div class="stat-lbl">Faster UUID</div>
+      </div>
+      <div class="stat">
+        <div class="stat-val">Oct 2027</div>
+        <div class="stat-lbl">Final Target</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

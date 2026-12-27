@@ -6,20 +6,20 @@
 
 ## Ranked Editorial Candidates
 
-### 1. Apple and Micron Announce $8.5B Deal for First U.S.-Made LPDDR5X Memory (Priority: 7.8/5.0)
-- **Category:** Hardware & Computing | **Target Audience:** `General technology audience` | **Format:** News Analysis
-- **Dates:** Published `2026-12-16` | Discovered `2026-12-24`
-- **Scores:** Importance `9/5`, Recency `7/5`, Credibility `Confirmed`
-- **Summary:** Apple commits ~$8.5B to buy custom 1-alpha LPDDR5X DRAM manufactured by Micron in Manassas, Virginia, for Apple's in-house 5G cellular modems starting in 2028.
-- **Why It Matters:** First domestic production of LPDDR5X in the U.S. and a major vertical integration step for Apple's custom 5G modem supply chain.
-- **Editorial Angle:** What this $8.5B deal means for Apple's in-house 5G modems and U.S. semiconductor supply chain.
-- **Sources:** https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/, https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal
+### 1. NSA & CISA Issue Urgent Post-Quantum Cryptography Advisory PP-26-4956 Ahead of Jan 2027 Gate (Priority: 8.95/5.0)
+- **Category:** Cybersecurity & Privacy | **Target Audience:** `Intermediate` | **Format:** 07-security-alert.md
+- **Dates:** Published `2026-12-02` | Discovered `2026-12-27`
+- **Scores:** Importance `10/5`, Recency `9/5`, Credibility `Confirmed`
+- **Summary:** ONCD, NSA, and CISA issued a joint statement and PP-26-4956 advisory urging immediate post-quantum cryptography migration ahead of the Jan 1, 2027 CNSA 2.0 gate.
+- **Why It Matters:** Directly impacts TLS 1.3, PKI, code signing, and firmware roots of trust ahead of the imminent Jan 1, 2027 procurement deadline.
+- **Editorial Angle:** Actionable summary of the 6 immediate PQC migration priorities ahead of the Jan 2027 deadline.
+- **Sources:** https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/, https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities, https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF
 
-### 2. Quantinuum Demonstrates Real-Time GPU Quantum Error Decoding on Helios with NVIDIA (Priority: 7.2/5.0)
-- **Category:** Science & Emerging Tech | **Target Audience:** `Advanced` | **Format:** News Analysis
-- **Dates:** Published `2026-12-02` | Discovered `2026-12-24`
-- **Scores:** Importance `9/5`, Recency `5/5`, Credibility `Confirmed`
-- **Summary:** Quantinuum couples its 98-qubit Helios processor with NVIDIA Grace Hopper via NVQLink for real-time BP+OSD quantum error correction.
-- **Why It Matters:** Marks a key hybrid quantum-classical milestone toward scalable fault-tolerant quantum computers.
-- **Editorial Angle:** How real-time GPU decoding helps break the latency bottleneck in quantum error correction.
-- **Sources:** https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding, https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/, https://arxiv.org/html/2612.02257v1
+### 2. Reid Hoffman Warns of 2027 Cybersecurity Crisis Driven by Abliterated Open-Weight AI Models (Priority: 7.93/5.0)
+- **Category:** AI & Industry Policy | **Target Audience:** `General technology audience` | **Format:** 14-industry-analysis.md
+- **Dates:** Published `2026-12-26` | Discovered `2026-12-27`
+- **Scores:** Importance `8/5`, Recency `10/5`, Credibility `Reported`
+- **Summary:** LinkedIn co-founder Reid Hoffman warned that stripped open-weight AI models could trigger a major cyber crisis in 2027.
+- **Why It Matters:** Highlights the policy debate over open-weight AI governance and mandatory cyber defense investment.
+- **Editorial Angle:** Balance the warning with how open-weight ecosystems respond to safety restrictions.
+- **Sources:** https://fortune.com/, https://www.businessinsider.com/

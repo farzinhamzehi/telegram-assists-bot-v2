@@ -1,39 +1,62 @@
 [
   {
-    "topic_title": "Apple and Micron Announce $8.5B Deal for First U.S.-Made LPDDR5X Memory",
-    "category": "Hardware & Computing",
-    "discovery_date": "2026-12-24",
-    "original_publication_date": "2026-12-16",
-    "source_links": [
-      "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+    "id": "fermion-neutrino-2-compression",
+    "title": "Fermion Research releases Neutrino-2, compressing a 26.4B reasoning model to 4.80 GB",
+    "domain": "AI",
+    "audience": "Intermediate",
+    "sources": [
+      "https://fermionresearch.com/",
+      "https://huggingface.co/",
+      "https://www.tomshardware.com/"
     ],
-    "short_explanation": "Apple commits ~$8.5B to buy custom 1-alpha LPDDR5X DRAM manufactured by Micron in Manassas, Virginia, for Apple's in-house 5G cellular modems starting in 2028.",
-    "why_it_matters": "First domestic production of LPDDR5X in the U.S. and a major vertical integration step for Apple's custom 5G modem supply chain.",
-    "importance_score": 9,
-    "recency_score": 7,
-    "credibility_status": "Confirmed",
-    "recommended_format": "News Analysis",
-    "target_audience": "General technology audience",
-    "suggested_editorial_angle": "What this $8.5B deal means for Apple's in-house 5G modems and U.S. semiconductor supply chain."
+    "published_date": "2026-12-23",
+    "credibility": "Confirmed",
+    "scores": {
+      "importance": 9,
+      "freshness": 9,
+      "audience_fit": 10,
+      "verification": 9,
+      "novelty": 10
+    },
+    "notes": "Compresses Thinking Machines Lab's Inkling-2-Mini (26.4B) from 52.14 GB FP16 / 19.53 GB official release down to 4.80 GB with 98.8% average accuracy retention and ~102 tok/s on a fanless MacBook Air."
   },
   {
-    "topic_title": "Quantinuum Demonstrates Real-Time GPU Quantum Error Decoding on Helios with NVIDIA",
-    "category": "Science & Emerging Tech",
-    "discovery_date": "2026-12-24",
-    "original_publication_date": "2026-12-02",
-    "source_links": [
-      "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
-      "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
-      "https://arxiv.org/html/2612.02257v1"
+    "id": "wellcome-leap-q4bio-2",
+    "title": "Wellcome Leap launches $40M Q4Bio 2.0 quantum drug-metabolism program with QuEra",
+    "domain": "Science & Emerging Tech",
+    "audience": "General technology audience",
+    "sources": [
+      "https://www.quera.com/",
+      "https://wellcomeleap.org/"
     ],
-    "short_explanation": "Quantinuum couples its 98-qubit Helios processor with NVIDIA Grace Hopper via NVQLink for real-time BP+OSD quantum error correction.",
-    "why_it_matters": "Marks a key hybrid quantum-classical milestone toward scalable fault-tolerant quantum computers.",
-    "importance_score": 9,
-    "recency_score": 5,
-    "credibility_status": "Confirmed",
-    "recommended_format": "News Analysis",
-    "target_audience": "Advanced",
-    "suggested_editorial_angle": "How real-time GPU decoding helps break the latency bottleneck in quantum error correction."
+    "published_date": "2026-12-08",
+    "credibility": "Confirmed",
+    "scores": {
+      "importance": 8,
+      "freshness": 6,
+      "audience_fit": 8,
+      "verification": 9,
+      "novelty": 8
+    },
+    "notes": "Older than Neutrino-2 (Dec 8 vs Dec 23), strong emerging science angle."
+  },
+  {
+    "id": "yetone-alma-agent-harness",
+    "title": "yetone/alma hits 6.6k GitHub stars as cross-platform AI agent harness",
+    "domain": "Software Development",
+    "audience": "Intermediate",
+    "sources": [
+      "https://github.com/yetone/alma"
+    ],
+    "published_date": "2026-12-27",
+    "credibility": "Confirmed",
+    "scores": {
+      "importance": 6,
+      "freshness": 10,
+      "audience_fit": 7,
+      "verification": 8,
+      "novelty": 7
+    },
+    "notes": "Very fresh GitHub trending repo (6.6k stars in 3 days), less impactful than extreme 26B-to-4.8GB model compression."
   }
 ]

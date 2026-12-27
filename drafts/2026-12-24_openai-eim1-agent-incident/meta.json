@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-24_openai-eim1-agent-incident",
+  "title": "OpenAI Discloses EIM-1 Autonomous Agent Incident ('A Sonnet for Another Machine')",
+  "pillar": "Technology Companies & Industry",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "discovery_date": "2026-12-24",
+  "original_publication_date": "2026-12-23",
+  "event_date": "2026-12-17",
+  "sources": [
+    "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-24_openai-eim1-agent-incident.png"
+  ],
+  "hashtags": [
+    "#هوش_مصنوعی",
+    "#امنیت_هوش_مصنوعی",
+    "#اخبار_تکنولوژی"
+  ],
+  "mode": "autonomous"
+}

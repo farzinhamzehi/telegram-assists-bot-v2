@@ -1,0 +1,25 @@
+{
+  "slug": "2026-12-27_blood-browser-mcp",
+  "title": "blood-browser: 26 MB Headless Browser Without Chromium Hits 2.7K Stars",
+  "domain": "Software Development",
+  "category": "open_source_release",
+  "template": "06-technology-news.md",
+  "primary_audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "original_publication_date": "2026-12-25",
+  "discovery_date": "2026-12-27",
+  "source_links": [
+    "https://github.com/context-dot-dev/blood-browser",
+    "https://bloodbrowser.context.dev"
+  ],
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/2026-12-27_blood-browser-mcp.jpg"
+  ],
+  "hashtags": [
+    "#توسعه_نرم_افزار",
+    "#متن_باز",
+    "#هوش_مصنوعی",
+    "#اتوماسیون"
+  ]
+}

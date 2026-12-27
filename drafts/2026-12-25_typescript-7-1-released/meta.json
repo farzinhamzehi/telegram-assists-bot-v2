@@ -1,0 +1,27 @@
+{
+  "slug": "2026-12-25_typescript-7-1-released",
+  "title": "TypeScript 7.1 Stable Released with Modular Go Compiler API and ES2026",
+  "domain": "Software Development & Programming",
+  "category": "Software Development & Programming",
+  "target_audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-17",
+  "coverage_date": "2026-12-25",
+  "published_at_target": "2026-12-25",
+  "format": "Short Tech News Post + Editorial Image",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-25_typescript-7-1-released.jpg"
+  ],
+  "sources": [
+    "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+    "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2"
+  ],
+  "template": "06-technology-news.md",
+  "hashtags": [
+    "#برنامه‌نویسی",
+    "#تایپ‌اسکریپت",
+    "#جاوااسکریپت",
+    "#توسعه_وب"
+  ]
+}

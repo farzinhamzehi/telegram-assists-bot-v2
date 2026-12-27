@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_south-korea-customs-ai-breach",
+  "title": "South Korea Customs Reports Suspected AI-Assisted Breach Affecting 860,000 Travelers",
+  "pillar": "",
+  "audience": "General technology audience",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 700,
+  "media_paths": [
+    "drafts/2026-12-25_south-korea-customs-ai-breach/media/south-korea-customs-breach.png"
+  ],
+  "sha256": "f58471c6b366c8911147dc9c163eb515e963ddee87e74bc6d6d689defb327fc2",
+  "prepared_at": "2026-12-25T20:00:13.594351+00:00",
+  "mode": "autonomous"
+}

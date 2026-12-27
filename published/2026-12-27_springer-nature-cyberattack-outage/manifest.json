@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-27_springer-nature-cyberattack-outage",
+  "title": "Springer Nature Suspends Nature, SpringerLink, and SNAPP After Cyberattack",
+  "pillar": "Cybersecurity & Privacy",
+  "audience": "General technology audience",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 669,
+  "media_paths": [
+    "media/generated/2026-12-27_springer-nature-cyberattack-outage.jpg"
+  ],
+  "sha256": "e68db15a6a2ce6671a9329de06681cb5073765c34af7bf2bb201442a9248bdcf",
+  "prepared_at": "2026-12-27T11:01:01.564234+00:00",
+  "mode": "autonomous"
+}

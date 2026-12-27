@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1280px;
+    height: 720px;
+    background: #090C12;
+    color: #F8FAFC;
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 56px 72px;
+  }
+  .grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(220, 31, 58, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(220, 31, 58, 0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 80% 70% at 50% 45%, #000 40%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 45%, #000 40%, transparent 100%);
+  }
+  .glow-red {
+    position: absolute;
+    width: 680px;
+    height: 680px;
+    top: -180px;
+    right: -120px;
+    background: radial-gradient(circle, rgba(220, 31, 58, 0.28) 0%, rgba(220, 31, 58, 0) 68%);
+    pointer-events: none;
+  }
+  .glow-blue {
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    bottom: -220px;
+    left: -100px;
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.14) 0%, rgba(56, 189, 248, 0) 70%);
+    pointer-events: none;
+  }
+  .top-bar {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(220, 31, 58, 0.14);
+    border: 1px solid rgba(220, 31, 58, 0.45);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #FDA4AF;
+  }
+  .badge .dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #DC1F3A;
+    box-shadow: 0 0 12px #DC1F3A;
+  }
+  .brand {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    color: #E2E8F0;
+  }
+  .brand span {
+    color: #DC1F3A;
+  }
+  .center {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    margin-top: -10px;
+  }
+  .logo-wrap {
+    width: 480px;
+    filter: drop-shadow(0 0 36px rgba(220, 31, 58, 0.45));
+  }
+  .logo-wrap svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .subtitle {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #E2E8F0;
+    max-width: 820px;
+  }
+  .subtitle strong {
+    color: #FFFFFF;
+  }
+  .meta-line {
+    font-size: 19px;
+    color: #94A3B8;
+    font-weight: 500;
+  }
+  .stats {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  .card {
+    background: rgba(15, 23, 42, 0.78);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-top: 2px solid rgba(220, 31, 58, 0.7);
+    border-radius: 14px;
+    padding: 20px 22px;
+  }
+  .card-val {
+    font-size: 34px;
+    font-weight: 800;
+    color: #FFFFFF;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+  .card-val.accent {
+    color: #FB7185;
+  }
+  .card-label {
+    margin-top: 6px;
+    font-size: 15px;
+    color: #94A3B8;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+  .corner-note {
+    position: absolute;
+    bottom: 20px;
+    right: 72px;
+    z-index: 2;
+    font-size: 13px;
+    color: #64748B;
+  }
+</style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <div class="glow-red"></div>
+  <div class="glow-blue"></div>
+
+  <div class="top-bar">
+    <div class="badge"><span class="dot"></span>Trending Open-Source &middot; MIT</div>
+    <div class="brand"><span>&#9679;</span> &lt;CodeHub/&gt;</div>
+  </div>
+
+  <div class="center">
+    <div class="logo-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 1307 371" fill="#dc1f3a"><title>Blood</title><filter id="ink" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.00346 0.00449" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="13.74294" xChannelSelector="R" yChannelSelector="G"/></filter><g filter="url(#ink)"><path transform="translate(-272.80 -229.24) scale(0.7706)" d="M494.75 307.36a20 20 0 0 1 34.5 0L648.24 510a158 158 0 1 1-272.48 0Z"/><path d="M312.9 347.2V0H412.4Q452.4 0 470.6 18.4Q488.9 36.9 488.9 79.3V94.5Q488.9 119 479.6 134.1Q470.3 149.3 451.4 154.1Q476.2 160 484.6 181.8Q493.1 203.6 493.1 234.9Q493.1 268.7 486.4 293.9Q479.7 319.2 462.2 333.2Q444.7 347.2 412.4 347.2ZM384.6 130.8H399.6Q409.9 130.8 412.8 123.3Q415.7 115.8 415.7 105.3V70.4Q415.7 53.7 400.1 53.7H384.6ZM391.9 286Q420.5 286 420.5 260.4V217Q420.5 202.2 415.8 193.6Q411.1 185 398.2 185H384.6V285.6Q389.2 286 391.9 286ZM517.2 347.2V0H590.6V288H666.1V347.2ZM774.5 350.3Q730.5 350.3 707.3 325.2Q684 300 684 252.5V87.6Q684 43 707.1 19.9Q730.1 -3.2 774.5 -3.2Q819 -3.2 842 19.9Q865 43 865 87.6V252.5Q865 300 841.8 325.2Q818.5 350.3 774.5 350.3ZM775.2 286.4Q791.8 286.4 791.8 255.9V86.4Q791.8 60.8 775.6 60.8Q757.2 60.8 757.2 87V256.3Q757.2 272.4 761.4 279.4Q765.6 286.4 775.2 286.4ZM982.2 350.3Q938.2 350.3 915 325.2Q891.7 300 891.7 252.5V87.6Q891.7 43 914.8 19.9Q937.8 -3.2 982.2 -3.2Q1026.6 -3.2 1049.7 19.9Q1072.7 43 1072.7 87.6V252.5Q1072.7 300 1049.5 325.2Q1026.2 350.3 982.2 350.3ZM982.8 286.4Q999.5 286.4 999.5 255.9V86.4Q999.5 60.8 983.3 60.8Q964.9 60.8 964.9 87V256.3Q964.9 272.4 969.1 279.4Q973.2 286.4 982.8 286.4ZM1102.3 347.2V0H1203.2Q1242.8 0 1262.9 20.8Q1282.9 41.6 1282.9 81.7V244.2Q1282.9 293.5 1264.6 320.4Q1246.4 347.2 1200.7 347.2ZM1176.1 285.8H1188.8Q1209.1 285.8 1209.1 267.3V88.2Q1209.1 70.8 1204.2 65.8Q1199.3 60.8 1184.3 60.8H1176.1Z"/></g></svg>
+</div>
+    <div class="subtitle"><strong>Systems Programming Without Lifetimes or GC</strong></div>
+    <div class="meta-line">anomalyco/blood &nbsp;&middot;&nbsp; Native + WebAssembly &nbsp;&middot;&nbsp; v0.0.23 (Pre-Alpha)</div>
+  </div>
+
+  <div class="stats">
+    <div class="card">
+      <div class="card-val accent">11.3K+</div>
+      <div class="card-label">GitHub Stars in 13 Days</div>
+    </div>
+    <div class="card">
+      <div class="card-val">0.2s</div>
+      <div class="card-label">Incremental Check (3.6M LOC)</div>
+    </div>
+    <div class="card">
+      <div class="card-val">Native + Wasm</div>
+      <div class="card-label">Compile Targets</div>
+    </div>
+    <div class="card">
+      <div class="card-val">Pre-Alpha</div>
+      <div class="card-label">Not for Production Yet</div>
+    </div>
+  </div>
+
+  <div class="corner-note">Source: github.com/anomalyco/blood &middot; Dec 25, 2026</div>
+</body>
+</html>

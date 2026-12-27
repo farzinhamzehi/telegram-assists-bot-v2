@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-25_techinsights-2027-hbm-memory-crunch",
+  "title": "TechInsights: Memory to Reach 62% of Semiconductor Revenue in 2027 as HBM Capacity Tightens",
+  "pillar": "",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 589,
+  "media_paths": [
+    "media/2026-12-25_techinsights-2027-hbm-memory-crunch.png"
+  ],
+  "sha256": "4b2307d656d5ab4e044809505d3e36a96a8d46d1af2d60c68988e96bc43c4211",
+  "prepared_at": "2026-12-25T15:58:57.708569+00:00",
+  "mode": "autonomous"
+}

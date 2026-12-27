@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-27_mit-quantum-cantilever",
+  "title": "MIT Physicists Squeeze Largest Object Yet Near Quantum Ground State",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 711,
+  "media_paths": [
+    "media/2026-12-27_mit-quantum-cantilever.jpg"
+  ],
+  "sha256": "1e57c7b39b8cf50679227f7ecc30fd51909f2b67963938c3949349fcbf53eb8a",
+  "prepared_at": "2026-12-27T02:01:07.259176+00:00",
+  "mode": "autonomous"
+}

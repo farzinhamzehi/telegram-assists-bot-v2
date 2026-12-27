@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_yetone-alma-agent-harness",
+  "title": "مدیریت ایجنت‌های کدنویسی از گوشی با Alma",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 619,
+  "media_paths": [
+    "drafts/2026-12-26_yetone-alma-agent-harness/cover.png"
+  ],
+  "sha256": "bf48ba9d5589579380c88d7bbec49d31fb23f5d40223c8b60f81378b582cee8a",
+  "prepared_at": "2026-12-26T08:59:27.778523+00:00",
+  "mode": "autonomous"
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-24_tesla-cybercab-first-customer-delivery",
+  "title": "Tesla Completes First Customer Delivery of Steering-Wheel-Free Cybercab in Austin",
+  "pillar": "",
+  "audience": "General technology audience",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 611,
+  "media_paths": [
+    "drafts/2026-12-24_tesla-cybercab-first-customer-delivery/cover.jpg"
+  ],
+  "sha256": "ef266cb2be54a2290aef67fb07b11b9a2867984d165299089cd0bba6412a359d",
+  "prepared_at": "2026-12-24T15:56:09.019753+00:00",
+  "mode": "autonomous"
+}

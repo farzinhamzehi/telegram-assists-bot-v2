@@ -1,0 +1,32 @@
+{
+  "slug": "2026-12-24_deepmind-security-oversight-agent",
+  "title": "سپر امنیتی گوگل دیپ‌مایند برای ایجنت‌های هوش مصنوعی",
+  "topic_category": "Artificial Intelligence",
+  "domain": "Artificial Intelligence",
+  "pillar": "Artificial Intelligence",
+  "primary_audience": "Intermediate",
+  "content_type": "News Brief",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-21",
+  "publication_date": "2026-12-24",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-24_deepmind-security-oversight-agent.jpg"
+  ],
+  "source_urls": [
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+    "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/"
+  ],
+  "sources": [
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
+    "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/"
+  ],
+  "hashtags": [
+    "#هوش_مصنوعی",
+    "#امنیت_سایبری",
+    "#گوگل_دیپ_مایند"
+  ],
+  "language": "fa"
+}

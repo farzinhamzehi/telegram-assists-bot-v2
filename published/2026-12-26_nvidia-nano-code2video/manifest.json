@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-26_nvidia-nano-code2video",
+  "title": "Nvidia Open-Sources nano-code2video for Code-to-3D Scene Generation",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 690,
+  "media_paths": [
+    "drafts/2026-12-26_nvidia-nano-code2video/media/nano-code2video-hero.jpg"
+  ],
+  "sha256": "1451b2f4c37ec6f395d8678ea300b4817fee9f3e10ff51295cb62db0ea754a25",
+  "prepared_at": "2026-12-26T10:00:08.225431+00:00",
+  "mode": "autonomous"
+}

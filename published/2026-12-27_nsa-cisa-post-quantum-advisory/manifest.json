@@ -1,0 +1,16 @@
+{
+  "slug": "2026-12-27_nsa-cisa-post-quantum-advisory",
+  "title": "NSA & CISA Issue Urgent Post-Quantum Cryptography Advisory PP-26-4956 Ahead of Jan 2027 Gate",
+  "pillar": "",
+  "audience": "",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 613,
+  "media_paths": [
+    "media/generated/2026-12-27_nsa-cisa-post-quantum-advisory.png"
+  ],
+  "sha256": "e6a32d22daee0ed016af94276d35763c6b8876d564cf7ce30ff24c4675e566e8",
+  "prepared_at": "2026-12-27T14:01:17.660575+00:00",
+  "mode": "autonomous"
+}

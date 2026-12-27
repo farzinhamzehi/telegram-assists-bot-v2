@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-27_springer-nature-cyberattack-outage",
+  "title": "Springer Nature Suspends Nature, SpringerLink, and SNAPP After Cyberattack",
+  "pillar": "Cybersecurity & Privacy",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-24",
+  "publication_date": "2026-12-27",
+  "template": "07-security-alert.md",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-27_springer-nature-cyberattack-outage.jpg"
+  ],
+  "sources": [
+    "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/",
+    "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+    "https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026"
+  ],
+  "hashtags": [
+    "#امنیت_سایبری",
+    "#نشر_علمی",
+    "#زیرساخت_دیجیتال"
+  ]
+}

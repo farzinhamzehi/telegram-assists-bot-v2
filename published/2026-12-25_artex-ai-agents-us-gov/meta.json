@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-25_artex-ai-agents-us-gov",
+  "title": "Exposed servers reveal autonomous AI agents running ARTEX probed 51 U.S. government organizations",
+  "category": "cybersecurity_privacy",
+  "domain": "cybersecurity_privacy",
+  "audience": "Intermediate",
+  "template": "07-security-alert.md",
+  "credibility": "Confirmed",
+  "event_date": "2026-12-21",
+  "published_date": "2026-12-24",
+  "created_at": "2026-12-25T22:58:00Z",
+  "intended_action": "sendPhoto",
+  "parse_mode": "HTML",
+  "media_paths": [
+    "media/generated/2026-12-25_artex-ai-agents-us-gov.png"
+  ],
+  "sources": [
+    "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+    "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
+  ]
+}

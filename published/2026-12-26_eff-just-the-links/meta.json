@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-26_eff-just-the-links",
+  "title": "EFF Launches Just the Links Extension to Hide AI Overviews in Google and Bing",
+  "domain": "Internet & Digital Industry",
+  "category": "Internet & Digital Industry",
+  "audience": "Beginner",
+  "target_audience": "Beginner",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-14",
+  "original_publication_date": "2026-12-14",
+  "format": "Breaking Tech News",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "drafts/2026-12-26_eff-just-the-links/cover.png"
+  ],
+  "source_links": [
+    "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+    "https://github.com/EFForg/just-the-links"
+  ]
+}
