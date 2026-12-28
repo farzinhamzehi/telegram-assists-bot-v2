@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-28_google-deepmind-gemini-cryptanalysis-safeguards",
+  "title": "محافظ تازه گوگل برای جلوگیری از تضعیف رمزنگاری با Gemini",
+  "category": "Artificial Intelligence",
+  "template": "06-technology-news.md",
+  "audience": "Beginner",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-27",
+  "publication_date": "2026-12-27",
+  "research_notes": "research/2026-12-28_google-deepmind-gemini-cryptanalysis-safeguards.md",
+  "sources": [
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/source/2026-12-28_google-deepmind-gemini-cryptanalysis-safeguards.png"
+  ],
+  "created_at": "2026-12-28T06:44:00Z"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-28_google-deepmind-gemini-cryptanalysis-safeguards",
+  "title": "محافظ تازه گوگل برای جلوگیری از تضعیف رمزنگاری با Gemini",
+  "category": "Artificial Intelligence",
+  "pillar": "Artificial Intelligence",
+  "audience": "Beginner",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 638,
+  "rendered_utf16": 639,
+  "media_paths": [
+    "media/source/2026-12-28_google-deepmind-gemini-cryptanalysis-safeguards.png"
+  ],
+  "sha256": "a0b5131ef4dadb6429e10ba4dd0ec622d5bbd67441528f194f37b66f888bf9f7",
+  "prepared_at": "2026-12-28T06:46:34.043795+00:00",
+  "mode": "autonomous"
+}

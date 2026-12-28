@@ -2040,6 +2040,49 @@
       "sha256": "9d717180ae5c2b0d2864196e061436ac737a8a6f6bd457a894c41de3c67fd710",
       "message_id": 464,
       "published_at": "2026-12-28T06:27:33+00:00"
+    },
+    {
+      "slug": "2026-12-28_google-deepmind-gemini-cryptanalysis-safeguards",
+      "title": "محافظ تازه گوگل برای جلوگیری از تضعیف رمزنگاری با Gemini",
+      "category": "Artificial Intelligence",
+      "pillar": "Artificial Intelligence",
+      "audience": "Beginner",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/source/2026-12-28_google-deepmind-gemini-cryptanalysis-safeguards.png"
+      ],
+      "event_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "sha256": "a0b5131ef4dadb6429e10ba4dd0ec622d5bbd67441528f194f37b66f888bf9f7",
+      "message_id": 466,
+      "published_at": "2026-12-28T06:46:34.043795+00:00"
+    },
+    {
+      "slug": "2026-12-27_epoch-ai-nvidia-euv-capacity",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "category": "Technology Companies & Industry",
+      "pillar": "Technology Companies & Industry",
+      "audience": "Advanced",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "https://explainx.ai/blog/nvidia-ai-chips-6-9-percent-world-euv-capacity-epoch-ai-december-2026",
+        "https://tldr.tech/story/a2f3b972-fc3e-4c13-a54b-a4b2f648b0db"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-27_epoch-ai-nvidia-euv-capacity.jpg"
+      ],
+      "event_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "sha256": "57e4aa3ac146e7c3fb4df2c0fd791436e84fdc3c494a4a1cd63b53d7cc33ce71",
+      "message_id": 467,
+      "published_at": "2026-12-28T08:20:25.933431+00:00"
     }
   ],
   "rejected": [
