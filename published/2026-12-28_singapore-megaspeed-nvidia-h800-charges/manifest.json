@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-28_singapore-megaspeed-nvidia-h800-charges",
+  "title": "Singapore Charges Megaspeed International Over $161.84M in Illicit Nvidia H800 Server Transfers",
+  "category": "Hardware & Computing",
+  "pillar": "Hardware & Computing",
+  "audience": "Beginner",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 635,
+  "rendered_utf16": 636,
+  "media_paths": [
+    "media/generated/2026-12-28_singapore-megaspeed-nvidia-h800-charges.jpg"
+  ],
+  "sha256": "511971b9c6effee5ac77053ce85fcb9a46e7d3aa0213c9f303ddc0cf3c66b9fd",
+  "prepared_at": "2026-12-28T09:40:12.753097+00:00",
+  "mode": "autonomous"
+}

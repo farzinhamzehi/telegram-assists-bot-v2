@@ -1,107 +1,134 @@
 {
   "ranked": [
     {
-      "topic_title": "Google DeepMind Adds Dedicated Cryptanalysis Safeguards to Gemini Carbon and Neon",
-      "category": "Artificial Intelligence",
+      "topic_title": "Singapore Charges Megaspeed International Over $161.84M in Illicit Nvidia H800 Server Transfers",
+      "category": "Hardware & Computing",
       "discovery_date": "2026-12-28",
-      "original_publication_date": "2026-12-27",
+      "original_publication_date": "2026-12-28",
       "source_links": [
-        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+        "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+        "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
+        "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811"
       ],
-      "short_explanation": "Google DeepMind announced dedicated cryptanalysis safeguards for Gemini Carbon and Neon and an upcoming update to its Generative AI Prohibited Use Policy prohibiting attempts to break widely used cryptographic schemes, weaken hardness assumptions, or reduce gaps between computational complexity classes affecting cryptography.",
-      "why_it_matters": "Marks a rare frontier-AI safety restriction specifically targeting mathematical cryptanalysis, signaling that AI labs view AI-assisted encryption attacks as a concrete near-term risk alongside the post-quantum transition — while keeping defensive work, post-quantum migration, and textbook study permitted.",
+      "short_explanation": "On December 28, 2026, the Singapore Police Force formally charged cloud firm Megaspeed International Pte. Ltd. in the State Courts with two counts under Singapore Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992, alleging it conspired with Aperia International to illegally transfer 576 servers containing Nvidia H800 chips (512 Dell servers worth $142.8M and 64 Asus servers worth $19.04M, totaling $161.84M) to Superphi Pte. Ltd. Case adjourned to February 22, 2027.",
+      "why_it_matters": "Shows how global AI chip supply chains and export-control enforcement are moving from Washington trade rules into criminal prosecutions at Asian transit hubs, highlighting why high-end GPUs have become tightly tracked physical assets.",
       "importance_score": 5,
       "recency_score": 5,
       "credibility_status": "Confirmed",
       "recommended_format": "Breaking Tech News",
       "target_audience": "Beginner",
-      "suggested_editorial_angle": "Explain in plain, accessible Persian why Google DeepMind just put specific 'locks' on Gemini (Carbon and Neon) so it cannot help break everyday internet encryption — and what stays allowed for students and defenders.",
+      "suggested_editorial_angle": "Explain clearly and without legal jargon why 576 servers with Nvidia H800 AI chips are at the center of a $161.84M criminal case in Singapore, distinguish domestic fraud/anti-money-laundering charges from direct U.S. export-control law, and summarize what happens next on Feb 22, 2027.",
       "priority_score": 5.0,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "U.S. Senators Urge DOJ to Scrutinize and Potentially Block NVIDIA's ~$13B Hugging Face Acquisition",
-      "category": "Technology Companies & Industry",
+      "topic_title": "Rainbow Robotics RB-Y1 Clears U.S. DoD and FCC Covered List Security Review",
+      "category": "Hardware & Computing",
       "discovery_date": "2026-12-28",
-      "original_publication_date": "2026-12-21",
+      "original_publication_date": "2026-12-23",
       "source_links": [
-        "https://dealroom.co/news/184224-senators-urge-doj-to-scrutinise-nvidia-s-13b-hugging-face-deal/"
+        "https://www.robotshop.com/blogs/news/rainbow-robotics-rb-y1-gains-us-defense-approval",
+        "https://humanoid.guide/news/rainbow-robotics-rb-y1-cleared-fcc-covered-list"
       ],
-      "short_explanation": "Four senior U.S. Senate Democrats (Schumer, Warren, Cantwell, Schiff) sent a joint letter urging the DOJ Antitrust Division to closely scrutinize and potentially block NVIDIA's planned ~$12.93B acquisition of Hugging Face, while the European Commission confirmed it will also review the deal.",
-      "why_it_matters": "Tests whether a dominant AI chipmaker (~90% high-end data center GPU share) can own the neutral open-source model hub often called 'the App Store of AI' without harming competition across AMD, Google, Amazon, and independent developers.",
-      "importance_score": 5,
-      "recency_score": 3,
+      "short_explanation": "On December 23, 2026, the U.S. Department of Defense granted conditional approval to Samsung-backed Rainbow Robotics RB-Y1 dual-arm robot platform, prompting the FCC to remove it from the Covered List via an exemption pending final equipment certification.",
+      "why_it_matters": "Marks the first foreign humanoid/advanced robotics platform to clear the U.S. FCC Covered List vetting path implemented in July 2026.",
+      "importance_score": 4,
+      "recency_score": 4,
       "credibility_status": "Confirmed",
-      "recommended_format": "Industry Analysis",
+      "recommended_format": "Breaking Tech News",
       "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Break down why lawmakers and EU regulators are scrutinizing NVIDIA's acquisition of Hugging Face and what platform neutrality means for the open-source AI ecosystem.",
-      "priority_score": 4.4,
+      "suggested_editorial_angle": "Explain how U.S. national-security reviews are reshaping commercial humanoid robotics supply chains and what this precedent means for Samsung and allied makers.",
+      "priority_score": 4.15,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Meta Releases Muse Glimmer 1.5 (30B) Apache 2.0 Local Multimodal Model with 1M Context",
+      "topic_title": "Samsung and Broadcom Reportedly Validate Panel-Level Packaging (2.3D Cube-E) for 12-HBM AI XPUs",
+      "category": "Hardware & Computing",
+      "discovery_date": "2026-12-28",
+      "original_publication_date": "2026-12-23",
+      "source_links": [
+        "https://www.trendforce.com/news/2026/12/23/news-samsung-broadcom-reportedly-advance-panel-level-packaging-for-ai-xpus-with-12-hbm-stacks/",
+        "https://www.thelec.net/news/articleView.html?idxno=16764"
+      ],
+      "short_explanation": "Industry reports say Broadcom is validating Samsung panel-level packaging (PLP) process at Cheonan Plant 5 (C5) using the 2.3D Cube-E platform (rectangular panel RDL + embedded silicon bridges for up to 16 chips and 12 HBM stacks at 95x105 mm) to enable Broadcom 3.5D XDSiP AI XPUs.",
+      "why_it_matters": "Gives hyperscaler custom AI chip designers a viable rectangular-panel alternative to TSMC wafer-limited silicon interposers as AI accelerators scale past reticle limits.",
+      "importance_score": 4,
+      "recency_score": 4,
+      "credibility_status": "Reported",
+      "recommended_format": "Technical Explainer",
+      "target_audience": "Advanced",
+      "suggested_editorial_angle": "Break down why circular wafer packaging hits area and cost walls for 12-HBM XPUs and how Samsung 2.3D Cube-E embeds silicon bridges inside rectangular panels.",
+      "priority_score": 3.93,
+      "publishable": true,
+      "filter_reason": "Eligible for editorial selection"
+    },
+    {
+      "topic_title": "OpenAI Mandates Approved Safety Cases Enforced by Control Room for All Research Inference",
       "category": "Artificial Intelligence",
       "discovery_date": "2026-12-28",
-      "original_publication_date": "2026-12-18",
+      "original_publication_date": "2026-12-22",
       "source_links": [
-        "https://research.meta.ai/blog/muse-glimmer-1-5"
+        "https://openai.com/index/openai-safety-cases-update/"
       ],
-      "short_explanation": "Meta released Muse Glimmer 1.5, a ~29.6B-parameter dense multimodal open-weight model under Apache 2.0 with a native 1M-token context window, text/image/video input, controllable reasoning effort, and 4-bit optimizations for single consumer GPUs and 32GB+ Apple Silicon Macs.",
-      "why_it_matters": "Brings long-context multimodal agentic workflows to local consumer hardware with permissive Apache 2.0 licensing via Ollama, llama.cpp, LM Studio, and Meta's muse-inference package.",
+      "short_explanation": "OpenAI announced that every internal research workload involving inference must carry an approved safety case covering alignment, containment, and monitoring, automatically enforced by its fail-closed Control Room infrastructure.",
+      "why_it_matters": "Signals frontier AI labs moving from informal pre-deployment evals to continuous runtime governance infrastructure.",
       "importance_score": 4,
       "recency_score": 3,
       "credibility_status": "Confirmed",
-      "recommended_format": "Technical Explainer",
-      "target_audience": "Beginner",
-      "suggested_editorial_angle": "Accessible guide explaining what Meta's Muse Glimmer 1.5 brings to local Mac and PC users and why running a 1M-context multimodal model locally matters for privacy.",
+      "recommended_format": "Industry Analysis",
+      "target_audience": "Intermediate",
+      "suggested_editorial_angle": "Break down the three-pillar safety case architecture (alignment, containment, monitoring) for AI engineering teams.",
       "priority_score": 3.85,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Stablyai/orca Gains Rapid Momentum on GitHub as Multi-Bot Coding Agent Fleet Runner",
+      "topic_title": "stablyai/orca Multi-Bot AI Coding Agent Fleet Runner Surges Past 70.9K GitHub Stars",
       "category": "Software Development & Programming",
       "discovery_date": "2026-12-28",
-      "original_publication_date": "2026-12-24",
+      "original_publication_date": "2026-12-26",
       "source_links": [
         "https://trendshift.io/"
       ],
-      "short_explanation": "Open-source multi-bot fleet runner orca rose on GitHub trending lists in late December 2026, coordinating multiple coding agents (Claude Code, Codex, Grok) across desktop, mobile, and remote runtimes.",
-      "why_it_matters": "Illustrates the late-2026 shift from single-assistant chat tools toward multi-agent orchestration harnesses.",
+      "short_explanation": "Open-source multi-bot fleet runner stablyai/orca climbed past 70.9K stars on December 2026 trending charts, letting developers coordinate multiple AI coding agents across desktop, mobile, and remote runtimes.",
+      "why_it_matters": "Reflects developer tooling moving from single chat copilots toward orchestrating fleets of specialized coding agents.",
       "importance_score": 3,
-      "recency_score": 3,
+      "recency_score": 4,
       "credibility_status": "Reported",
       "recommended_format": "Technical Explainer",
       "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Why GitHub trending lists shifted toward agent fleet harnesses rather than raw LLM wrappers.",
-      "priority_score": 3.07,
-      "publishable": true,
-      "filter_reason": "Eligible for editorial selection"
-    },
-    {
-      "topic_title": "AWS Expands Cloud Infrastructure with Next-Gen NVIDIA Vera Rubin Systems and Amazon Ergo",
-      "category": "Hardware & Computing",
-      "discovery_date": "2026-12-28",
-      "original_publication_date": "2026-12-18",
-      "source_links": [
-        "https://www.techtarget.com/"
-      ],
-      "short_explanation": "AWS highlighted winter expansions including planned general availability for NVIDIA Vera Rubin systems alongside Amazon Ergo for software engineering agents on Bedrock.",
-      "why_it_matters": "Reflects continued hyperscaler capex into next-generation GPU racks and managed agent infrastructure heading into 2027.",
-      "importance_score": 3,
-      "recency_score": 2,
-      "credibility_status": "Reported",
-      "recommended_format": "Industry Analysis",
-      "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Overview of AWS's hardware and agent roadmap heading into 2027.",
-      "priority_score": 2.77,
+      "suggested_editorial_angle": "Highlight the shift toward multi-agent orchestration tools while avoiding over-indexing on GitHub-only repo coverage.",
+      "priority_score": 3.38,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     }
   ],
-  "filtered": [],
+  "filtered": [
+    {
+      "topic_title": "Samsung and TSMC Expand Texas 2nm Chip Manufacturing Commitments by Nearly $119B",
+      "category": "Technology Companies & Industry",
+      "discovery_date": "2026-12-28",
+      "original_publication_date": "2026-12-16",
+      "source_links": [
+        "https://www.semi.org/en/semi-commends-samsung-and-tsmc-investments-to-strengthen-us-semiconductor-manufacturing",
+        "https://pr.tsmc.com/english/news/3364",
+        "https://www.eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion/"
+      ],
+      "short_explanation": "SEMI commended combined Texas investments of nearly $119B: Samsung raising its Texas ceiling by ~$96B (to $133B) for three additional fabs in Taylor, and TSMC committing $22.6B for a 2nm fab in Brazos County.",
+      "why_it_matters": "Demonstrates accelerating geographic diversification of leading-edge 2nm logic and HBM packaging capacity in the U.S.",
+      "importance_score": 4,
+      "recency_score": 2,
+      "credibility_status": "Confirmed",
+      "recommended_format": "Industry Analysis",
+      "target_audience": "General technology audience",
+      "suggested_editorial_angle": "Compare Samsung Taylor expansion and TSMC Brazos County 2nm site as a strategic shift in U.S. chipmaking (note: >10 days old, contextual only).",
+      "priority_score": 3.55,
+      "publishable": false,
+      "filter_reason": "Stale story (12d old as of 2026-12-28; original_publication_date=2026-12-16)"
+    }
+  ],
   "duplicates_merged": 0
 }

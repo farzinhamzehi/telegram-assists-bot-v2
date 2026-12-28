@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-28_singapore-megaspeed-nvidia-h800-charges",
+  "title": "Singapore Charges Megaspeed International Over $161.84M in Illicit Nvidia H800 Server Transfers",
+  "category": "Hardware & Computing",
+  "template": "06-technology-news.md",
+  "audience": "Beginner",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-28",
+  "publication_date": "2026-12-28",
+  "research_notes": "research/2026-12-28_singapore-megaspeed-nvidia-h800-charges.md",
+  "sources": [
+    "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+    "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-28_singapore-megaspeed-nvidia-h800-charges.jpg"
+  ],
+  "created_at": "2026-12-28T09:38:00Z"
+}

@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-28T06:31:52.181209+00:00",
-  "last_run_completed_at": "2026-12-28T08:20:25.941791+00:00",
-  "last_publish_at": "2026-12-28T08:20:25.941791+00:00",
-  "last_published_slug": "2026-12-27_epoch-ai-nvidia-euv-capacity",
-  "last_message_id": 467,
-  "next_due_at": "2026-12-28T09:20:25.941791+00:00",
+  "last_run_started_at": "2026-12-28T09:31:58.246611+00:00",
+  "last_run_completed_at": "2026-12-28T09:40:12.767633+00:00",
+  "last_publish_at": "2026-12-28T09:40:12.767633+00:00",
+  "last_published_slug": "2026-12-28_singapore-megaspeed-nvidia-h800-charges",
+  "last_message_id": 468,
+  "next_due_at": "2026-12-28T10:40:12.767633+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 97,
-    "published": 97,
+    "runs": 98,
+    "published": 98,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 20,
-    "completed_no_publish": 10
+    "completed_no_publish": 11
   },
   "recent_runs": [
-    {
-      "at": "2026-12-26T10:59:47.736676+00:00",
-      "status": "published",
-      "slug": "2026-12-26_sk-hynix-10b-ai-fund",
-      "message_id": 435,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-26T12:00:18.725274+00:00",
-      "status": "published",
-      "slug": "2026-12-26_nodejs-cve-2026-143945",
-      "message_id": 436,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-26T13:01:44.534049+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-27_epoch-ai-nvidia-euv-capacity",
       "message_id": 467,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-28T09:39:54.042620+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-28T09:40:12.767633+00:00",
+      "status": "published",
+      "slug": "2026-12-28_singapore-megaspeed-nvidia-h800-charges",
+      "message_id": 468,
       "detail": "Published via sendPhoto"
     }
   ],
