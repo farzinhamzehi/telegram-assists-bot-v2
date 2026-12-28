@@ -29,7 +29,7 @@ Your job is to execute `quality-review` and `telegram-approval-publishing` safel
 5. **If `PASS`:**
    - **Autonomous mode (default for scheduled runs, when instructed to publish):** Verify slug does NOT start with `_test_`, then run:
      `python3 .agents/skills/telegram-approval-publishing/scripts/publish_telegram.py --auto-publish drafts/<slug>`
-     Confirm returned `message_id`, archival in `published/<slug>/`, and updated `logs/daily_summaries/`.
+     Confirm returned `message_id`, archival in `published/<slug>/`, and updated `logs/daily_summaries/`, then return cleanly so the orchestrator commits and pushes all post/archive/state/log changes to `origin/master`.
    - **Manual approval mode (when user explicitly asks to review first):** Run `--prepare-approval drafts/<slug>` and return the 10-item approval package instead of publishing.
 
 ## Hard Safety Guards (Never Bypass)

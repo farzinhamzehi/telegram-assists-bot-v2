@@ -82,3 +82,6 @@ This skill governs every scheduled 1-hour autonomous run of **CodeHub** (`@codee
   ```
 - This script enforces all automated gates (review `PASS`, RTL, human-writing, HTML balance, length limit, duplicate check, cooldown guard, non-test guard), publishes via Bot API, records `message_id` in `logs/publication_history.jsonl`, archives to `published/<slug>/`, updates `state/topic_history.json` & `state/scheduler_state.json`, and refreshes `logs/daily_summaries/YYYY-MM-DD.md`.
 - **Timeout Safety:** If a network timeout occurs, `publish_telegram.py` records `uncertain_timeout` and exits non-zero. **Never blindly retry** without checking Telegram channel state first.
+
+## Step 9: COMMIT & PUSH (After Each Publish)
+- After a verified `message_id` and archival in `published/<slug>/`, commit the post's `drafts/<slug>/`, `published/<slug>/`, `research/<slug>.md`, `media/`, `logs/`, and `state/` changes, fast-forward/merge to `master` if running in a worktree, and push to `origin/master` (using `GITHUB_TOKEN` from `.env` in-memory via `http.extraheader` or `GIT_ASKPASS`; never write tokens to remote URLs or logs).
