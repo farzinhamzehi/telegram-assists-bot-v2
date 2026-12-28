@@ -1,86 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-27T20:35:46.304160+00:00",
-  "last_run_completed_at": "2026-12-27T20:47:37.385313+00:00",
-  "last_publish_at": "2026-12-27T19:29:26.814345+00:00",
-  "last_published_slug": "2026-12-27_japan-frontia-noetra-budget",
-  "last_message_id": 462,
-  "next_due_at": "2026-12-27T20:29:26.814345+00:00",
+  "last_run_started_at": "2026-12-28T04:31:53.812310+00:00",
+  "last_run_completed_at": "2026-12-28T05:12:52.605966+00:00",
+  "last_publish_at": "2026-12-28T05:12:52.605966+00:00",
+  "last_published_slug": "2026-12-27_openai-strong-bsd-family-387",
+  "last_message_id": 463,
+  "next_due_at": "2026-12-28T06:12:52.605966+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 88,
-    "published": 88,
+    "runs": 96,
+    "published": 89,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 20,
-    "completed_no_publish": 1
+    "completed_no_publish": 9
   },
   "recent_runs": [
-    {
-      "at": "2026-12-25T23:58:55.618527+00:00",
-      "status": "published",
-      "slug": "2026-12-25_ruby-4-1-0-christmas-release",
-      "message_id": 424,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-26T00:59:05.642143+00:00",
-      "status": "published",
-      "slug": "2026-12-26_nature-ai-hallucinated-citations",
-      "message_id": 425,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-26T02:00:01.097655+00:00",
-      "status": "published",
-      "slug": "2026-12-26_spacex-250b-nvidia-order",
-      "message_id": 426,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-26T02:59:43.099488+00:00",
-      "status": "quality_failed",
-      "slug": "2026-12-26_spip-cve-2026-111796-xss",
-      "message_id": null,
-      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
-    },
-    {
-      "at": "2026-12-26T02:59:55.439545+00:00",
-      "status": "published",
-      "slug": "2026-12-26_spip-cve-2026-111796-xss",
-      "message_id": 427,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-26T03:59:47.207631+00:00",
-      "status": "published",
-      "slug": "2026-12-26_azakhary-humanoit-3d-editor",
-      "message_id": 428,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-26T04:59:30.524066+00:00",
-      "status": "quality_failed",
-      "slug": "2026-12-26_us-export-controls-cloud-ai-chips",
-      "message_id": null,
-      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
-    },
-    {
-      "at": "2026-12-26T04:59:38.670793+00:00",
-      "status": "published",
-      "slug": "2026-12-26_us-export-controls-cloud-ai-chips",
-      "message_id": 429,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-26T06:00:21.314203+00:00",
-      "status": "published",
-      "slug": "2026-12-26_palo-alto-terra-security-acquisition",
-      "message_id": 430,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-26T07:00:18.266954+00:00",
       "status": "quality_failed",
@@ -367,6 +304,69 @@
       "slug": "",
       "message_id": null,
       "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-27T21:37:09.825566+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-27T22:38:32.560064+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-27T23:38:58.293233+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-28T00:38:39.035492+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-28T01:38:21.957513+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-28T02:37:26.730681+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-28T03:37:43.919445+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-28T04:39:50.386682+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-28T05:12:52.605966+00:00",
+      "status": "published",
+      "slug": "2026-12-27_openai-strong-bsd-family-387",
+      "message_id": 463,
+      "detail": "Published via sendPhoto"
     }
   ],
   "in_progress": null

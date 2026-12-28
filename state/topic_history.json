@@ -159,7 +159,7 @@
       ],
       "event_date": "2026-12-16",
       "publication_date": "2026-12-16",
-      "sha256": "6d51141f8b0eb6180cb9b57dfe564c7876eb91c51520dfffbf052715364d69ad",
+      "sha256": "fb373f72a8c2c9f705bf76be9b6032b28c0d8e305f790b8df9dcb5eed0b4a5f1",
       "message_id": 377,
       "published_at": "2026-12-23T20:36:43.385642+00:00"
     },
@@ -180,7 +180,7 @@
       ],
       "event_date": "2026-12-17",
       "publication_date": "2026-12-17",
-      "sha256": "f61bc9a6b6bc59e5a893f7ea40e74270f1f488091ef8c3d788caa0187797d102",
+      "sha256": "f910cb2dd6e01be8207111b0704ccb9300808b327a07dfe54aed6a15b74c47bc",
       "message_id": 378,
       "published_at": "2026-12-23T22:36:05.123681+00:00"
     },
@@ -203,7 +203,7 @@
       ],
       "event_date": "2026-12-21/2026-12-22",
       "publication_date": "2026-12-22",
-      "sha256": "294b9bdf1311d39c461212aba58bae995353565433dd324e74d48e852ba5f396",
+      "sha256": "90d695b7115ab7e1010c94723a464b6c5efb4ef3ae05b7a4771d4e1664c3d5df",
       "message_id": 379,
       "published_at": "2026-12-24T00:36:26.024627+00:00"
     },
@@ -246,7 +246,7 @@
       ],
       "event_date": "2026-12-21",
       "publication_date": "2026-12-21",
-      "sha256": "50483d36675885d2635f9cf3a7840daf0c45e3b751d244aea2a1a9b25a26c521",
+      "sha256": "6550943aab1c36e7f33fd17f4907fa3fb18debe6dc945f447d429151c37d23e2",
       "message_id": 381,
       "published_at": "2026-12-24T04:35:52.947453+00:00"
     },
@@ -266,7 +266,7 @@
       ],
       "event_date": "",
       "publication_date": "",
-      "sha256": "e6c694481f425eab74cdf684216916faa53b04f3b765977a6362c35f1e082d03",
+      "sha256": "1c01a22b648bca17bf5d8f240c12f7f44db64832993010d445031d33ac441b2f",
       "message_id": 382,
       "published_at": "2026-12-24T06:17:16.662225+00:00"
     },
@@ -287,7 +287,7 @@
       ],
       "event_date": "",
       "publication_date": "",
-      "sha256": "fad4450f5a7dd823c9c0ecaaa4291a63e6e603538feb55eb5a9c1550e1d664d2",
+      "sha256": "72915f128dca66303718093f72e8babda2f1889904b72d588eef037cb20cfdd4",
       "message_id": 383,
       "published_at": "2026-12-24T07:56:18.991743+00:00"
     },
@@ -484,7 +484,7 @@
       ],
       "event_date": "2026-12-09",
       "publication_date": "2026-12-08",
-      "sha256": "815e132321f962d76c71a93b523e61fa0b4eaef8dd5c39264ed0a8b09933e43e",
+      "sha256": "284bfd75b7fc199c012d4b0edc266f8137922b39c79a7033bd9b660d842545cc",
       "message_id": 392,
       "published_at": "2026-12-24T16:55:29.344769+00:00"
     },
@@ -504,7 +504,7 @@
       ],
       "event_date": "2026-12-24",
       "publication_date": "2026-12-24",
-      "sha256": "6fc658693827b039f8797b4cb17924d196b7d8d4d0859f7fb3018ef74eecc1d6",
+      "sha256": "9f62bf16873424a3d8136d4811ffa010f5e7cc57d6061159160f5a7cf431bb7f",
       "message_id": 393,
       "published_at": "2026-12-24T17:55:36.365821+00:00"
     },
@@ -526,7 +526,7 @@
       ],
       "event_date": "2026-12-29",
       "publication_date": "2026-11-30",
-      "sha256": "56dbb6b7836d9edcf343cf56199ee943315da4a53bf1bb3ffe92b438f6c50745",
+      "sha256": "fb430a04117a1e392a89b1677f585774862c4ab7615171e30968fc79d71c09e3",
       "message_id": 394,
       "published_at": "2026-12-24T18:58:55.534574+00:00"
     },
@@ -568,7 +568,7 @@
       ],
       "event_date": "2026-12-24",
       "publication_date": "2026-12-24",
-      "sha256": "e31cfa8c89b00d05f1983e3f00589903af9c2e63f5b96ffa938f225b0394c6da",
+      "sha256": "3601924cac9e4de06961fdd979b6aaa2a5a08dbdd163a85cc61ce20f8f1a3d75",
       "message_id": 396,
       "published_at": "2026-12-24T20:59:07.091090+00:00"
     },
@@ -613,7 +613,7 @@
       ],
       "event_date": "2026-12-22",
       "publication_date": "2026-12-22",
-      "sha256": "a211cbdd45aeaa881035bf9a731f84e2ee2b47f5038490b1cede08bce8a668a3",
+      "sha256": "2bd6b213731cb14e6bb75985702c8bdd445813c8567f2244fb3bb907ee566225",
       "message_id": 398,
       "published_at": "2026-12-24T22:58:37.659782+00:00"
     },
@@ -698,7 +698,7 @@
       ],
       "event_date": "2026-12-17",
       "publication_date": "",
-      "sha256": "4ac11c4198c80fb736f737afcbc4239c03e8a1e99deae6b8f310822907ce95a5",
+      "sha256": "28ed345556d1b3297f605d4b798219177d09d1961b918b1a376877197cee6c5c",
       "message_id": 402,
       "published_at": "2026-12-25T02:58:26.239627+00:00"
     },
@@ -720,7 +720,7 @@
       ],
       "event_date": "2026-12-22",
       "publication_date": "",
-      "sha256": "771c058c3dbcc149cff8759d45341564e7c598f78d70ee506038f22666d18491",
+      "sha256": "dd92d0a933b187df4d5933254c212a5a24581f38f4b2c038552394898c712df4",
       "message_id": 403,
       "published_at": "2026-12-25T03:59:21.535638+00:00"
     },
@@ -762,7 +762,7 @@
       ],
       "event_date": "2026-12-15",
       "publication_date": "",
-      "sha256": "ac55cb00df20f2a564459bdbcc122c2f4a823b4b59accfb355fa3ce3ad9de68c",
+      "sha256": "be5690141b6e0be1fa2ba94d1eba4ad649384440b64322d1f99778caf158a317",
       "message_id": 405,
       "published_at": "2026-12-25T05:59:03.115946+00:00"
     },
@@ -784,7 +784,7 @@
       ],
       "event_date": "2026-12-20",
       "publication_date": "",
-      "sha256": "eca0b7615b801f23c18fd6fe8bb532585f9e18c52957315f604497bff93d48b1",
+      "sha256": "edeb463af5c208445fb4e4e2950302818e11545e151c981f88c5eb3783888eca",
       "message_id": 406,
       "published_at": "2026-12-25T06:59:01.725392+00:00"
     },
@@ -806,7 +806,7 @@
       ],
       "event_date": "2026-12-24",
       "publication_date": "",
-      "sha256": "7b9521e589b7c61f2804e442b5ea8a5cc76f80f3cf54cf819dd7c89a32ba2ff1",
+      "sha256": "73d2b64d5e0869121018710df229607441d4831294e690b8e3b4c72b9a4ffc15",
       "message_id": 407,
       "published_at": "2026-12-25T07:58:50.315694+00:00"
     },
@@ -827,7 +827,7 @@
       ],
       "event_date": "2026-12-17",
       "publication_date": "",
-      "sha256": "14c078a4e83d3d3d6ef6817687d37b2a72085460e9c32a31d1d9f79435f6a472",
+      "sha256": "4beea01caf8d4405df19b1b9dfd1a0448ad9d10a402492b197835a9a6a75f87c",
       "message_id": 408,
       "published_at": "2026-12-25T09:00:33.532477+00:00"
     },
@@ -852,7 +852,7 @@
       ],
       "event_date": "2026-12-23",
       "publication_date": "",
-      "sha256": "8bc562fb7d34e108e1b84285702312af984d008a382e76487b8777771ff493a0",
+      "sha256": "62862465b940372f6c0657530f83e1e5d3efa8877fca964b316d9a53e4578ebd",
       "message_id": 409,
       "published_at": "2026-12-25T10:00:02.794003+00:00"
     },
@@ -894,7 +894,7 @@
       ],
       "event_date": "2026-12-21",
       "publication_date": "",
-      "sha256": "ad51f5677176e14c998dd805132867bd43346be233313b8f4b1b316d5535209e",
+      "sha256": "f34d6b862cde7606c1b9e1dc99aa930cc87ef35be720b4662a067faa21394138",
       "message_id": 411,
       "published_at": "2026-12-25T11:58:20.821852+00:00"
     },
@@ -938,7 +938,7 @@
       ],
       "event_date": "2026-12-24",
       "publication_date": "2026-12-24",
-      "sha256": "a1a0b2fe2e96a68c8681e693d1894c7bc6b9cea81a52980c67166b1597cbd3a3",
+      "sha256": "1e9f836dcbd2166a8dc5d3f5f769867346f6f7d618d84b35be13db5535916770",
       "message_id": 413,
       "published_at": "2026-12-25T13:59:29.963295+00:00"
     },
@@ -980,7 +980,7 @@
       ],
       "event_date": "2026-12-02",
       "publication_date": "2026-12-02",
-      "sha256": "4b2307d656d5ab4e044809505d3e36a96a8d46d1af2d60c68988e96bc43c4211",
+      "sha256": "9f0c0d23e2ffcfb614ffa053e78622f845a4fb85c2aad35295891ce3d59e1223",
       "message_id": 415,
       "published_at": "2026-12-25T15:58:57.708569+00:00"
     },
@@ -1001,7 +1001,7 @@
       ],
       "event_date": "2026-12-25",
       "publication_date": "2026-12-25",
-      "sha256": "b436e2b1c0f7dff58c4a33918f3887b5cf1cebb53be7c7f201e05593b78f44f7",
+      "sha256": "3586cd2f07e7782e23499dba19c8fb61b8b9f085f1bd7b87025735a32a5f02a5",
       "message_id": 416,
       "published_at": "2026-12-25T16:58:32.757886+00:00"
     },
@@ -1064,7 +1064,7 @@
       ],
       "event_date": "",
       "publication_date": "",
-      "sha256": "e5758a788069905ad2c0a178d9fb98c1361d371e7bb17df3fafe0a3d775124c4",
+      "sha256": "845357d19edbb82da27e9ea5a1ec4f2968b4e84309fddd6ee5adf89837c53d64",
       "message_id": 419,
       "published_at": "2026-12-25T19:33:12.019159+00:00"
     },
@@ -1106,7 +1106,7 @@
       ],
       "event_date": "2026-12-25",
       "publication_date": "2026-12-25",
-      "sha256": "b8f59d001cbbfd8c570ea65b2b4c17f277125beae4ff96a04de082b8a5d27484",
+      "sha256": "6aefe279a04aebcc6f335508ec2c10159c77d8c5febb66b178eb3b3fd071b568",
       "message_id": 421,
       "published_at": "2026-12-25T20:59:18.742539+00:00"
     },
@@ -1126,7 +1126,7 @@
       ],
       "event_date": "2026-12-23",
       "publication_date": "2026-12-24",
-      "sha256": "e58d5c0c2d3ea96d70ab598f8c0124dfc370c1866bcf188a946e84a412677c88",
+      "sha256": "c3d67ca78e6a9bb8527893d9e927f5476301637946e83c5a08e6ff8a501c962f",
       "message_id": 422,
       "published_at": "2026-12-25T21:59:48.669022+00:00"
     },
@@ -1147,7 +1147,7 @@
       ],
       "event_date": "2026-12-21",
       "publication_date": "2026-12-24",
-      "sha256": "91ee1aa1988adc486f3f53bcb1a0e3a625244d2f5c3309c5a22f66f7b6b2d99f",
+      "sha256": "3a2059b962959bb6ebc0f5e11d295cd3ebce3a4e10f79c0b690ac87192243ce0",
       "message_id": 423,
       "published_at": "2026-12-25T22:59:36.331349+00:00"
     },
@@ -1234,7 +1234,7 @@
       ],
       "event_date": "2026-12-26",
       "publication_date": "2026-12-26T01:18:00.840Z",
-      "sha256": "e676deb53cf544eba3b55a9f7b86fd2a4fe4844313aca7a290dbadac464ba7d1",
+      "sha256": "4f2854df23ef7936e317eb4d9809e52b8c443bad661e46fa60438f62082dd041",
       "message_id": 427,
       "published_at": "2026-12-26T02:59:55.435242+00:00"
     },
@@ -1256,7 +1256,7 @@
       ],
       "event_date": "2026-12-24",
       "publication_date": "2026-12-15",
-      "sha256": "434191f7b036a85df82905a83f091ac188ea5e4f329a07626b8fc777bf30efd8",
+      "sha256": "7a3710861a75bcfcb1bbf82e10504cd73f0281fa84b172abe403067b0676f661",
       "message_id": 428,
       "published_at": "2026-12-26T03:59:47.203035+00:00"
     },
@@ -1279,7 +1279,7 @@
       ],
       "event_date": "2026-12-21",
       "publication_date": "2026-12-24",
-      "sha256": "181ee1720f8eb939803b94c7c5f3bb3a3a22b1b27168bccdb7ce22166e1e010d",
+      "sha256": "69f67537f6faa6f49bc8143aff007bb3b173e3e73e6f90883cf6ed0f9a3e5556",
       "message_id": 429,
       "published_at": "2026-12-26T04:59:38.666318+00:00"
     },
@@ -1364,7 +1364,7 @@
       ],
       "event_date": "2026-12-24",
       "publication_date": "2026-12-26",
-      "sha256": "bf48ba9d5589579380c88d7bbec49d31fb23f5d40223c8b60f81378b582cee8a",
+      "sha256": "f128e34a82c55ffc4fa4a767d10bb7ecf877aaf6bf079f53a640fae0d85b247a",
       "message_id": 433,
       "published_at": "2026-12-26T08:59:27.778523+00:00"
     },
@@ -1385,7 +1385,7 @@
       ],
       "event_date": "2026-12-26",
       "publication_date": "2026-12-26",
-      "sha256": "1451b2f4c37ec6f395d8678ea300b4817fee9f3e10ff51295cb62db0ea754a25",
+      "sha256": "01564ff4d9ec1f2902b22f6b21410beb7f64a03530e7cb22cd6c420213f9bd09",
       "message_id": 434,
       "published_at": "2026-12-26T10:00:08.225431+00:00"
     },
@@ -1429,7 +1429,7 @@
       ],
       "event_date": "2026-12-17",
       "publication_date": "2026-12-17",
-      "sha256": "906ff41f468e6df29688d2a99d1b016ee66386edccd468d119d59175a288cc6a",
+      "sha256": "0433c3853d272744a62fea9abdb073abe78354a6edfb8999a98406787f8b0469",
       "message_id": 436,
       "published_at": "2026-12-26T12:00:18.719916+00:00"
     },
@@ -1492,7 +1492,7 @@
       ],
       "event_date": "2026-12-25",
       "publication_date": "2026-12-24",
-      "sha256": "1a0d6c5fd1f331789c9b8ee7d0447a7b74720bd86b4c53b0e44d7aa6b79fdb75",
+      "sha256": "97ab767a412520cf2501d5c9ee9fd9224c94d7c6599be70aba942e6d215edbd4",
       "message_id": 439,
       "published_at": "2026-12-26T16:00:02.356324+00:00"
     },
@@ -1561,7 +1561,7 @@
       ],
       "event_date": "2026-12-14",
       "publication_date": "",
-      "sha256": "9104496af65d1ed69bc759a26a500fa043802ad5553e78305f120ec7f3a4cfca",
+      "sha256": "ac0cdf872d4db9c412e42a8c505fc1159e60d5e517f95756e01432b3de6cc0b2",
       "message_id": 442,
       "published_at": "2026-12-26T19:00:25.715741+00:00"
     },
@@ -1581,7 +1581,7 @@
       ],
       "event_date": "2026-12-25",
       "publication_date": "",
-      "sha256": "9a56bc38094fa16673bc5f847dc8c951b004804015af6acfb46b2505c590c193",
+      "sha256": "3435856ce97ee73f86d36b97d68481d031133634e86e747b7e4e8b97f4ab7ff1",
       "message_id": 443,
       "published_at": "2026-12-26T21:02:08.830671+00:00"
     },
@@ -1602,7 +1602,7 @@
       ],
       "event_date": "2026-12-22",
       "publication_date": "",
-      "sha256": "4d5a9c999c449100e2de02af06ef70022235e88db2946258baefa41374ea2728",
+      "sha256": "e5aaf2930a23540dbbc7c203cb215269c97fbe351288b193a5db84d97c4718eb",
       "message_id": 444,
       "published_at": "2026-12-26T21:59:58.495565+00:00"
     },
@@ -1624,7 +1624,7 @@
       ],
       "event_date": "2026-12-11",
       "publication_date": "",
-      "sha256": "d49c1fb7c6043185dbbb8cd21ae6f6ee7abe639ff5d5fe14d5b574147dab8c2d",
+      "sha256": "17ff44262d744cf620fd3a1f3a6eef4a01a84f3157e15c6857b06aeed02d40b7",
       "message_id": 445,
       "published_at": "2026-12-26T23:00:21.597419+00:00"
     },
@@ -1646,7 +1646,7 @@
       ],
       "event_date": "2026-12-24",
       "publication_date": "2026-12-24",
-      "sha256": "10f1fee5f111723f975250c77c11ac7587078f4d05082dcd3d01f204a6906498",
+      "sha256": "587061ac9500a462607e586b77121ce229a15df00350fd8109ebe519e291531d",
       "message_id": 446,
       "published_at": "2026-12-27T00:00:15.103775+00:00"
     },
@@ -1667,7 +1667,7 @@
       ],
       "event_date": "2026-12-21",
       "publication_date": "2026-12-03",
-      "sha256": "5469ab7e4eb120c39efcf0bec34f8c8a46325749031135b2dd8b45e288727abd",
+      "sha256": "fb7f9b6c99a6ac4b21d9773078495f1ccb63d96f3b0ce143f0708757fe83c84e",
       "message_id": 447,
       "published_at": "2026-12-27T01:01:26.977230+00:00"
     },
@@ -1714,7 +1714,7 @@
       ],
       "event_date": "2026-12-17",
       "publication_date": "2026-12-17",
-      "sha256": "9642342067aa1c72118999ac493344496dcfb3d9d03dd1f640607d366597f15b",
+      "sha256": "d120e1cbe408af997cf3c63a8ccc3b9ba1554be61acee4575cca836eb71329e6",
       "message_id": 449,
       "published_at": "2026-12-27T03:00:50.170578+00:00"
     },
@@ -1735,7 +1735,7 @@
       ],
       "event_date": "2026-12-27",
       "publication_date": "2026-12-26",
-      "sha256": "02cc16fee58928bb065ceeacfec6aa2c618883f5225a90d32c59f0cffc88a6f8",
+      "sha256": "7b67924587e7841bffcbddc3b512c46283ba1a29798c7445e3a6e93280ba067e",
       "message_id": 450,
       "published_at": "2026-12-27T04:00:50.569808+00:00"
     },
@@ -1755,7 +1755,7 @@
       ],
       "event_date": "2026-12-22",
       "publication_date": "",
-      "sha256": "339a8853b2ce38cedd2e028acde52effa1c472f2b8c2f7610cf28a50dd5d4563",
+      "sha256": "df080b5d87173f13306f93938db1d596d53259bc45cf322f32f74fe7270da949",
       "message_id": 451,
       "published_at": "2026-12-27T05:01:04.894681+00:00"
     },
@@ -1776,7 +1776,7 @@
       ],
       "event_date": "2026-12-27",
       "publication_date": "2026-12-27T04:32:19Z",
-      "sha256": "699957dcdf4fd2280d14882d4dedf348ed095877bc3a14b0f9c02a273609494d",
+      "sha256": "49c251aeb6b68999b389869d6fcc7435e88bb38570654e85b4dd2b27a1673786",
       "message_id": 452,
       "published_at": "2026-12-27T06:01:07.621254+00:00"
     },
@@ -1819,7 +1819,7 @@
       ],
       "event_date": "2026-12-27",
       "publication_date": "",
-      "sha256": "3d737e9a0d4600cdfe2a4df1edcb72d1b9bc33aabcc5660d2c3de9f966372bbe",
+      "sha256": "aa0cd41541fa636f995eb8ee538d2b75e0da86d2a5e439eb64477acb7f43b610",
       "message_id": 454,
       "published_at": "2026-12-27T08:02:13.787117+00:00"
     },
@@ -1840,7 +1840,7 @@
       ],
       "event_date": "2026-12-25",
       "publication_date": "2026-12-26",
-      "sha256": "3c3cd7b803e45b2720d203084a1811821f57b723d93900caed0d28376adabdea",
+      "sha256": "50cf196eaf49ce2ee8d0e58a89c24623ce965512de002ae0bc0d8853bcec9259",
       "message_id": 455,
       "published_at": "2026-12-27T09:02:28.413791+00:00"
     },
@@ -1862,7 +1862,7 @@
       ],
       "event_date": "2026-12-26",
       "publication_date": "2026-12-27",
-      "sha256": "e4f8e1fb435ecba34e53b29be309f20f9e4eaf02d490597c795efbf8de7cee02",
+      "sha256": "abf6151a081e44973445e7242c5e5472ba0a8a30fb19efaf18c19bb08412213a",
       "message_id": 456,
       "published_at": "2026-12-27T10:00:17.113219+00:00"
     },
@@ -1995,6 +1995,30 @@
       "sha256": "6d0203aa0363e3d0430c1aaaaddc8e9d864692158570a98c2e3bbf137d7e7c2c",
       "message_id": 462,
       "published_at": "2026-12-27T19:29:26.807796+00:00"
+    },
+    {
+      "slug": "2026-12-27_openai-strong-bsd-family-387",
+      "title": "OpenAI Merges Family 387 Manuscripts and Lean Formalizations Claiming Strong Birch and Swinnerton-Dyer Formula",
+      "category": "Science & Emerging Technologies",
+      "pillar": "Science & Emerging Technologies",
+      "audience": "Advanced",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://github.com/openai/math/pull/11",
+        "https://github.com/openai/math/blob/main/lean/docs/387.md",
+        "https://math.mit.edu/~drew/openai-bsd/",
+        "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+        "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-27_openai-strong-bsd-family-387.jpg"
+      ],
+      "event_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "sha256": "02bd81a8fe2a55a9c3a9639ecfee5603ed4bf43a1a02ce23a2dabafec810b8b3",
+      "message_id": 463,
+      "published_at": "2026-12-28T05:12:52.598560+00:00"
     }
   ],
   "rejected": [
