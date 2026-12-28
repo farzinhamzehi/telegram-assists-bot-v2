@@ -1,14 +1,14 @@
 ---
 name: autonomous-pipeline
 description: >-
-  End-to-end 24/7 autonomous 1-hour CodeHub publishing runbook. Executes
+  End-to-end 24/7 autonomous 4-hour CodeHub publishing runbook. Executes
   DISCOVER -> RESEARCH -> SELECT -> WRITE -> HUMANIZE -> FORMAT RTL -> CREATE
   MEDIA -> PREFLIGHT & QUALITY CHECK -> PUBLISH -> RECORD -> MONITOR without manual approval.
 ---
 
-# CodeHub Autonomous 1-Hour Pipeline (`autonomous-pipeline`)
+# CodeHub Autonomous 4-Hour Pipeline (`autonomous-pipeline`)
 
-This skill governs every scheduled 1-hour autonomous run of **CodeHub** (`@codeeehub`). Manual approval is **not** required for scheduled runs; instead, every automated editorial, factual, style, RTL, hashtag, schema, media, duplicate, and safety gate MUST pass before publishing.
+This skill governs every scheduled 4-hour autonomous run of **CodeHub** (`@codeeehub`). Manual approval is **not** required for scheduled runs; instead, every automated editorial, factual, style, RTL, hashtag, schema, media, duplicate, and safety gate MUST pass before publishing.
 
 ---
 

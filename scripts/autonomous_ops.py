@@ -77,8 +77,8 @@ def load_config(config_path: Path = CONFIG_PATH) -> dict:
     defaults = {
         "channel_handle": "@codeeehub",
         "timezone": os.environ.get("CODEHUB_TIMEZONE", "Asia/Tehran"),
-        "publish_interval_seconds": 3600,
-        "min_cooldown_seconds": 3000,
+        "publish_interval_seconds": 14400,
+        "min_cooldown_seconds": 12600,
         "lock_stale_seconds": 2700,
         "autonomous_publishing_enabled": True,
         "require_media": True,
@@ -394,7 +394,7 @@ def check_due(
     cooldown = (
         min_cooldown_override
         if min_cooldown_override is not None
-        else int(cfg.get("min_cooldown_seconds", 3000))
+        else int(cfg.get("min_cooldown_seconds", 12600))
     )
     last_pub = parse_iso(state.get("last_publish_at"))
     if last_pub:
@@ -436,7 +436,7 @@ def record_run_result(
     cfg = load_config(config_path)
     state = load_state(state_file)
     now = now_utc()
-    interval = int(cfg.get("publish_interval_seconds", 3600))
+    interval = int(cfg.get("publish_interval_seconds", 14400))
 
     if clear_lock:
         state["in_progress"] = None
@@ -758,7 +758,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="CodeHub Autonomous Operations CLI")
     parser.add_argument("--seed-history", action="store_true", help="Seed topic_history.json from published/ & logs/")
     parser.add_argument("--refresh-existing", action="store_true", help="Backfill canonical fields & HTML URLs on existing topic_history entries")
-    parser.add_argument("--check-due", action="store_true", help="Check if a 1-hour publish run is due (exit 0 if due, 10 if cooldown/locked)")
+    parser.add_argument("--check-due", action="store_true", help="Check if a 4-hour publish run is due (exit 0 if due, 10 if cooldown/locked)")
     parser.add_argument("--force", action="store_true", help="Bypass cooldown check")
     parser.add_argument("--acquire-lock", action="store_true", help="Acquire in-progress run lock")
     parser.add_argument("--release-lock", action="store_true", help="Release in-progress lock cleanly as completed_no_publish")

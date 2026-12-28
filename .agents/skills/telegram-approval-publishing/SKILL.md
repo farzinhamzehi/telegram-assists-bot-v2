@@ -10,7 +10,7 @@ description: >-
 # Telegram Publishing (`telegram-approval-publishing`)
 
 ## Mode A: Autonomous 24/7 Publishing (Active Default)
-Authorized by `APPROVAL_POLICY.md` and `config/autonomous_config.json` for scheduled 1-hour runs:
+Authorized by `APPROVAL_POLICY.md` and `config/autonomous_config.json` for scheduled 4-hour runs:
 
 1. Run `python3 .agents/skills/telegram-approval-publishing/scripts/publish_telegram.py --preflight drafts/<slug>` to validate every gate without mutating state, then ensure `drafts/<slug>/review.md` explicitly records `**Status:** \`PASS\``.
 2. Run:

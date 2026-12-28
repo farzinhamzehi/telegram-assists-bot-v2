@@ -878,7 +878,7 @@ def main() -> int:
     parser.add_argument("--skip-style-lint", action="store_true", help="Bypass automated human-writing style lint on prepare")
     parser.add_argument("--api-base", default=DEFAULT_API_BASE, help="Override Telegram Bot API base URL (for safe local testing)")
     parser.add_argument("--timeout", type=int, default=None, help="HTTP timeout in seconds (defaults to 180 for video uploads, 30 otherwise)")
-    parser.add_argument("--force-cooldown", action="store_true", help="Bypass 1-hour cooldown guard on --auto-publish")
+    parser.add_argument("--force-cooldown", action="store_true", help="Bypass 4-hour cooldown guard on --auto-publish")
     args = parser.parse_args()
 
     if not args.prepare_approval and not args.publish and not args.auto_publish and not args.preflight:

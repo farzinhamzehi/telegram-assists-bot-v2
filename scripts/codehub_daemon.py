@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Persistent 1-hour CodeHub autonomous scheduler daemon (restart-safe, anti-flood)."""
+"""Persistent 4-hour CodeHub autonomous scheduler daemon (restart-safe, anti-flood)."""
 
 from __future__ import annotations
 
@@ -24,7 +24,7 @@ import autonomous_ops  # noqa: E402
 LOG_FILE = ROOT / "logs" / "scheduler_daemon.log"
 
 DEFAULT_AGENT_PROMPT = (
-    "Execute one complete CodeHub autonomous 1-hour publishing cycle following "
+    "Execute one complete CodeHub autonomous 4-hour publishing cycle following "
     ".agents/skills/autonomous-pipeline/SKILL.md and .agents/subagents/README.md. "
     "First run `python3 scripts/autonomous_ops.py --seed-history --refresh-existing && "
     "python3 scripts/autonomous_ops.py --check-due` and if skipped/locked (exit 10), exit cleanly without publishing. "
@@ -133,7 +133,7 @@ def main() -> int:
     args = parser.parse_args()
 
     cfg = autonomous_ops.load_config(args.config)
-    interval = args.interval_seconds or int(cfg.get("publish_interval_seconds", 3600))
+    interval = args.interval_seconds or int(cfg.get("publish_interval_seconds", 14400))
     tz = ZoneInfo(cfg["timezone"])
     logger = setup_logging(args.log_file)
 
