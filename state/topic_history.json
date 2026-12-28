@@ -2172,6 +2172,28 @@
       "sha256": "9d81150fccacb6524060b16fee8407941a0499472870de0c6f238f4f4da9a697",
       "message_id": 471,
       "published_at": "2026-12-28T13:38:39.831078+00:00"
+    },
+    {
+      "slug": "2026-12-28_meta-muse-glimmer-1-5",
+      "title": "Meta Releases Open-Weight Muse Glimmer 1.5 (30B) Multimodal Model Under Apache 2.0",
+      "category": "Artificial Intelligence",
+      "pillar": "Artificial Intelligence",
+      "audience": "Advanced",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-28_meta-muse-glimmer-1-5.jpg"
+      ],
+      "event_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "sha256": "ee37db2faf1cbd559b9d3d38c21f0c5262174e7fc471bec576fc0244307ac71f",
+      "message_id": 472,
+      "published_at": "2026-12-28T18:18:20.178115+00:00"
     }
   ],
   "rejected": [

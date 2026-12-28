@@ -1,153 +1,109 @@
 {
   "ranked": [
     {
-      "topic_title": "U.S. Export Controls Modernization Act of 2026 (S. 6088) Moves Forward Without Signature",
-      "category": "Technology Companies & Industry",
+      "topic_title": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 with 1M Context, 3D Builds, and Free Plan Upgrade",
+      "category": "Artificial Intelligence",
       "discovery_date": "2026-12-28",
-      "original_publication_date": "2026-12-27",
+      "original_publication_date": "2026-12-21",
       "source_links": [
-        "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-        "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
-        "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
-        "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
-        "https://legiscan.com/US/bill/SB6088/2025",
-        "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
       ],
-      "short_explanation": "President Donald Trump announced on December 27, 2026 that he will not sign the bipartisan Export Controls Modernization Act of 2026 (S. 6088) but will allow it to become law without a veto, after it passed the Senate unanimously on December 20 and the House 331–0 on December 21.",
-      "why_it_matters": "The law turns executive AI chip export curbs into permanent statute, adds anti-smuggling chip security requirements within one year, regulates remote cloud access to restricted AI chips, pushes allies like the Netherlands and Japan to align chipmaking tool controls, and doubles violation multipliers to 4x transaction value with a 10-year statute of limitations.",
+      "short_explanation": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 with improved vision and spatial reasoning, a 1-million-token context window, 128K max output, adaptive thinking, and a new Claude 3D Builds artifact format, while making Sonnet 5.6 the default model for free Claude.ai users at unchanged API pricing.",
+      "why_it_matters": "Brings frontier-level spatial reasoning, long-context coding, and 3D artifact generation to both enterprise developers (on AWS Bedrock, Vertex AI, Microsoft Foundry, and GitHub Copilot) and everyday free users without raising per-token costs.",
       "importance_score": 5,
-      "recency_score": 5,
+      "recency_score": 4,
       "credibility_status": "Confirmed",
-      "recommended_format": "Industry Analysis",
+      "recommended_format": "Breaking Tech News",
       "target_audience": "Beginner",
-      "suggested_editorial_angle": "Explain in plain, accessible Persian what S. 6088 does to AI chips, cloud rentals, chipmaking tools, and global tech companies like Nvidia and TSMC, and why it became law without a presidential signature.",
-      "priority_score": 5.0,
+      "suggested_editorial_angle": "Explain what changed in Claude Opus 5.6 and Sonnet 5.6 in plain language—especially why Sonnet 5.6 becoming the free default, 1M context, and 3D Builds matter for everyday users and newcomers.",
+      "priority_score": 4.7,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Halo2Shell: Critical Unauthenticated Zero-Day in HaloPSA Disclosed",
-      "category": "Cybersecurity & Privacy",
+      "topic_title": "TechInsights Forecasts Memory Will Capture 62% of Semiconductor Revenue in 2027 Amid AI HBM Bottleneck",
+      "category": "Hardware & Computing",
       "discovery_date": "2026-12-28",
-      "original_publication_date": "2026-12-27",
+      "original_publication_date": "2026-12-28",
       "source_links": [
-        "https://www.huntress.com/"
+        "https://www.techinsights.com/outlook-2027/memory",
+        "https://www.thelec.net/news/articleView.html?idxno=15143"
       ],
-      "short_explanation": "An independent researcher disclosed an unauthenticated exploit chain dubbed Halo2Shell targeting HaloPSA's /api/tickets endpoint for SYSTEM-level access. Halo deployed WAF rules and a patch on December 27–28.",
-      "why_it_matters": "HaloPSA is widely used by Managed Service Providers storing high-privilege client credentials; downstream breach risk is severe.",
+      "short_explanation": "TechInsights projects memory will account for 62% of global semiconductor revenue in 2027 (surpassing $1.6 trillion out of $2.6+ trillion total), as AI data centers book out HBM capacity and squeeze DRAM, NAND, and advanced packaging.",
+      "why_it_matters": "Signals a structural shift where memory—not just GPU logic wafers—becomes the primary bottleneck and cost driver for AI infrastructure and consumer electronics in 2027.",
       "importance_score": 4,
       "recency_score": 5,
       "credibility_status": "Confirmed",
-      "recommended_format": "Security Alert",
+      "recommended_format": "Industry Analysis",
       "target_audience": "Advanced",
-      "suggested_editorial_angle": "Technical overview of the MSP blast radius and immediate patching guidance.",
+      "suggested_editorial_angle": "Analyze why HBM consumes ~3x DDR5 wafer capacity and how memory and CoWoS packaging constraints reshape AI hardware economics.",
       "priority_score": 4.45,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "2027 App Store and OS-Level Age Verification Wave (CA, AL, NY SAFE for Kids Act)",
-      "category": "Internet & Digital Industry",
+      "topic_title": "Chinese Tech Giants Signal Non-Binding Demand for 2M Intel Crescent Island AI Chips Worth $16B-$22B",
+      "category": "Hardware & Computing",
       "discovery_date": "2026-12-28",
-      "original_publication_date": "2026-12-27",
+      "original_publication_date": "2026-12-22",
       "source_links": [
-        "https://www.forbes.com/"
+        "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion"
       ],
-      "short_explanation": "Sweeping U.S. state age-verification laws take effect starting January 1, 2027 (California Digital Age Assurance Act, Alabama App Store Accountability Act) and January 25, 2027 (New York SAFE for Kids Act), requiring Apple and Google to expose age-bracket APIs at the OS and app-store level.",
-      "why_it_matters": "Shifts age gating from individual apps to mobile operating systems and app stores globally via Declared Age Range and Play Age Signals APIs.",
+      "short_explanation": "Reuters and TechRadar report ByteDance, Alibaba, and Tencent signaled non-binding commitments for over 2 million Intel Crescent Island (D270) LPDDR5X inference accelerators ahead of Q2 2027 mass production.",
+      "why_it_matters": "Highlights how U.S. export restrictions on Nvidia have created a major opening for Intel in AI inference silicon, though geopolitical risks remain.",
       "importance_score": 4,
       "recency_score": 4,
       "credibility_status": "Reported",
       "recommended_format": "Industry Analysis",
       "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Outline how OS-level age APIs affect everyday users and mobile app developers starting January 2027.",
+      "suggested_editorial_angle": "Frame as a reported strategic shift in AI chip competition while clearly noting non-binding status and export-control uncertainty.",
       "priority_score": 3.93,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Vodafone UK Discloses Cyberattack Affecting Fewer Than 25,000 Customers",
-      "category": "Cybersecurity & Privacy",
-      "discovery_date": "2026-12-28",
-      "original_publication_date": "2026-12-27",
-      "source_links": [
-        "https://www.theguardian.com/",
-        "https://www.techradar.com/"
-      ],
-      "short_explanation": "Vodafone UK began notifying fewer than 25,000 customers on December 27 that a December 22 cyberattack exposed contact details, bank account numbers/sort codes, and partial card data, though passwords and PINs were unaffected.",
-      "why_it_matters": "Highlights ongoing telecom targeting in the UK, though core network operations remained online.",
-      "importance_score": 3,
-      "recency_score": 5,
-      "credibility_status": "Confirmed",
-      "recommended_format": "Breaking Tech News",
-      "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Practical account-monitoring advice following the telecom breach.",
-      "priority_score": 3.9,
-      "publishable": true,
-      "filter_reason": "Eligible for editorial selection"
-    },
-    {
-      "topic_title": "Marex Group Agrees to Acquire Laser Digital From Nomura Holdings",
-      "category": "Technology Companies & Industry",
+      "topic_title": "morluto/rea (Reverse Engineer Anything) Surges Past 513K GitHub Stars for Agentic Binary Analysis",
+      "category": "Software Development & Programming",
       "discovery_date": "2026-12-28",
       "original_publication_date": "2026-12-28",
       "source_links": [
-        "https://www.marex.com/"
+        "https://github.com/morluto/rea"
       ],
-      "short_explanation": "Marex Group announced on December 28, 2026 an agreement to acquire Nomura's institutional digital assets platform Laser Digital Holdings AG, targeting close in 1H 2027.",
-      "why_it_matters": "Signals continued consolidation between traditional prime brokerage platforms and regulated digital-asset infrastructure.",
+      "short_explanation": "Open-source project morluto/rea has crossed 513,800 GitHub stars by enabling coding agents to inspect compiled native binaries and reverse-engineer application behavior.",
+      "why_it_matters": "Reflects rapid developer adoption of specialized harnesses and binary-inspection tooling for autonomous coding agents.",
       "importance_score": 3,
       "recency_score": 5,
       "credibility_status": "Confirmed",
-      "recommended_format": "Breaking Tech News",
-      "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Brief note on institutional digital-asset consolidation.",
+      "recommended_format": "Technical Explainer",
+      "target_audience": "Advanced",
+      "suggested_editorial_angle": "Explain how agentic reverse-engineering harnesses work and their security/engineering implications.",
       "priority_score": 3.9,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "xmlseclibs Signature Forgery Vulnerability (CVE-2026-160417, CVSS 9.1)",
-      "category": "Cybersecurity & Privacy",
+      "topic_title": "Meta Releases Open-Weight Muse Glimmer 1.5 (30B) Multimodal Model Under Apache 2.0",
+      "category": "Artificial Intelligence",
       "discovery_date": "2026-12-28",
-      "original_publication_date": "2026-12-26",
+      "original_publication_date": "2026-12-18",
       "source_links": [
-        "https://brandefense.io/"
+        "https://research.meta.ai/blog/muse-glimmer-1-5"
       ],
-      "short_explanation": "Critical CVSS 9.1 flaw in xmlseclibs allows forging XML/SAML signatures when an HMAC-SHA1 key is empty or unset; patched in versions 3.2.1 and 5.0.3.",
-      "why_it_matters": "PHP SAML/SSO stacks using xmlseclibs face authentication bypass until upgraded.",
-      "importance_score": 3,
-      "recency_score": 4,
+      "short_explanation": "Meta released Muse Glimmer 1.5, a ~30B dense multimodal model with a 1M+ token context window and Apache 2.0 license designed to run locally on 24GB-32GB consumer GPUs or Macs.",
+      "why_it_matters": "Brings 1M-context multimodal agentic coding to local consumer hardware under a permissive open license.",
+      "importance_score": 4,
+      "recency_score": 3,
       "credibility_status": "Confirmed",
-      "recommended_format": "Security Alert",
+      "recommended_format": "Technical Explainer",
       "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Actionable upgrade advisory for PHP SAML maintainers.",
-      "priority_score": 3.6,
+      "suggested_editorial_angle": "Focus on local deployment feasibility, 1M context, and Apache 2.0 licensing.",
+      "priority_score": 3.85,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     }
   ],
-  "filtered": [
-    {
-      "topic_title": "AZIO AI Signs Non-Binding LOI for 5% Stake in TexOil (Gas-to-Compute)",
-      "category": "Hardware & Computing",
-      "discovery_date": "2026-12-28",
-      "original_publication_date": "2026-12-28",
-      "source_links": [
-        "https://www.globenewswire.com/"
-      ],
-      "short_explanation": "AZIO AI entered a non-binding Letter of Intent to acquire a 5% stake in TexOil for ~$10M to pursue behind-the-meter natural gas power for AI compute.",
-      "why_it_matters": "Small illustration of off-grid energy experiments for AI data centers, but non-binding.",
-      "importance_score": 2,
-      "recency_score": 5,
-      "credibility_status": "Reported",
-      "recommended_format": "Breaking Tech News",
-      "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Skip unless definitive agreement closes.",
-      "priority_score": 3.12,
-      "publishable": false,
-      "filter_reason": "Low importance (< 3/5) — filtered out as low-value noise"
-    }
-  ],
+  "filtered": [],
   "duplicates_merged": 0
 }

@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-28_meta-muse-glimmer-1-5",
+  "title": "Meta Releases Open-Weight Muse Glimmer 1.5 (30B) Multimodal Model Under Apache 2.0",
+  "category": "Artificial Intelligence",
+  "pillar": "Artificial Intelligence",
+  "audience": "Advanced",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 691,
+  "rendered_utf16": 692,
+  "media_paths": [
+    "media/generated/2026-12-28_meta-muse-glimmer-1-5.jpg"
+  ],
+  "sha256": "ee37db2faf1cbd559b9d3d38c21f0c5262174e7fc471bec576fc0244307ac71f",
+  "prepared_at": "2026-12-28T18:18:20.178115+00:00",
+  "mode": "autonomous"
+}

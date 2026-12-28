@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-28T13:32:04.765850+00:00",
-  "last_run_completed_at": "2026-12-28T13:38:39.839337+00:00",
-  "last_publish_at": "2026-12-28T13:38:39.839337+00:00",
-  "last_published_slug": "export-controls-modernization-act-2026",
-  "last_message_id": 471,
-  "next_due_at": "2026-12-28T14:38:39.839337+00:00",
+  "last_run_started_at": "2026-12-28T18:11:37.632293+00:00",
+  "last_run_completed_at": "2026-12-28T18:18:20.186523+00:00",
+  "last_publish_at": "2026-12-28T18:18:20.186523+00:00",
+  "last_published_slug": "2026-12-28_meta-muse-glimmer-1-5",
+  "last_message_id": 472,
+  "next_due_at": "2026-12-28T22:18:20.186523+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 101,
-    "published": 101,
+    "runs": 102,
+    "published": 102,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 14
+    "completed_no_publish": 15
   },
   "recent_runs": [
-    {
-      "at": "2026-12-26T21:01:12.685829+00:00",
-      "status": "duplicate_blocked",
-      "slug": "2026-12-26_science-ai-medical-pushback",
-      "message_id": null,
-      "detail": "High title similarity (0.57) with published post 2026-12-24_ai-chatbots-abandon-medical-advice: AI Chatbots Abandon Safe Medical Advice Under Patient Pushback"
-    },
-    {
-      "at": "2026-12-26T21:02:08.836078+00:00",
-      "status": "published",
-      "slug": "2026-12-26_bloodshot-code-first-film-studio",
-      "message_id": 443,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-26T21:59:58.500779+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "export-controls-modernization-act-2026",
       "message_id": 471,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-28T18:18:15.069326+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-28T18:18:20.186523+00:00",
+      "status": "published",
+      "slug": "2026-12-28_meta-muse-glimmer-1-5",
+      "message_id": 472,
       "detail": "Published via sendPhoto"
     }
   ],
