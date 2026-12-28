@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
   "last_run_started_at": "2026-12-28T04:31:53.812310+00:00",
-  "last_run_completed_at": "2026-12-28T05:12:52.605966+00:00",
-  "last_publish_at": "2026-12-28T05:12:52.605966+00:00",
-  "last_published_slug": "2026-12-27_openai-strong-bsd-family-387",
-  "last_message_id": 463,
-  "next_due_at": "2026-12-28T06:12:52.605966+00:00",
+  "last_run_completed_at": "2026-12-28T06:28:31.045545+00:00",
+  "last_publish_at": "2026-12-28T06:28:31.045545+00:00",
+  "last_published_slug": "2026-12-28_blood-lang-hands-on-video",
+  "last_message_id": 464,
+  "next_due_at": "2026-12-28T07:28:31.045545+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
     "runs": 96,
-    "published": 89,
-    "failed": 1,
+    "published": 90,
+    "failed": 2,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 20,
     "completed_no_publish": 9
   },
   "recent_runs": [
-    {
-      "at": "2026-12-26T07:00:18.266954+00:00",
-      "status": "quality_failed",
-      "slug": "2026-12-26_anthropic-oss-scanner-results",
-      "message_id": null,
-      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
-    },
-    {
-      "at": "2026-12-26T07:00:26.155799+00:00",
-      "status": "published",
-      "slug": "2026-12-26_anthropic-oss-scanner-results",
-      "message_id": 431,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-26T08:01:32.063826+00:00",
       "status": "published",
@@ -367,6 +353,20 @@
       "slug": "2026-12-27_openai-strong-bsd-family-387",
       "message_id": 463,
       "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-28T06:27:13.894646+00:00",
+      "status": "uncertain_timeout",
+      "slug": "2026-12-28_blood-lang-hands-on-video",
+      "message_id": null,
+      "detail": "Network/timeout error (The read operation timed out). DO NOT blindly retry: verify in channel whether the post was delivered."
+    },
+    {
+      "at": "2026-12-28T06:28:31.045545+00:00",
+      "status": "published",
+      "slug": "2026-12-28_blood-lang-hands-on-video",
+      "message_id": 464,
+      "detail": "Published manually via sendVideo (duplicate 465 deleted; kept 464)"
     }
   ],
   "in_progress": null

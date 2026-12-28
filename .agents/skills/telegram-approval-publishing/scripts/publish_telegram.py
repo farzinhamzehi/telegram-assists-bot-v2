@@ -620,7 +620,7 @@ def auto_publish(
     dry_run: bool = False,
     preflight_only: bool = False,
     api_base: str = DEFAULT_API_BASE,
-    timeout: int = 30,
+    timeout: int | None = None,
     state_file: Path = autonomous_ops.STATE_FILE,
     history_file: Path = autonomous_ops.HISTORY_FILE,
     published_dir: Path = PUBLISHED_DIR,
@@ -726,8 +726,13 @@ def auto_publish(
         )
         return 0
 
+    effective_timeout = (
+        timeout
+        if timeout is not None
+        else (180 if any(p.suffix.lower() in codehub_schema.ALLOWED_SEND_VIDEO_EXTS for _, p in files) else 30)
+    )
     try:
-        resp = post_telegram(token, method, fields, files, api_base=api_base, timeout=timeout)
+        resp = post_telegram(token, method, fields, files, api_base=api_base, timeout=effective_timeout)
     except RuntimeError as exc:
         autonomous_ops.record_error("telegram_timeout", str(exc), slug=slug, history_file=history_file)
         autonomous_ops.record_run_result(
@@ -872,6 +877,7 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true", help="Verify everything without calling Telegram API")
     parser.add_argument("--skip-style-lint", action="store_true", help="Bypass automated human-writing style lint on prepare")
     parser.add_argument("--api-base", default=DEFAULT_API_BASE, help="Override Telegram Bot API base URL (for safe local testing)")
+    parser.add_argument("--timeout", type=int, default=None, help="HTTP timeout in seconds (defaults to 180 for video uploads, 30 otherwise)")
     parser.add_argument("--force-cooldown", action="store_true", help="Bypass 1-hour cooldown guard on --auto-publish")
     args = parser.parse_args()
 
@@ -912,6 +918,7 @@ def main() -> int:
             token=token,
             dry_run=args.dry_run,
             api_base=args.api_base,
+            timeout=args.timeout,
             force_cooldown=args.force_cooldown,
         )
 
@@ -955,8 +962,13 @@ def main() -> int:
         print(f"DRY_RUN OK: method={method}, chat_id={chat_id}, sha256={manifest['sha256']}")
         return 0
 
+    effective_timeout = (
+        args.timeout
+        if args.timeout is not None
+        else (180 if any(p.suffix.lower() in codehub_schema.ALLOWED_SEND_VIDEO_EXTS for _, p in files) else 30)
+    )
     try:
-        resp = post_telegram(token, method, fields, files, api_base=args.api_base)
+        resp = post_telegram(token, method, fields, files, api_base=args.api_base, timeout=effective_timeout)
     except RuntimeError as exc:
         autonomous_ops.record_error("telegram_timeout", str(exc), slug=slug)
         autonomous_ops.record_run_result("uncertain_timeout", slug=slug, detail=str(exc))

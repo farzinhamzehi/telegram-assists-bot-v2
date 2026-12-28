@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-28_blood-lang-hands-on-video",
+  "title": "Blood Language Hands-On Impression and Video Showcase (v0.0.25)",
+  "category": "Software Development & Programming",
+  "pillar": "Software Development & Programming",
+  "audience": "Intermediate",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendVideo",
+  "rendered_length": 650,
+  "rendered_utf16": 651,
+  "media_paths": [
+    "media/source/2026-12-28_blood-lang-demo.mp4"
+  ],
+  "sha256": "9d717180ae5c2b0d2864196e061436ac737a8a6f6bd457a894c41de3c67fd710",
+  "prepared_at": "2026-12-28T06:26:27.576681+00:00",
+  "mode": "manual"
+}

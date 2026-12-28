@@ -2019,6 +2019,27 @@
       "sha256": "02bd81a8fe2a55a9c3a9639ecfee5603ed4bf43a1a02ce23a2dabafec810b8b3",
       "message_id": 463,
       "published_at": "2026-12-28T05:12:52.598560+00:00"
+    },
+    {
+      "slug": "2026-12-28_blood-lang-hands-on-video",
+      "title": "Blood Language Hands-On Impression and Video Showcase (v0.0.25)",
+      "category": "Software Development & Programming",
+      "pillar": "Software Development & Programming",
+      "audience": "Intermediate",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://blood-lang.org/",
+        "https://github.com/anomalyco/blood/releases/tag/v0.0.25"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/source/2026-12-28_blood-lang-demo.mp4"
+      ],
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-27",
+      "sha256": "9d717180ae5c2b0d2864196e061436ac737a8a6f6bd457a894c41de3c67fd710",
+      "message_id": 464,
+      "published_at": "2026-12-28T06:27:33+00:00"
     }
   ],
   "rejected": [
@@ -2173,6 +2194,12 @@
       "stage": "quality_gate",
       "slug": "2026-12-27_blood-browser-mcp",
       "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-28T06:27:13.890748+00:00",
+      "stage": "telegram_timeout",
+      "slug": "2026-12-28_blood-lang-hands-on-video",
+      "detail": "Network/timeout error (The read operation timed out). DO NOT blindly retry: verify in channel whether the post was delivered."
     }
   ]
 }
