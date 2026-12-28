@@ -1,0 +1,23 @@
+{
+  "slug": "2026-12-27_openai-gpt-ada-voyager",
+  "title": "OpenAI Unveils GPT-Ada Under Invite-Only Voyager Program with Critical Cyber Rating & Safe-Rust jillclimb Runtime",
+  "category": "Artificial Intelligence",
+  "template": "05-ai-tool-model",
+  "audience": "Advanced",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-21",
+  "publication_date": "2026-12-21",
+  "research_notes": "research/2026-12-27_openai-gpt-ada-voyager.md",
+  "sources": [
+    "https://openai.com/index/voyager/",
+    "https://deploymentsafety.openai.com/gpt-ada",
+    "https://github.com/openai/jillclimb",
+    "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-27_openai-gpt-ada-voyager.jpg"
+  ],
+  "created_at": "2026-12-27T23:36:30Z"
+}

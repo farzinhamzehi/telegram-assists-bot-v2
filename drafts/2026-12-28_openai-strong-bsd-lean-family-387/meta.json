@@ -1,0 +1,23 @@
+{
+  "slug": "2026-12-28_openai-strong-bsd-lean-family-387",
+  "title": "OpenAI Publishes Strong Birch and Swinnerton-Dyer Conjecture Manuscripts and Lean Formalizations in openai/math",
+  "category": "Artificial Intelligence",
+  "template": "templates/14-industry-analysis.md",
+  "audience": "Advanced",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-25",
+  "publication_date": "2026-12-27",
+  "research_notes": "research/2026-12-28_openai-strong-bsd-lean-family-387.md",
+  "sources": [
+    "https://github.com/openai/math/pull/11",
+    "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/NumberFieldBSD.lean",
+    "https://math.mit.edu/~drew/openai-bsd/",
+    "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-28_openai-strong-bsd-lean-family-387.jpg"
+  ],
+  "created_at": "2026-12-28T02:35:00Z"
+}

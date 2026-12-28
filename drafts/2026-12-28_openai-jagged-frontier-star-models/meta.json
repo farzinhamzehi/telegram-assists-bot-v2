@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-28_openai-jagged-frontier-star-models",
+  "title": "OpenAI Discloses Seven Internal Star-Series AI Models in Jagged Frontier Update",
+  "category": "Artificial Intelligence",
+  "template": "templates/14-industry-analysis.md",
+  "audience": "Advanced",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-11-09",
+  "publication_date": "2026-12-23",
+  "research_notes": "research/2026-12-28_openai-jagged-frontier-star-models.md",
+  "sources": [
+    "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "https://mlq.ai/news/openai-says-its-capability-score-rose-22-points-in-2026-up-from-9-in-2025/",
+    "https://www.aitimes.com/news/articleView.html?idxno=218861"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-28_openai-jagged-frontier-star-models.jpg"
+  ],
+  "created_at": "2026-12-28T00:36:00Z"
+}

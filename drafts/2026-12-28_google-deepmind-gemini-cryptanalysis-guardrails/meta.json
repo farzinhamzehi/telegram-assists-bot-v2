@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-28_google-deepmind-gemini-cryptanalysis-guardrails",
+  "title": "Google DeepMind Rolls Out Dedicated Cryptanalysis Safeguards for Gemini Carbon and Neon",
+  "category": "Artificial Intelligence",
+  "template": "templates/14-industry-analysis.md",
+  "audience": "Advanced",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-27",
+  "publication_date": "2026-12-27",
+  "research_notes": "research/2026-12-27_deepmind-gemini-cryptanalysis-safeguards.md",
+  "sources": [
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-28_google-deepmind-gemini-cryptanalysis-guardrails.jpg"
+  ],
+  "created_at": "2026-12-28T03:35:47Z"
+}
