@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-27_epoch-ai-nvidia-euv-capacity",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "category": "Technology Companies & Industry",
+  "pillar": "Technology Companies & Industry",
+  "audience": "Advanced",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 645,
+  "rendered_utf16": 647,
+  "media_paths": [
+    "media/generated/2026-12-27_epoch-ai-nvidia-euv-capacity.jpg"
+  ],
+  "sha256": "57e4aa3ac146e7c3fb4df2c0fd791436e84fdc3c494a4a1cd63b53d7cc33ce71",
+  "prepared_at": "2026-12-28T08:20:25.933431+00:00",
+  "mode": "autonomous"
+}
