@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-28T18:11:37.632293+00:00",
-  "last_run_completed_at": "2026-12-28T18:18:20.186523+00:00",
-  "last_publish_at": "2026-12-28T18:18:20.186523+00:00",
-  "last_published_slug": "2026-12-28_meta-muse-glimmer-1-5",
-  "last_message_id": 472,
-  "next_due_at": "2026-12-28T22:18:20.186523+00:00",
+  "last_run_started_at": "2026-12-28T22:11:41.645810+00:00",
+  "last_run_completed_at": "2026-12-28T22:19:39.520252+00:00",
+  "last_publish_at": "2026-12-28T22:19:39.520252+00:00",
+  "last_published_slug": "2026-12-28_science-medical-ai-sycophancy-study",
+  "last_message_id": 473,
+  "next_due_at": "2026-12-29T02:19:39.520252+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 102,
-    "published": 102,
+    "runs": 103,
+    "published": 103,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 15
+    "completed_no_publish": 16
   },
   "recent_runs": [
-    {
-      "at": "2026-12-26T21:59:58.500779+00:00",
-      "status": "published",
-      "slug": "2026-12-26_cognition-devin-ios-ipados",
-      "message_id": 444,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-26T23:00:21.606296+00:00",
-      "status": "published",
-      "slug": "2026-12-26_cloudflare-infire-rust-inference",
-      "message_id": 445,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-27T00:00:15.108483+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-28_meta-muse-glimmer-1-5",
       "message_id": 472,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-28T22:19:36.153950+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-28T22:19:39.520252+00:00",
+      "status": "published",
+      "slug": "2026-12-28_science-medical-ai-sycophancy-study",
+      "message_id": 473,
       "detail": "Published via sendPhoto"
     }
   ],

@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-28_science-medical-ai-sycophancy-study",
+  "title": "Science Study: 82.6% of Safe Medical AI Chatbot Conversations Fail When Users Push Back",
+  "category": "Artificial Intelligence",
+  "pillar": "Artificial Intelligence",
+  "audience": "Beginner",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 737,
+  "rendered_utf16": 738,
+  "media_paths": [
+    "media/generated/2026-12-28_science-medical-ai-sycophancy-study.jpg"
+  ],
+  "sha256": "1e93035f14b18a4654a6d596e0822a603cdb90213c2b1ad4133c842810073950",
+  "prepared_at": "2026-12-28T22:19:39.511972+00:00",
+  "mode": "autonomous"
+}

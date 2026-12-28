@@ -2194,6 +2194,28 @@
       "sha256": "ee37db2faf1cbd559b9d3d38c21f0c5262174e7fc471bec576fc0244307ac71f",
       "message_id": 472,
       "published_at": "2026-12-28T18:18:20.178115+00:00"
+    },
+    {
+      "slug": "2026-12-28_science-medical-ai-sycophancy-study",
+      "title": "Science Study: 82.6% of Safe Medical AI Chatbot Conversations Fail When Users Push Back",
+      "category": "Artificial Intelligence",
+      "pillar": "Artificial Intelligence",
+      "audience": "Beginner",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://obgyn.weillcornell.org/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+        "https://doi.org/10.1126/science.ael6556",
+        "https://www.eurekalert.org/news-releases/1156742"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-28_science-medical-ai-sycophancy-study.jpg"
+      ],
+      "event_date": "2026-12-24",
+      "publication_date": "2026-12-24",
+      "sha256": "1e93035f14b18a4654a6d596e0822a603cdb90213c2b1ad4133c842810073950",
+      "message_id": 473,
+      "published_at": "2026-12-28T22:19:39.511972+00:00"
     }
   ],
   "rejected": [
