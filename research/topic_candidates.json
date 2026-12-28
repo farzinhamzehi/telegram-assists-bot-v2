@@ -1,143 +1,127 @@
 [
   {
-    "topic_title": "OpenAI Launches Voyager Invite-Only Program and Unveils GPT-Ada Frontier Model",
-    "category": "Artificial Intelligence",
+    "topic_title": "U.S. Export Controls Modernization Act of 2026 (S. 6088) Moves Forward Without Signature",
+    "category": "Technology Companies & Industry",
     "discovery_date": "2026-12-28",
-    "original_publication_date": "2026-12-21",
+    "original_publication_date": "2026-12-27",
     "source_links": [
-      "https://openai.com/index/voyager/",
-      "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
-      "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+      "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+      "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+      "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
+      "https://legiscan.com/US/bill/SB6088/2025",
+      "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
     ],
-    "short_explanation": "OpenAI introduced Voyager, an invitation-only partnership program giving select enterprises and research labs early access to unreleased frontier capabilities, starting with GPT-Ada.",
-    "why_it_matters": "GPT-Ada signals a shift from general chatbot launches toward gated, long-horizon frontier models aimed at chip design (RISC-V core booting Linux in simulation), kernel optimization, robotics, and scientific research.",
+    "short_explanation": "President Donald Trump announced on December 27, 2026 that he will not sign the bipartisan Export Controls Modernization Act of 2026 (S. 6088) but will allow it to become law without a veto, after it passed the Senate unanimously on December 20 and the House 331–0 on December 21.",
+    "why_it_matters": "The law turns executive AI chip export curbs into permanent statute, adds anti-smuggling chip security requirements within one year, regulates remote cloud access to restricted AI chips, pushes allies like the Netherlands and Japan to align chipmaking tool controls, and doubles violation multipliers to 4x transaction value with a 10-year statute of limitations.",
     "importance_score": 5,
-    "recency_score": 4,
+    "recency_score": 5,
     "credibility_status": "Confirmed",
-    "recommended_format": "Breaking Tech News",
-    "target_audience": "Advanced",
-    "suggested_editorial_angle": "Why OpenAI created a gated enterprise/research tier (Voyager) for GPT-Ada instead of a public ChatGPT release, and what its early RISC-V/kernel/robotics demos mean for frontier AI deployment."
+    "recommended_format": "Industry Analysis",
+    "target_audience": "Beginner",
+    "suggested_editorial_angle": "Explain in plain, accessible Persian what S. 6088 does to AI chips, cloud rentals, chipmaking tools, and global tech companies like Nvidia and TSMC, and why it became law without a presidential signature."
   },
   {
-    "topic_title": "Moonshot AI Launches Kimi K3.2 Flash Optimized for Huawei Ascend and Alibaba Chips",
-    "category": "Artificial Intelligence",
+    "topic_title": "2027 App Store and OS-Level Age Verification Wave (CA, AL, NY SAFE for Kids Act)",
+    "category": "Internet & Digital Industry",
     "discovery_date": "2026-12-28",
-    "original_publication_date": "2026-12-22",
+    "original_publication_date": "2026-12-27",
     "source_links": [
-      "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/"
+      "https://www.forbes.com/"
     ],
-    "short_explanation": "Moonshot AI released Kimi K3.2 Flash with a 1M-token context window, native image/video input, $0.30/$1.20 per million token API pricing, and optimizations for Huawei Ascend 950DT and Alibaba T-Head Zhenwu M890.",
-    "why_it_matters": "Shows rapid convergence toward ultra-cheap, high-throughput 'worker' models for multi-agent workflows and highlights accelerating adaptation of frontier models to non-NVIDIA domestic silicon.",
+    "short_explanation": "Sweeping U.S. state age-verification laws take effect starting January 1, 2027 (California Digital Age Assurance Act, Alabama App Store Accountability Act) and January 25, 2027 (New York SAFE for Kids Act), requiring Apple and Google to expose age-bracket APIs at the OS and app-store level.",
+    "why_it_matters": "Shifts age gating from individual apps to mobile operating systems and app stores globally via Declared Age Range and Play Age Signals APIs.",
     "importance_score": 4,
     "recency_score": 4,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Breaking Tech News",
-    "target_audience": "Beginner",
-    "suggested_editorial_angle": "Explain the 'worker vs planner' split in modern AI agents using Kimi K3.2 Flash and its adaptation for Huawei and Alibaba chips."
+    "credibility_status": "Reported",
+    "recommended_format": "Industry Analysis",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "Outline how OS-level age APIs affect everyday users and mobile app developers starting January 2027."
   },
   {
-    "topic_title": "Ant Group / InclusionAI Releases Ling-3.3-flash Open-Weight Multimodal MoE (MIT License)",
-    "category": "Artificial Intelligence",
+    "topic_title": "Halo2Shell: Critical Unauthenticated Zero-Day in HaloPSA Disclosed",
+    "category": "Cybersecurity & Privacy",
     "discovery_date": "2026-12-28",
-    "original_publication_date": "2026-12-24",
+    "original_publication_date": "2026-12-27",
     "source_links": [
-      "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
-      "https://recipes.vllm.ai/inclusionAI/Ling-3.3-flash"
+      "https://www.huntress.com/"
     ],
-    "short_explanation": "InclusionAI released Ling-3.3-flash, a 560B total / 25B active multimodal MoE model with a 1M-token context window under the MIT license.",
-    "why_it_matters": "MIT-licensed 1M-context multimodal MoE models with only 25B active parameters significantly lower the barrier for self-hosted enterprise agent pipelines.",
+    "short_explanation": "An independent researcher disclosed an unauthenticated exploit chain dubbed Halo2Shell targeting HaloPSA's /api/tickets endpoint for SYSTEM-level access. Halo deployed WAF rules and a patch on December 27–28.",
+    "why_it_matters": "HaloPSA is widely used by Managed Service Providers storing high-privilege client credentials; downstream breach risk is severe.",
     "importance_score": 4,
     "recency_score": 5,
     "credibility_status": "Confirmed",
-    "recommended_format": "Technical Explainer",
+    "recommended_format": "Security Alert",
     "target_audience": "Advanced",
-    "suggested_editorial_angle": "Break down the hybrid-linear MoE architecture of Ling-3.3-flash and why 25B active parameters matters for real-world inference."
+    "suggested_editorial_angle": "Technical overview of the MSP blast radius and immediate patching guidance."
   },
   {
-    "topic_title": "OpenMOSS Releases ETA-RL-27B Embodied Robot Agent Model Under Apache 2.0",
-    "category": "Science & Emerging Technologies",
+    "topic_title": "Vodafone UK Discloses Cyberattack Affecting Fewer Than 25,000 Customers",
+    "category": "Cybersecurity & Privacy",
+    "discovery_date": "2026-12-28",
+    "original_publication_date": "2026-12-27",
+    "source_links": [
+      "https://www.theguardian.com/",
+      "https://www.techradar.com/"
+    ],
+    "short_explanation": "Vodafone UK began notifying fewer than 25,000 customers on December 27 that a December 22 cyberattack exposed contact details, bank account numbers/sort codes, and partial card data, though passwords and PINs were unaffected.",
+    "why_it_matters": "Highlights ongoing telecom targeting in the UK, though core network operations remained online.",
+    "importance_score": 3,
+    "recency_score": 5,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Breaking Tech News",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "Practical account-monitoring advice following the telecom breach."
+  },
+  {
+    "topic_title": "xmlseclibs Signature Forgery Vulnerability (CVE-2026-160417, CVSS 9.1)",
+    "category": "Cybersecurity & Privacy",
     "discovery_date": "2026-12-28",
     "original_publication_date": "2026-12-26",
     "source_links": [
-      "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+      "https://brandefense.io/"
     ],
-    "short_explanation": "OpenMOSS and Shanghai Innovation Institute released ETA-RL-27B, a 27B vision-language-action robot model fine-tuned from Qwen3.8-27B using RLVR in simulation with zero human demonstrations.",
-    "why_it_matters": "Training robot manipulation policies purely through verifiable simulation rewards without human teleoperation demos could dramatically lower robotics data bottlenecks.",
-    "importance_score": 4,
-    "recency_score": 5,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Research Highlight",
-    "target_audience": "Advanced",
-    "suggested_editorial_angle": "How RLVR is moving from coding/math into embodied robotics with zero human demonstrations."
-  },
-  {
-    "topic_title": "Meta AI Releases Muse Glimmer 1.5 (30B) Open-Weight Multimodal Model for Local Hardware",
-    "category": "Artificial Intelligence",
-    "discovery_date": "2026-12-28",
-    "original_publication_date": "2026-12-18",
-    "source_links": [
-      "https://research.meta.ai/blog/muse-glimmer-1-5",
-      "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
-    ],
-    "short_explanation": "Meta Superintelligence Labs released Muse Glimmer 1.5, a 29.6B dense multimodal model under Apache 2.0 with 1M+ token context and native 4-bit quantization for single consumer GPUs and 32GB Macs.",
-    "why_it_matters": "Brings native video+image+text understanding and 1M-token context to local consumer hardware with permissive Apache 2.0 licensing.",
-    "importance_score": 4,
-    "recency_score": 3,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Technical Explainer",
-    "target_audience": "Beginner",
-    "suggested_editorial_angle": "What running a 30B multimodal model with 1M context on a single Mac or GPU means for local developers."
-  },
-  {
-    "topic_title": "Cisco Issues CVSS 10.0 Advisory for Secure Firewall ASA/FTD VPN Web Server RCE (CVE-2026-131524)",
-    "category": "Cybersecurity & Privacy",
-    "discovery_date": "2026-12-28",
-    "original_publication_date": "2026-12-21",
-    "source_links": [
-      "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
-    ],
-    "short_explanation": "Cisco disclosed a maximum-severity CVSS 10.0 heap-based buffer overflow vulnerability in the VPN web server component of Secure Firewall ASA and FTD software.",
-    "why_it_matters": "Unauthenticated remote code execution on boundary firewalls creates immediate enterprise risk requiring urgent patching.",
-    "importance_score": 5,
+    "short_explanation": "Critical CVSS 9.1 flaw in xmlseclibs allows forging XML/SAML signatures when an HMAC-SHA1 key is empty or unset; patched in versions 3.2.1 and 5.0.3.",
+    "why_it_matters": "PHP SAML/SSO stacks using xmlseclibs face authentication bypass until upgraded.",
+    "importance_score": 3,
     "recency_score": 4,
     "credibility_status": "Confirmed",
     "recommended_format": "Security Alert",
     "target_audience": "Intermediate",
-    "suggested_editorial_angle": "Immediate patch checklist and affected versions for CVE-2026-131524."
+    "suggested_editorial_angle": "Actionable upgrade advisory for PHP SAML maintainers."
   },
   {
-    "topic_title": "stablyai/orca Reaches 218K+ GitHub Stars as Multi-Bot Coding Agent Fleet Runner",
-    "category": "Software Development & Programming",
+    "topic_title": "Marex Group Agrees to Acquire Laser Digital From Nomura Holdings",
+    "category": "Technology Companies & Industry",
     "discovery_date": "2026-12-28",
     "original_publication_date": "2026-12-28",
     "source_links": [
-      "https://github.com/stablyai/orca"
+      "https://www.marex.com/"
     ],
-    "short_explanation": "MIT-licensed open-source fleet runner enabling developers to orchestrate multiple coding agents across desktop, mobile, and remote runtimes crossed 218,842 stars.",
-    "why_it_matters": "Reflects developer ecosystem shift from single chat interfaces toward parallel multi-agent orchestration harnesses.",
+    "short_explanation": "Marex Group announced on December 28, 2026 an agreement to acquire Nomura's institutional digital assets platform Laser Digital Holdings AG, targeting close in 1H 2027.",
+    "why_it_matters": "Signals continued consolidation between traditional prime brokerage platforms and regulated digital-asset infrastructure.",
     "importance_score": 3,
     "recency_score": 5,
     "credibility_status": "Confirmed",
-    "recommended_format": "Project Spotlight",
-    "target_audience": "Intermediate",
-    "suggested_editorial_angle": "Why multi-agent fleet runners are surging on GitHub in late 2026."
+    "recommended_format": "Breaking Tech News",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "Brief note on institutional digital-asset consolidation."
   },
   {
-    "topic_title": "wrong-nebula/sculta Surges Past 40K Stars as 1.2 MB Pure-Rust 3D Engine for AI Agents",
-    "category": "Software Development & Programming",
+    "topic_title": "AZIO AI Signs Non-Binding LOI for 5% Stake in TexOil (Gas-to-Compute)",
+    "category": "Hardware & Computing",
     "discovery_date": "2026-12-28",
     "original_publication_date": "2026-12-28",
     "source_links": [
-      "https://github.com/wrong-nebula/sculta"
+      "https://www.globenewswire.com/"
     ],
-    "short_explanation": "Pure-Rust 1.2 MB 3D B-rep modeling engine with an MCP server built for AI agents reached 40,873 stars under GPL-3.0.",
-    "why_it_matters": "Signals growing demand for ultra-lightweight, agent-native CAD/3D backends replacing heavy headless tools like Blender.",
-    "importance_score": 3,
+    "short_explanation": "AZIO AI entered a non-binding Letter of Intent to acquire a 5% stake in TexOil for ~$10M to pursue behind-the-meter natural gas power for AI compute.",
+    "why_it_matters": "Small illustration of off-grid energy experiments for AI data centers, but non-binding.",
+    "importance_score": 2,
     "recency_score": 5,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Project Spotlight",
-    "target_audience": "Intermediate",
-    "suggested_editorial_angle": "How lightweight MCP-native tools are replacing heavy GUI software in AI agent workflows."
+    "credibility_status": "Reported",
+    "recommended_format": "Breaking Tech News",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "Skip unless definitive agreement closes."
   }
 ]

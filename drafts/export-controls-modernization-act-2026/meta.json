@@ -1,0 +1,22 @@
+{
+  "slug": "export-controls-modernization-act-2026",
+  "title": "U.S. Export Controls Modernization Act of 2026 (S. 6088) Moves Forward Without Presidential Signature",
+  "category": "Technology Companies & Industry",
+  "template": "14-industry-analysis.md",
+  "audience": "Beginner",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-27",
+  "publication_date": "2026-12-27",
+  "research_notes": "research/export-controls-modernization-act-2026.md",
+  "sources": [
+    "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+    "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+    "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/export-controls-modernization-act-2026.jpg"
+  ],
+  "created_at": "2026-12-28T13:36:00Z"
+}

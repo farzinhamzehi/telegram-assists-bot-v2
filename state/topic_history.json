@@ -2150,6 +2150,28 @@
       "sha256": "fe9694c3a078e956cca9695a201063a9f57c8654636b9a3f673da8953cf87be0",
       "message_id": 470,
       "published_at": "2026-12-28T11:52:30.409152+00:00"
+    },
+    {
+      "slug": "export-controls-modernization-act-2026",
+      "title": "U.S. Export Controls Modernization Act of 2026 (S. 6088) Moves Forward Without Presidential Signature",
+      "category": "Technology Companies & Industry",
+      "pillar": "Technology Companies & Industry",
+      "audience": "Beginner",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+        "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+        "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/export-controls-modernization-act-2026.jpg"
+      ],
+      "event_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "sha256": "9d81150fccacb6524060b16fee8407941a0499472870de0c6f238f4f4da9a697",
+      "message_id": 471,
+      "published_at": "2026-12-28T13:38:39.831078+00:00"
     }
   ],
   "rejected": [
@@ -2310,6 +2332,12 @@
       "stage": "telegram_timeout",
       "slug": "2026-12-28_blood-lang-hands-on-video",
       "detail": "Network/timeout error (The read operation timed out). DO NOT blindly retry: verify in channel whether the post was delivered."
+    },
+    {
+      "at": "2026-12-28T13:38:17.628158+00:00",
+      "stage": "quality_gate",
+      "slug": "export-controls-modernization-act-2026",
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
     }
   ]
 }

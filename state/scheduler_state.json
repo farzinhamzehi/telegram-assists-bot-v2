@@ -1,44 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-28T11:32:00.116197+00:00",
-  "last_run_completed_at": "2026-12-28T11:52:30.417290+00:00",
-  "last_publish_at": "2026-12-28T11:52:30.417290+00:00",
-  "last_published_slug": "openai-voyager-gpt-ada",
-  "last_message_id": 470,
-  "next_due_at": "2026-12-28T12:52:30.417290+00:00",
+  "last_run_started_at": "2026-12-28T13:32:04.765850+00:00",
+  "last_run_completed_at": "2026-12-28T13:38:39.839337+00:00",
+  "last_publish_at": "2026-12-28T13:38:39.839337+00:00",
+  "last_published_slug": "export-controls-modernization-act-2026",
+  "last_message_id": 471,
+  "next_due_at": "2026-12-28T14:38:39.839337+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 100,
-    "published": 100,
+    "runs": 101,
+    "published": 101,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
-    "quality_failures": 20,
-    "completed_no_publish": 13
+    "quality_failures": 21,
+    "completed_no_publish": 14
   },
   "recent_runs": [
-    {
-      "at": "2026-12-26T18:01:51.004380+00:00",
-      "status": "published",
-      "slug": "2026-12-26_neel-nanda-leaves-deepmind-metr",
-      "message_id": 441,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-26T19:00:08.249432+00:00",
-      "status": "duplicate_blocked",
-      "slug": "2026-12-26_trellix-hx-cve-2026-13403",
-      "message_id": null,
-      "detail": "Duplicate canonical source URL already published in 2026-12-24_apple-zero-day-cve-2026-145459: cve.org/CVERecord"
-    },
-    {
-      "at": "2026-12-26T19:00:25.720762+00:00",
-      "status": "published",
-      "slug": "2026-12-26_trellix-hx-cve-2026-13403",
-      "message_id": 442,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-26T21:01:12.685829+00:00",
       "status": "duplicate_blocked",
@@ -366,6 +345,27 @@
       "status": "published",
       "slug": "openai-voyager-gpt-ada",
       "message_id": 470,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-28T13:38:17.453731+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-28T13:38:17.631834+00:00",
+      "status": "quality_failed",
+      "slug": "export-controls-modernization-act-2026",
+      "message_id": null,
+      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2026-12-28T13:38:39.839337+00:00",
+      "status": "published",
+      "slug": "export-controls-modernization-act-2026",
+      "message_id": 471,
       "detail": "Published via sendPhoto"
     }
   ],
