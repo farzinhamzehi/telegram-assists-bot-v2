@@ -832,8 +832,23 @@ def log_publication(entry: dict) -> None:
 
 
 def load_dotenv() -> None:
-    """Load key=value pairs from ROOT/.env without overriding existing env vars."""
+    """Load key=value pairs from ROOT/.env (or the main git worktree's .env when running in a worktree)."""
     env_file = ROOT / ".env"
+    if not env_file.exists():
+        # Gitignored .env is absent in isolated git worktrees; fall back to primary worktree via gitdir
+        git_entry = ROOT / ".git"
+        if git_entry.is_file():
+            try:
+                content = git_entry.read_text(encoding="utf-8").strip()
+                if content.startswith("gitdir:"):
+                    gd = Path(content.split(":", 1)[1].strip())
+                    # .../repo/.git/worktrees/<name> -> .../repo/.env
+                    if gd.parent.name == "worktrees" and gd.parent.parent.name == ".git":
+                        cand = gd.parent.parent.parent / ".env"
+                        if cand.exists():
+                            env_file = cand
+            except OSError:
+                pass
     if not env_file.exists():
         return
     for raw_line in env_file.read_text(encoding="utf-8").splitlines():
