@@ -1,77 +1,143 @@
 [
   {
-    "topic_title": "The Browser Company Officially Shuts Down Arc Browser Desktop Apps, Directing Users to Dia",
-    "category": "Internet & Digital Industry",
+    "topic_title": "OpenAI Launches Voyager Invite-Only Program and Unveils GPT-Ada Frontier Model",
+    "category": "Artificial Intelligence",
+    "discovery_date": "2026-12-28",
+    "original_publication_date": "2026-12-21",
+    "source_links": [
+      "https://openai.com/index/voyager/",
+      "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+      "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    ],
+    "short_explanation": "OpenAI introduced Voyager, an invitation-only partnership program giving select enterprises and research labs early access to unreleased frontier capabilities, starting with GPT-Ada.",
+    "why_it_matters": "GPT-Ada signals a shift from general chatbot launches toward gated, long-horizon frontier models aimed at chip design (RISC-V core booting Linux in simulation), kernel optimization, robotics, and scientific research.",
+    "importance_score": 5,
+    "recency_score": 4,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Breaking Tech News",
+    "target_audience": "Advanced",
+    "suggested_editorial_angle": "Why OpenAI created a gated enterprise/research tier (Voyager) for GPT-Ada instead of a public ChatGPT release, and what its early RISC-V/kernel/robotics demos mean for frontier AI deployment."
+  },
+  {
+    "topic_title": "Moonshot AI Launches Kimi K3.2 Flash Optimized for Huawei Ascend and Alibaba Chips",
+    "category": "Artificial Intelligence",
     "discovery_date": "2026-12-28",
     "original_publication_date": "2026-12-22",
     "source_links": [
-      "https://resources.arc.net/hc/en-us/articles/44412972248471-Arc-Sunset-Key-Dates-and-What-to-Expect",
-      "https://resources.arc.net/hc/en-us/articles/44413577819159-Arc-Sunset-Frequently-Asked-Questions",
-      "https://arc.net/",
-      "https://www.diabrowser.com/download"
+      "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/"
     ],
-    "short_explanation": "On December 22, 2026, The Browser Company (acquired by Atlassian in October 2025 for $610M) permanently shut down Arc for macOS and Windows, deactivated all Arc accounts, turned off all Arc services, and removed Arc Search from Google Play, directing users to its AI-first successor Dia.",
-    "why_it_matters": "Arc was one of the most influential independent browser redesigns of the 2020s; its shutdown highlights how AI-era security maintenance costs and platform consolidation are reshaping the browser ecosystem and forcing users to rethink cloud-dependent desktop tools.",
-    "importance_score": 5,
-    "recency_score": 5,
+    "short_explanation": "Moonshot AI released Kimi K3.2 Flash with a 1M-token context window, native image/video input, $0.30/$1.20 per million token API pricing, and optimizations for Huawei Ascend 950DT and Alibaba T-Head Zhenwu M890.",
+    "why_it_matters": "Shows rapid convergence toward ultra-cheap, high-throughput 'worker' models for multi-agent workflows and highlights accelerating adaptation of frontier models to non-NVIDIA domestic silicon.",
+    "importance_score": 4,
+    "recency_score": 4,
     "credibility_status": "Confirmed",
-    "recommended_format": "Industry Analysis",
-    "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Explain what happened on Dec 22, why The Browser Company cited AI-era security overhead, what happens to user data (30-day deletion) and mobile apps, which Arc features survived in Dia vs vanished (Boosts, Easels, Little Arc), and the broader lesson on cloud-tethered browser longevity.",
-    "dedupe_key": "arc-browser-shutdown-december-2026"
+    "recommended_format": "Breaking Tech News",
+    "target_audience": "Beginner",
+    "suggested_editorial_angle": "Explain the 'worker vs planner' split in modern AI agents using Kimi K3.2 Flash and its adaptation for Huawei and Alibaba chips."
   },
   {
-    "topic_title": "CMU L3 Lab Open-Sources FlashCUA, a 100ms Real-Time Computer-Use Agent Stack (Apache 2.0)",
+    "topic_title": "Ant Group / InclusionAI Releases Ling-3.3-flash Open-Weight Multimodal MoE (MIT License)",
     "category": "Artificial Intelligence",
     "discovery_date": "2026-12-28",
-    "original_publication_date": "2026-12-26",
+    "original_publication_date": "2026-12-24",
     "source_links": [
-      "https://github.com/Pranjal2041/FlashCUA"
+      "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+      "https://recipes.vllm.ai/inclusionAI/Ling-3.3-flash"
     ],
-    "short_explanation": "Carnegie Mellon University L3 Lab researchers released FlashCUA under Apache 2.0, combining QUIC tile diffs, a compact Real-time Interaction Language (RIL), NVFP4/FP8 kernels, and pipeline parallelism to drive off-the-shelf VLMs at ~100ms per turn on a single NVIDIA B300 GPU.",
-    "why_it_matters": "Low-latency computer-use agents unlock interactive desktop automation without proprietary harnesses, though accuracy trails specialized models like OpenAI Skydive (75.8% vs 87.6% on OSWorld-50).",
+    "short_explanation": "InclusionAI released Ling-3.3-flash, a 560B total / 25B active multimodal MoE model with a 1M-token context window under the MIT license.",
+    "why_it_matters": "MIT-licensed 1M-context multimodal MoE models with only 25B active parameters significantly lower the barrier for self-hosted enterprise agent pipelines.",
     "importance_score": 4,
     "recency_score": 5,
     "credibility_status": "Confirmed",
     "recommended_format": "Technical Explainer",
     "target_audience": "Advanced",
-    "suggested_editorial_angle": "Break down the systems-level engineering choices enabling ~100ms turns and the speed-vs-accuracy trade-off vs Skydive.",
-    "dedupe_key": "cmu-flashcua-open-source-2026"
+    "suggested_editorial_angle": "Break down the hybrid-linear MoE architecture of Ling-3.3-flash and why 25B active parameters matters for real-world inference."
   },
   {
-    "topic_title": "Google Search December 2026 Core Update Completes After 16 Days",
-    "category": "Internet & Digital Industry",
-    "discovery_date": "2026-12-28",
-    "original_publication_date": "2026-12-18",
-    "source_links": [
-      "https://status.search.google.com/"
-    ],
-    "short_explanation": "Google completed its December 2026 core update on December 18, 2026, following a 16-day global rollout focused on longer, more complex queries and personalized search results.",
-    "why_it_matters": "Core updates reshape discovery and organic traffic across the open web alongside Google's expanding AI Overviews and AI Mode.",
-    "importance_score": 4,
-    "recency_score": 3,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Breaking Tech News",
-    "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Summarize the Dec 2–18 timeline, overlapping spam update, and what publishers should watch.",
-    "dedupe_key": "google-search-december-2026-core-update"
-  },
-  {
-    "topic_title": "AI-Assisted Cyberattacks Target Direct Bank-Link ERP Payment Systems in China",
-    "category": "Cybersecurity & Privacy",
+    "topic_title": "OpenMOSS Releases ETA-RL-27B Embodied Robot Agent Model Under Apache 2.0",
+    "category": "Science & Emerging Technologies",
     "discovery_date": "2026-12-28",
     "original_publication_date": "2026-12-26",
     "source_links": [
-      "https://www.yenisafak.com/"
+      "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
     ],
-    "short_explanation": "Reported wave of cyberattacks exploited vulnerabilities in corporate ERP software linked to over 50 third-party payment institutions in China using AI tools to automate unauthorized transfers.",
-    "why_it_matters": "Signals escalating AI-assisted attacks against enterprise financial infrastructure and ERP software.",
+    "short_explanation": "OpenMOSS and Shanghai Innovation Institute released ETA-RL-27B, a 27B vision-language-action robot model fine-tuned from Qwen3.8-27B using RLVR in simulation with zero human demonstrations.",
+    "why_it_matters": "Training robot manipulation policies purely through verifiable simulation rewards without human teleoperation demos could dramatically lower robotics data bottlenecks.",
     "importance_score": 4,
     "recency_score": 5,
-    "credibility_status": "Reported",
+    "credibility_status": "Confirmed",
+    "recommended_format": "Research Highlight",
+    "target_audience": "Advanced",
+    "suggested_editorial_angle": "How RLVR is moving from coding/math into embodied robotics with zero human demonstrations."
+  },
+  {
+    "topic_title": "Meta AI Releases Muse Glimmer 1.5 (30B) Open-Weight Multimodal Model for Local Hardware",
+    "category": "Artificial Intelligence",
+    "discovery_date": "2026-12-28",
+    "original_publication_date": "2026-12-18",
+    "source_links": [
+      "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    ],
+    "short_explanation": "Meta Superintelligence Labs released Muse Glimmer 1.5, a 29.6B dense multimodal model under Apache 2.0 with 1M+ token context and native 4-bit quantization for single consumer GPUs and 32GB Macs.",
+    "why_it_matters": "Brings native video+image+text understanding and 1M-token context to local consumer hardware with permissive Apache 2.0 licensing.",
+    "importance_score": 4,
+    "recency_score": 3,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Technical Explainer",
+    "target_audience": "Beginner",
+    "suggested_editorial_angle": "What running a 30B multimodal model with 1M context on a single Mac or GPU means for local developers."
+  },
+  {
+    "topic_title": "Cisco Issues CVSS 10.0 Advisory for Secure Firewall ASA/FTD VPN Web Server RCE (CVE-2026-131524)",
+    "category": "Cybersecurity & Privacy",
+    "discovery_date": "2026-12-28",
+    "original_publication_date": "2026-12-21",
+    "source_links": [
+      "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
+    ],
+    "short_explanation": "Cisco disclosed a maximum-severity CVSS 10.0 heap-based buffer overflow vulnerability in the VPN web server component of Secure Firewall ASA and FTD software.",
+    "why_it_matters": "Unauthenticated remote code execution on boundary firewalls creates immediate enterprise risk requiring urgent patching.",
+    "importance_score": 5,
+    "recency_score": 4,
+    "credibility_status": "Confirmed",
     "recommended_format": "Security Alert",
     "target_audience": "Intermediate",
-    "suggested_editorial_angle": "Hold until primary advisory and direct secondary canonical URLs are verified; Cybersecurity is also over-represented (16.7%).",
-    "dedupe_key": "china-erp-ai-cyberattacks-dec-2026"
+    "suggested_editorial_angle": "Immediate patch checklist and affected versions for CVE-2026-131524."
+  },
+  {
+    "topic_title": "stablyai/orca Reaches 218K+ GitHub Stars as Multi-Bot Coding Agent Fleet Runner",
+    "category": "Software Development & Programming",
+    "discovery_date": "2026-12-28",
+    "original_publication_date": "2026-12-28",
+    "source_links": [
+      "https://github.com/stablyai/orca"
+    ],
+    "short_explanation": "MIT-licensed open-source fleet runner enabling developers to orchestrate multiple coding agents across desktop, mobile, and remote runtimes crossed 218,842 stars.",
+    "why_it_matters": "Reflects developer ecosystem shift from single chat interfaces toward parallel multi-agent orchestration harnesses.",
+    "importance_score": 3,
+    "recency_score": 5,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Project Spotlight",
+    "target_audience": "Intermediate",
+    "suggested_editorial_angle": "Why multi-agent fleet runners are surging on GitHub in late 2026."
+  },
+  {
+    "topic_title": "wrong-nebula/sculta Surges Past 40K Stars as 1.2 MB Pure-Rust 3D Engine for AI Agents",
+    "category": "Software Development & Programming",
+    "discovery_date": "2026-12-28",
+    "original_publication_date": "2026-12-28",
+    "source_links": [
+      "https://github.com/wrong-nebula/sculta"
+    ],
+    "short_explanation": "Pure-Rust 1.2 MB 3D B-rep modeling engine with an MCP server built for AI agents reached 40,873 stars under GPL-3.0.",
+    "why_it_matters": "Signals growing demand for ultra-lightweight, agent-native CAD/3D backends replacing heavy headless tools like Blender.",
+    "importance_score": 3,
+    "recency_score": 5,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Project Spotlight",
+    "target_audience": "Intermediate",
+    "suggested_editorial_angle": "How lightweight MCP-native tools are replacing heavy GUI software in AI agent workflows."
   }
 ]

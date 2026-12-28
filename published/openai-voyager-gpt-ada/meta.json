@@ -1,0 +1,22 @@
+{
+  "slug": "openai-voyager-gpt-ada",
+  "title": "OpenAI Launches Voyager Invite-Only Program and Unveils GPT-Ada Frontier Model",
+  "category": "Artificial Intelligence",
+  "template": "templates/06-technology-news.md",
+  "audience": "Advanced",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-21",
+  "publication_date": "2026-12-21",
+  "research_notes": "research/openai-voyager-gpt-ada.md",
+  "sources": [
+    "https://openai.com/index/voyager/",
+    "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+    "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/openai-voyager-gpt-ada.jpg"
+  ],
+  "created_at": "2026-12-28T11:50:00Z"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "openai-voyager-gpt-ada",
+  "title": "OpenAI Launches Voyager Invite-Only Program and Unveils GPT-Ada Frontier Model",
+  "category": "Artificial Intelligence",
+  "pillar": "Artificial Intelligence",
+  "audience": "Advanced",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 668,
+  "rendered_utf16": 669,
+  "media_paths": [
+    "media/generated/openai-voyager-gpt-ada.jpg"
+  ],
+  "sha256": "fe9694c3a078e956cca9695a201063a9f57c8654636b9a3f673da8953cf87be0",
+  "prepared_at": "2026-12-28T11:52:30.409152+00:00",
+  "mode": "autonomous"
+}

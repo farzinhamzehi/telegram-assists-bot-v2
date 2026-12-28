@@ -2128,6 +2128,28 @@
       "sha256": "78f28aebdf80ebdd9ea267ce6c13c747e704f184212a711dcc70e51366919f9a",
       "message_id": 469,
       "published_at": "2026-12-28T10:40:01.744759+00:00"
+    },
+    {
+      "slug": "openai-voyager-gpt-ada",
+      "title": "OpenAI Launches Voyager Invite-Only Program and Unveils GPT-Ada Frontier Model",
+      "category": "Artificial Intelligence",
+      "pillar": "Artificial Intelligence",
+      "audience": "Advanced",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://openai.com/index/voyager/",
+        "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+        "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/openai-voyager-gpt-ada.jpg"
+      ],
+      "event_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "sha256": "fe9694c3a078e956cca9695a201063a9f57c8654636b9a3f673da8953cf87be0",
+      "message_id": 470,
+      "published_at": "2026-12-28T11:52:30.409152+00:00"
     }
   ],
   "rejected": [
