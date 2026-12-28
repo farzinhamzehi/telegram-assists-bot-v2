@@ -1,111 +1,77 @@
 [
   {
-    "topic_title": "Singapore Charges Megaspeed International Over $161.84M in Illicit Nvidia H800 Server Transfers",
-    "category": "Hardware & Computing",
-    "discovery_date": "2026-12-28",
-    "original_publication_date": "2026-12-28",
-    "source_links": [
-      "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
-      "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
-      "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
-      "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811"
-    ],
-    "short_explanation": "On December 28, 2026, the Singapore Police Force formally charged cloud firm Megaspeed International Pte. Ltd. in the State Courts with two counts under Singapore Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992, alleging it conspired with Aperia International to illegally transfer 576 servers containing Nvidia H800 chips (512 Dell servers worth $142.8M and 64 Asus servers worth $19.04M, totaling $161.84M) to Superphi Pte. Ltd. Case adjourned to February 22, 2027.",
-    "why_it_matters": "Shows how global AI chip supply chains and export-control enforcement are moving from Washington trade rules into criminal prosecutions at Asian transit hubs, highlighting why high-end GPUs have become tightly tracked physical assets.",
-    "importance_score": 5,
-    "recency_score": 5,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Breaking Tech News",
-    "target_audience": "Beginner",
-    "suggested_editorial_angle": "Explain clearly and without legal jargon why 576 servers with Nvidia H800 AI chips are at the center of a $161.84M criminal case in Singapore, distinguish domestic fraud/anti-money-laundering charges from direct U.S. export-control law, and summarize what happens next on Feb 22, 2027."
-  },
-  {
-    "topic_title": "Samsung and Broadcom Reportedly Validate Panel-Level Packaging (2.3D Cube-E) for 12-HBM AI XPUs",
-    "category": "Hardware & Computing",
-    "discovery_date": "2026-12-28",
-    "original_publication_date": "2026-12-23",
-    "source_links": [
-      "https://www.trendforce.com/news/2026/12/23/news-samsung-broadcom-reportedly-advance-panel-level-packaging-for-ai-xpus-with-12-hbm-stacks/",
-      "https://www.thelec.net/news/articleView.html?idxno=16764"
-    ],
-    "short_explanation": "Industry reports say Broadcom is validating Samsung panel-level packaging (PLP) process at Cheonan Plant 5 (C5) using the 2.3D Cube-E platform (rectangular panel RDL + embedded silicon bridges for up to 16 chips and 12 HBM stacks at 95x105 mm) to enable Broadcom 3.5D XDSiP AI XPUs.",
-    "why_it_matters": "Gives hyperscaler custom AI chip designers a viable rectangular-panel alternative to TSMC wafer-limited silicon interposers as AI accelerators scale past reticle limits.",
-    "importance_score": 4,
-    "recency_score": 4,
-    "credibility_status": "Reported",
-    "recommended_format": "Technical Explainer",
-    "target_audience": "Advanced",
-    "suggested_editorial_angle": "Break down why circular wafer packaging hits area and cost walls for 12-HBM XPUs and how Samsung 2.3D Cube-E embeds silicon bridges inside rectangular panels."
-  },
-  {
-    "topic_title": "Rainbow Robotics RB-Y1 Clears U.S. DoD and FCC Covered List Security Review",
-    "category": "Hardware & Computing",
-    "discovery_date": "2026-12-28",
-    "original_publication_date": "2026-12-23",
-    "source_links": [
-      "https://www.robotshop.com/blogs/news/rainbow-robotics-rb-y1-gains-us-defense-approval",
-      "https://humanoid.guide/news/rainbow-robotics-rb-y1-cleared-fcc-covered-list"
-    ],
-    "short_explanation": "On December 23, 2026, the U.S. Department of Defense granted conditional approval to Samsung-backed Rainbow Robotics RB-Y1 dual-arm robot platform, prompting the FCC to remove it from the Covered List via an exemption pending final equipment certification.",
-    "why_it_matters": "Marks the first foreign humanoid/advanced robotics platform to clear the U.S. FCC Covered List vetting path implemented in July 2026.",
-    "importance_score": 4,
-    "recency_score": 4,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Breaking Tech News",
-    "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Explain how U.S. national-security reviews are reshaping commercial humanoid robotics supply chains and what this precedent means for Samsung and allied makers."
-  },
-  {
-    "topic_title": "OpenAI Mandates Approved Safety Cases Enforced by Control Room for All Research Inference",
-    "category": "Artificial Intelligence",
+    "topic_title": "The Browser Company Officially Shuts Down Arc Browser Desktop Apps, Directing Users to Dia",
+    "category": "Internet & Digital Industry",
     "discovery_date": "2026-12-28",
     "original_publication_date": "2026-12-22",
     "source_links": [
-      "https://openai.com/index/openai-safety-cases-update/"
+      "https://resources.arc.net/hc/en-us/articles/44412972248471-Arc-Sunset-Key-Dates-and-What-to-Expect",
+      "https://resources.arc.net/hc/en-us/articles/44413577819159-Arc-Sunset-Frequently-Asked-Questions",
+      "https://arc.net/",
+      "https://www.diabrowser.com/download"
     ],
-    "short_explanation": "OpenAI announced that every internal research workload involving inference must carry an approved safety case covering alignment, containment, and monitoring, automatically enforced by its fail-closed Control Room infrastructure.",
-    "why_it_matters": "Signals frontier AI labs moving from informal pre-deployment evals to continuous runtime governance infrastructure.",
-    "importance_score": 4,
-    "recency_score": 3,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Industry Analysis",
-    "target_audience": "Intermediate",
-    "suggested_editorial_angle": "Break down the three-pillar safety case architecture (alignment, containment, monitoring) for AI engineering teams."
-  },
-  {
-    "topic_title": "Samsung and TSMC Expand Texas 2nm Chip Manufacturing Commitments by Nearly $119B",
-    "category": "Technology Companies & Industry",
-    "discovery_date": "2026-12-28",
-    "original_publication_date": "2026-12-16",
-    "source_links": [
-      "https://www.semi.org/en/semi-commends-samsung-and-tsmc-investments-to-strengthen-us-semiconductor-manufacturing",
-      "https://pr.tsmc.com/english/news/3364",
-      "https://www.eenewseurope.com/en/semi-backs-samsung-and-tsmcs-119-billion-us-chip-expansion/"
-    ],
-    "short_explanation": "SEMI commended combined Texas investments of nearly $119B: Samsung raising its Texas ceiling by ~$96B (to $133B) for three additional fabs in Taylor, and TSMC committing $22.6B for a 2nm fab in Brazos County.",
-    "why_it_matters": "Demonstrates accelerating geographic diversification of leading-edge 2nm logic and HBM packaging capacity in the U.S.",
-    "importance_score": 4,
-    "recency_score": 2,
+    "short_explanation": "On December 22, 2026, The Browser Company (acquired by Atlassian in October 2025 for $610M) permanently shut down Arc for macOS and Windows, deactivated all Arc accounts, turned off all Arc services, and removed Arc Search from Google Play, directing users to its AI-first successor Dia.",
+    "why_it_matters": "Arc was one of the most influential independent browser redesigns of the 2020s; its shutdown highlights how AI-era security maintenance costs and platform consolidation are reshaping the browser ecosystem and forcing users to rethink cloud-dependent desktop tools.",
+    "importance_score": 5,
+    "recency_score": 5,
     "credibility_status": "Confirmed",
     "recommended_format": "Industry Analysis",
     "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Compare Samsung Taylor expansion and TSMC Brazos County 2nm site as a strategic shift in U.S. chipmaking (note: >10 days old, contextual only)."
+    "suggested_editorial_angle": "Explain what happened on Dec 22, why The Browser Company cited AI-era security overhead, what happens to user data (30-day deletion) and mobile apps, which Arc features survived in Dia vs vanished (Boosts, Easels, Little Arc), and the broader lesson on cloud-tethered browser longevity.",
+    "dedupe_key": "arc-browser-shutdown-december-2026"
   },
   {
-    "topic_title": "stablyai/orca Multi-Bot AI Coding Agent Fleet Runner Surges Past 70.9K GitHub Stars",
-    "category": "Software Development & Programming",
+    "topic_title": "CMU L3 Lab Open-Sources FlashCUA, a 100ms Real-Time Computer-Use Agent Stack (Apache 2.0)",
+    "category": "Artificial Intelligence",
     "discovery_date": "2026-12-28",
     "original_publication_date": "2026-12-26",
     "source_links": [
-      "https://trendshift.io/"
+      "https://github.com/Pranjal2041/FlashCUA"
     ],
-    "short_explanation": "Open-source multi-bot fleet runner stablyai/orca climbed past 70.9K stars on December 2026 trending charts, letting developers coordinate multiple AI coding agents across desktop, mobile, and remote runtimes.",
-    "why_it_matters": "Reflects developer tooling moving from single chat copilots toward orchestrating fleets of specialized coding agents.",
-    "importance_score": 3,
-    "recency_score": 4,
-    "credibility_status": "Reported",
+    "short_explanation": "Carnegie Mellon University L3 Lab researchers released FlashCUA under Apache 2.0, combining QUIC tile diffs, a compact Real-time Interaction Language (RIL), NVFP4/FP8 kernels, and pipeline parallelism to drive off-the-shelf VLMs at ~100ms per turn on a single NVIDIA B300 GPU.",
+    "why_it_matters": "Low-latency computer-use agents unlock interactive desktop automation without proprietary harnesses, though accuracy trails specialized models like OpenAI Skydive (75.8% vs 87.6% on OSWorld-50).",
+    "importance_score": 4,
+    "recency_score": 5,
+    "credibility_status": "Confirmed",
     "recommended_format": "Technical Explainer",
+    "target_audience": "Advanced",
+    "suggested_editorial_angle": "Break down the systems-level engineering choices enabling ~100ms turns and the speed-vs-accuracy trade-off vs Skydive.",
+    "dedupe_key": "cmu-flashcua-open-source-2026"
+  },
+  {
+    "topic_title": "Google Search December 2026 Core Update Completes After 16 Days",
+    "category": "Internet & Digital Industry",
+    "discovery_date": "2026-12-28",
+    "original_publication_date": "2026-12-18",
+    "source_links": [
+      "https://status.search.google.com/"
+    ],
+    "short_explanation": "Google completed its December 2026 core update on December 18, 2026, following a 16-day global rollout focused on longer, more complex queries and personalized search results.",
+    "why_it_matters": "Core updates reshape discovery and organic traffic across the open web alongside Google's expanding AI Overviews and AI Mode.",
+    "importance_score": 4,
+    "recency_score": 3,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Breaking Tech News",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "Summarize the Dec 2–18 timeline, overlapping spam update, and what publishers should watch.",
+    "dedupe_key": "google-search-december-2026-core-update"
+  },
+  {
+    "topic_title": "AI-Assisted Cyberattacks Target Direct Bank-Link ERP Payment Systems in China",
+    "category": "Cybersecurity & Privacy",
+    "discovery_date": "2026-12-28",
+    "original_publication_date": "2026-12-26",
+    "source_links": [
+      "https://www.yenisafak.com/"
+    ],
+    "short_explanation": "Reported wave of cyberattacks exploited vulnerabilities in corporate ERP software linked to over 50 third-party payment institutions in China using AI tools to automate unauthorized transfers.",
+    "why_it_matters": "Signals escalating AI-assisted attacks against enterprise financial infrastructure and ERP software.",
+    "importance_score": 4,
+    "recency_score": 5,
+    "credibility_status": "Reported",
+    "recommended_format": "Security Alert",
     "target_audience": "Intermediate",
-    "suggested_editorial_angle": "Highlight the shift toward multi-agent orchestration tools while avoiding over-indexing on GitHub-only repo coverage."
+    "suggested_editorial_angle": "Hold until primary advisory and direct secondary canonical URLs are verified; Cybersecurity is also over-represented (16.7%).",
+    "dedupe_key": "china-erp-ai-cyberattacks-dec-2026"
   }
 ]

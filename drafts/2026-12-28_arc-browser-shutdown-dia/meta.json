@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-28_arc-browser-shutdown-dia",
+  "title": "The Browser Company Officially Shuts Down Arc Browser Desktop Apps, Directing Users to Dia",
+  "category": "Internet & Digital Industry",
+  "template": "templates/14-industry-analysis.md",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-22",
+  "publication_date": "2026-12-22",
+  "research_notes": "research/2026-12-28_arc-browser-shutdown-dia.md",
+  "sources": [
+    "https://resources.arc.net/hc/en-us/articles/44412972248471-Arc-Sunset-Key-Dates-and-What-to-Expect",
+    "https://resources.arc.net/hc/en-us/articles/44413577819159-Arc-Sunset-Frequently-Asked-Questions",
+    "https://arc.net/",
+    "https://www.diabrowser.com/download",
+    "https://en.wikipedia.org/wiki/Arc_(web_browser)"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-28_arc-browser-shutdown-dia.jpg"
+  ],
+  "created_at": "2026-12-28T10:37:17Z"
+}

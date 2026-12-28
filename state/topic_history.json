@@ -2104,6 +2104,30 @@
       "sha256": "511971b9c6effee5ac77053ce85fcb9a46e7d3aa0213c9f303ddc0cf3c66b9fd",
       "message_id": 468,
       "published_at": "2026-12-28T09:40:12.753097+00:00"
+    },
+    {
+      "slug": "2026-12-28_arc-browser-shutdown-dia",
+      "title": "The Browser Company Officially Shuts Down Arc Browser Desktop Apps, Directing Users to Dia",
+      "category": "Internet & Digital Industry",
+      "pillar": "Internet & Digital Industry",
+      "audience": "General technology audience",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://resources.arc.net/hc/en-us/articles/44412972248471-Arc-Sunset-Key-Dates-and-What-to-Expect",
+        "https://resources.arc.net/hc/en-us/articles/44413577819159-Arc-Sunset-Frequently-Asked-Questions",
+        "https://arc.net/",
+        "https://www.diabrowser.com/download",
+        "https://en.wikipedia.org/wiki/Arc_(web_browser)"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-28_arc-browser-shutdown-dia.jpg"
+      ],
+      "event_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "sha256": "78f28aebdf80ebdd9ea267ce6c13c747e704f184212a711dcc70e51366919f9a",
+      "message_id": 469,
+      "published_at": "2026-12-28T10:40:01.744759+00:00"
     }
   ],
   "rejected": [

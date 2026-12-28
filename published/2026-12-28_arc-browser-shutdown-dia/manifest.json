@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-28_arc-browser-shutdown-dia",
+  "title": "The Browser Company Officially Shuts Down Arc Browser Desktop Apps, Directing Users to Dia",
+  "category": "Internet & Digital Industry",
+  "pillar": "Internet & Digital Industry",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 700,
+  "rendered_utf16": 701,
+  "media_paths": [
+    "media/generated/2026-12-28_arc-browser-shutdown-dia.jpg"
+  ],
+  "sha256": "78f28aebdf80ebdd9ea267ce6c13c747e704f184212a711dcc70e51366919f9a",
+  "prepared_at": "2026-12-28T10:40:01.744759+00:00",
+  "mode": "autonomous"
+}

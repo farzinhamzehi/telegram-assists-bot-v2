@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-28T09:31:58.246611+00:00",
-  "last_run_completed_at": "2026-12-28T09:40:12.767633+00:00",
-  "last_publish_at": "2026-12-28T09:40:12.767633+00:00",
-  "last_published_slug": "2026-12-28_singapore-megaspeed-nvidia-h800-charges",
-  "last_message_id": 468,
-  "next_due_at": "2026-12-28T10:40:12.767633+00:00",
+  "last_run_started_at": "2026-12-28T10:32:02.767999+00:00",
+  "last_run_completed_at": "2026-12-28T10:40:01.758299+00:00",
+  "last_publish_at": "2026-12-28T10:40:01.758299+00:00",
+  "last_published_slug": "2026-12-28_arc-browser-shutdown-dia",
+  "last_message_id": 469,
+  "next_due_at": "2026-12-28T11:40:01.758299+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 98,
-    "published": 98,
+    "runs": 99,
+    "published": 99,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 20,
-    "completed_no_publish": 11
+    "completed_no_publish": 12
   },
   "recent_runs": [
-    {
-      "at": "2026-12-26T13:01:44.534049+00:00",
-      "status": "published",
-      "slug": "2026-12-26_eff-just-the-links",
-      "message_id": 437,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-26T14:00:54.149422+00:00",
-      "status": "published",
-      "slug": "2026-12-26_yougov-transatlantic-ai-distrust-poll",
-      "message_id": 438,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-26T16:00:02.362322+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-28_singapore-megaspeed-nvidia-h800-charges",
       "message_id": 468,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-28T10:39:52.691333+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-28T10:40:01.758299+00:00",
+      "status": "published",
+      "slug": "2026-12-28_arc-browser-shutdown-dia",
+      "message_id": 469,
       "detail": "Published via sendPhoto"
     }
   ],
