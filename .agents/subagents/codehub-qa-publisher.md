@@ -3,6 +3,7 @@ name: codehub-qa-publisher
 description: Runs CodeHub's final quality-review audit, writes drafts/<slug>/review.md, and safely publishes via publish_telegram.py --auto-publish when authorized and PASS.
 enable_write_tools: true
 enable_mcp_tools: false
+model: Gemini Hydrogen (Medium)
 enable_subagent_tools: false
 ---
 

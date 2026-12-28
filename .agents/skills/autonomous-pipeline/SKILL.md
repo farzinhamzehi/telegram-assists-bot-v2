@@ -10,6 +10,8 @@ description: >-
 
 This skill governs every scheduled 4-hour autonomous run of **CodeHub** (`@codeeehub`). Manual approval is **not** required for scheduled runs; instead, every automated editorial, factual, style, RTL, hashtag, schema, media, duplicate, and safety gate MUST pass before publishing.
 
+> **Mandatory Subagent Model:** Pass `Model: "Gemini Hydrogen (Medium)"` on every `invoke_subagent` call (all 5 specialists and any nested subagent) under all conditions — **never** `"inherit"`.
+
 ---
 
 ## Step 0: Guard Check, Balance & Lock (Prevent Flooding / Overlap)

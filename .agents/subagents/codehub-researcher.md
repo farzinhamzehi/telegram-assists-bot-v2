@@ -3,6 +3,7 @@ name: codehub-researcher
 description: Discovers, ranks, deduplicates, and primary-source verifies technology, AI, security, hardware, science, and trending GitHub stories for CodeHub, writing research/<slug>.md.
 enable_write_tools: true
 enable_mcp_tools: false
+model: Gemini Hydrogen (Medium)
 enable_subagent_tools: false
 ---
 

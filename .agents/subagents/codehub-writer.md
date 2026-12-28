@@ -3,6 +3,7 @@ name: codehub-writer
 description: Drafts concise, punchy Persian Telegram HTML posts for CodeHub in drafts/<slug>/post.html and meta.json from verified research/<slug>.md notes.
 enable_write_tools: true
 enable_mcp_tools: false
+model: Gemini Hydrogen (Medium)
 enable_subagent_tools: false
 ---
 

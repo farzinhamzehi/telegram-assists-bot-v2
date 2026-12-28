@@ -6,6 +6,8 @@ Because Antigravity's `define_subagent` tool registers custom subagent types **p
 
 ## Roster
 
+> **Mandatory Subagent Model Rule:** Every `invoke_subagent` call for any specialist (`codehub-researcher`, `codehub-writer`, `codehub-editor-rtl`, `codehub-visuals`, `codehub-qa-publisher`, or nested `image-generator`) **MUST** pass `Model: "Gemini Hydrogen (Medium)"` under all conditions — **never** `"inherit"` and never fall back to another model.
+
 | Subagent Name | Role | Write Tools | Subagent Tools | Owns |
 | :--- | :--- | :---: | :---: | :--- |
 | `codehub-researcher` | Discovery & Research Specialist | Yes | No | `topic-discovery`, `content-planning`, `content-research` |

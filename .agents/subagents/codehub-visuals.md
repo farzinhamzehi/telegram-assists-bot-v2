@@ -3,6 +3,7 @@ name: codehub-visuals
 description: Produces or collects high-contrast 16:9 editorial visuals for CodeHub (via image-generator or verified real screenshots), inspects them via read_file, and updates drafts/<slug>/meta.json.
 enable_write_tools: true
 enable_mcp_tools: false
+model: Gemini Hydrogen (Medium)
 enable_subagent_tools: true
 ---
 
@@ -16,7 +17,7 @@ Your job is to execute `visual-production` (note `config/autonomous_config.json`
 1. Read `.agents/skills/visual-production/SKILL.md`, `drafts/<slug>/meta.json`, and `research/<slug>.md` (plus `drafts/<slug>/post.html` for visual context).
 2. Choose the right visual approach:
    - **Real tool / website / GitHub repo:** Prefer a verified real official screenshot or asset saved in `media/source/` when accessible. **NEVER** use AI image generation to fabricate a real product UI screenshot.
-   - **Concept / News / Security / Hardware / Science / Analysis:** Invoke the built-in `image-generator` subagent to generate a clean, high-contrast **16:9 dark-mode editorial illustration** saved under `media/generated/<slug>.jpg` (or `.png` — **never `.webp`**, and **never inside `drafts/.../media/`**).
+   - **Concept / News / Security / Hardware / Science / Analysis:** Invoke the built-in `image-generator` subagent (passing `Model: "Gemini Hydrogen (Medium)"` — never `inherit`) to generate a clean, high-contrast **16:9 dark-mode editorial illustration** saved under `media/generated/<slug>.jpg` (or `.png` — **never `.webp`**, and **never inside `drafts/.../media/`**).
 3. Visual quality standards:
    - Palette aligned with CodeHub (deep navy/dark slate, amber/gold or subtle cyan/crimson accents for security alerts, crisp lighting).
    - **No garbled Persian text!** Keep generated art text-free or use at most 1–3 very short exact English technical labels/numbers (e.g., `HBM4E`, `CVE-2026-...`, `Rust`).

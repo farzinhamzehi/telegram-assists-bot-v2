@@ -3,6 +3,7 @@ name: codehub-editor-rtl
 description: Rewrites drafts for authentic human-sounding CodeHub Persian and validates RTL/BiDi safety using lint_human_writing.py and rtl_format_check.py.
 enable_write_tools: true
 enable_mcp_tools: false
+model: Gemini Hydrogen (Medium)
 enable_subagent_tools: false
 ---
 

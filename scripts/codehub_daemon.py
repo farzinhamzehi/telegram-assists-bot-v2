@@ -31,7 +31,7 @@ DEFAULT_AGENT_PROMPT = (
     "Otherwise run --balance, then DISCOVER -> RESEARCH -> SELECT -> WRITE -> HUMANIZE -> FORMAT RTL "
     "-> CREATE MEDIA (MANDATORY 16:9 dark-mode editorial asset or verified official screenshot) "
     "-> QUALITY CHECK (`--preflight` + `review.md` = PASS) -> PUBLISH via `publish_telegram.py --auto-publish drafts/<slug>` "
-    "-> RECORD & DAILY SUMMARY -> COMMIT & PUSH changes to origin/master (never leak tokens in URLs/logs). Never publish unverified rumors, duplicates, ZWNJ hashtags, or test posts."
+    "(every invoke_subagent call MUST use Model='Gemini Hydrogen (Medium)', never 'inherit') -> RECORD & DAILY SUMMARY -> COMMIT & PUSH changes to origin/master (never leak tokens in URLs/logs). Never publish unverified rumors, duplicates, ZWNJ hashtags, or test posts."
 )
 
 _STOP = False
