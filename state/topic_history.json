@@ -2216,6 +2216,30 @@
       "sha256": "1e93035f14b18a4654a6d596e0822a603cdb90213c2b1ad4133c842810073950",
       "message_id": 473,
       "published_at": "2026-12-28T22:19:39.511972+00:00"
+    },
+    {
+      "slug": "sonicwall-sma1000-cve-2026-152654",
+      "title": "CISA Adds Critical SonicWall SMA1000 Auth Bypass (CVE-2026-152654) to KEV Catalog After Active Exploitation",
+      "category": "Cybersecurity & Privacy",
+      "pillar": "Cybersecurity & Privacy",
+      "audience": "Advanced",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+        "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+      ],
+      "cve_ids": [
+        "CVE-2026-152654"
+      ],
+      "media_paths": [
+        "media/generated/sonicwall-sma1000-cve-2026-152654.png"
+      ],
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sha256": "7f8f94f8b8c4adcd886860d1be61d1e76bb2b9194cf7ef8c49cabe0320df222b",
+      "message_id": 474,
+      "published_at": "2026-12-29T02:17:36.692138+00:00"
     }
   ],
   "rejected": [

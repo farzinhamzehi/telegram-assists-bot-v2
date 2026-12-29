@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-28T22:11:41.645810+00:00",
-  "last_run_completed_at": "2026-12-28T22:19:39.520252+00:00",
-  "last_publish_at": "2026-12-28T22:19:39.520252+00:00",
-  "last_published_slug": "2026-12-28_science-medical-ai-sycophancy-study",
-  "last_message_id": 473,
-  "next_due_at": "2026-12-29T02:19:39.520252+00:00",
+  "last_run_started_at": "2026-12-29T02:11:46.253711+00:00",
+  "last_run_completed_at": "2026-12-29T02:17:36.700519+00:00",
+  "last_publish_at": "2026-12-29T02:17:36.700519+00:00",
+  "last_published_slug": "sonicwall-sma1000-cve-2026-152654",
+  "last_message_id": 474,
+  "next_due_at": "2026-12-29T06:17:36.700519+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 103,
-    "published": 103,
+    "runs": 104,
+    "published": 104,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 16
+    "completed_no_publish": 17
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T00:00:15.108483+00:00",
-      "status": "published",
-      "slug": "2026-12-26_renesas-atom-humanoid-chips",
-      "message_id": 446,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-27T01:01:03.375432+00:00",
-      "status": "quality_failed",
-      "slug": "2026-12-27_anthropic-nasdaq-100",
-      "message_id": null,
-      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
-    },
     {
       "at": "2026-12-27T01:01:14.757214+00:00",
       "status": "quality_failed",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-28_science-medical-ai-sycophancy-study",
       "message_id": 473,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-29T02:17:27.907198+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-29T02:17:36.700519+00:00",
+      "status": "published",
+      "slug": "sonicwall-sma1000-cve-2026-152654",
+      "message_id": 474,
       "detail": "Published via sendPhoto"
     }
   ],
