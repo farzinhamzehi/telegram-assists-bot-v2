@@ -2262,6 +2262,27 @@
       "sha256": "f1ae9feeb78b592061ab461a35773ee89e68083adc0e2b549816d4c31af30730",
       "message_id": 475,
       "published_at": "2026-12-29T06:17:30.751056+00:00"
+    },
+    {
+      "slug": "2026-12-29_telegram-tinyasr-open-source",
+      "title": "Telegram Open-Sources TinyASR On-Device Speech-to-Text Models for 75 Languages Including Persian",
+      "category": "Artificial Intelligence",
+      "pillar": "Artificial Intelligence",
+      "audience": "Intermediate",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://huggingface.co/TelegramMessenger/TinyASR",
+        "https://github.com/dkaraush/tinyasr"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-29_telegram-tinyasr-open-source.png"
+      ],
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sha256": "cc0a5fc7749cb44faf97f8315f057ab18b5caaec5654afd33cb091aa84202e22",
+      "message_id": 476,
+      "published_at": "2026-12-29T09:06:03.854365+00:00"
     }
   ],
   "rejected": [

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "last_run_started_at": "2026-12-29T06:11:46.429379+00:00",
-  "last_run_completed_at": "2026-12-29T06:17:30.758676+00:00",
-  "last_publish_at": "2026-12-29T06:17:30.758676+00:00",
-  "last_published_slug": "2026-12-29_sk-hynix-hbm4e-mass-production",
-  "last_message_id": 475,
-  "next_due_at": "2026-12-29T10:17:30.758676+00:00",
+  "last_run_completed_at": "2026-12-29T09:06:03.863092+00:00",
+  "last_publish_at": "2026-12-29T09:06:03.863092+00:00",
+  "last_published_slug": "2026-12-29_telegram-tinyasr-open-source",
+  "last_message_id": 476,
+  "next_due_at": "2026-12-29T13:06:03.863092+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
     "runs": 105,
-    "published": 105,
+    "published": 106,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
@@ -18,13 +18,6 @@
     "completed_no_publish": 18
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T02:01:07.264448+00:00",
-      "status": "published",
-      "slug": "2026-12-27_mit-quantum-cantilever",
-      "message_id": 448,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-27T03:00:50.177028+00:00",
       "status": "published",
@@ -366,6 +359,13 @@
       "status": "published",
       "slug": "2026-12-29_sk-hynix-hbm4e-mass-production",
       "message_id": 475,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-29T09:06:03.863092+00:00",
+      "status": "published",
+      "slug": "2026-12-29_telegram-tinyasr-open-source",
+      "message_id": 476,
       "detail": "Published via sendPhoto"
     }
   ],
