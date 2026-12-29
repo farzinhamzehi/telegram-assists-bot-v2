@@ -2240,6 +2240,28 @@
       "sha256": "7f8f94f8b8c4adcd886860d1be61d1e76bb2b9194cf7ef8c49cabe0320df222b",
       "message_id": 474,
       "published_at": "2026-12-29T02:17:36.692138+00:00"
+    },
+    {
+      "slug": "2026-12-29_sk-hynix-hbm4e-mass-production",
+      "title": "SK hynix Starts Early Mass Production of 8-High 32GB HBM4E AI Memory",
+      "category": "Hardware & Computing",
+      "pillar": "Hardware & Computing",
+      "audience": "Beginner",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://news.skhynix.com/en/mass-production-hbm4e/",
+        "https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer",
+        "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-29_sk-hynix-hbm4e-mass-production.png"
+      ],
+      "event_date": "2026-12-27",
+      "publication_date": "2026-12-27",
+      "sha256": "f1ae9feeb78b592061ab461a35773ee89e68083adc0e2b549816d4c31af30730",
+      "message_id": 475,
+      "published_at": "2026-12-29T06:17:30.751056+00:00"
     }
   ],
   "rejected": [

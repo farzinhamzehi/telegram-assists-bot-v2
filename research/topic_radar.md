@@ -1,47 +1,34 @@
 # CodeHub Topic Radar (`research/topic_radar.md`)
 
-- **Eligible Ranked Stories:** 4
-- **Filtered / Held Back (Low-Value, Stale, or Unverified):** 1
+- **Eligible Ranked Stories:** 3
+- **Filtered / Held Back (Low-Value, Stale, or Unverified):** 0
 - **Duplicates Merged:** 0
 
 ## Ranked Editorial Candidates
 
-### 1. CISA Adds Critical SonicWall SMA1000 Auth Bypass (CVE-2026-152654) to KEV Catalog After Active Exploitation (Priority: 5.0/5.0)
-- **Category:** Cybersecurity & Privacy | **Target Audience:** `Advanced` | **Format:** Security Alert
-- **Dates:** Published `2026-12-28` | Discovered `2026-12-29`
-- **Scores:** Importance `5/5`, Recency `5/5`, Credibility `Confirmed`
-- **Summary:** CISA added CVE-2026-152654 (CVSS 9.8), an unauthenticated REST API authentication bypass in SonicWall SMA 1000 Series appliances (6210, 7210, 8200v), to its Known Exploited Vulnerabilities catalog on December 28, 2026.
-- **Why It Matters:** Perimeter VPN/access appliances are prime initial-access targets for ransomware and espionage groups; exposed management ports allow full config read/modify and potential OS takeover if SSH is reachable.
-- **Editorial Angle:** Technical breakdown of the CWE-288 REST API bypass on port 8443, affected firmware 12.4.3-03670 and older, upgrade path to 12.4.3-04052+, and compromise hunting steps.
-- **Sources:** https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog, https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE
-
-### 2. HaloPSA 'Halo2Shell' Unauthenticated RCE Exploit Chain Forces Cloud Shutdown and Urgent Self-Hosted Patching (Priority: 5.0/5.0)
-- **Category:** Cybersecurity & Privacy | **Target Audience:** `Advanced` | **Format:** Security Alert
+### 1. SK hynix Starts Early Mass Production of 8-High 32GB HBM4E AI Memory (Priority: 5.0/5.0)
+- **Category:** Hardware & Computing | **Target Audience:** `Beginner` | **Format:** Technical Explainer
 - **Dates:** Published `2026-12-27` | Discovered `2026-12-29`
 - **Scores:** Importance `5/5`, Recency `5/5`, Credibility `Confirmed`
-- **Summary:** Security researcher Sean Bales publicly disclosed the Halo2Shell unauthenticated RCE chain on December 27, 2026, chaining SQL injection in /api/tickets with admin API key forgery and wkhtmltoimage execution to reach SYSTEM.
-- **Why It Matters:** PSA platforms hold RMM and Microsoft 365 credentials for MSPs' downstream clients, making a single unauthenticated RCE a massive supply-chain risk.
-- **Editorial Angle:** Explain the 3-step Halo2Shell exploit chain and why self-hosted MSP instances require immediate patching and firewall isolation.
-- **Sources:** https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html
+- **Summary:** SK hynix announced on December 27, 2026 that it completed development and began early mass production of 8-High 32GB HBM4E high-bandwidth memory for AI accelerators, delivering over 16 Gbps per pin and more than 20% better power efficiency than HBM4.
+- **Why It Matters:** High-bandwidth memory is one of the tightest bottlenecks in AI chip scaling; pulling 8-layer HBM4E production forward lets chipmakers qualify next-generation AI accelerators earlier while stretching scarce DRAM wafers further than 12-layer stacks.
+- **Editorial Angle:** Explain in accessible terms what HBM memory is inside AI chips, what SK hynix achieved with 8-High 32GB HBM4E (16+ Gbps/pin, >20% lower power), why shifting from 12-layer to 8-layer helps stretch supply, and note analyst caveats that initial output is for customer qualification.
+- **Sources:** https://news.skhynix.com/en/mass-production-hbm4e/, https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply, https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer
 
-### 3. Intel Secures Up to $22B in Non-Binding Commitments from ByteDance, Alibaba, and Tencent for Crescent Island (D270) AI Accelerators (Priority: 4.48/5.0)
-- **Category:** Hardware & Computing | **Target Audience:** `Beginner` | **Format:** Industry Analysis
-- **Dates:** Published `2026-12-22` | Discovered `2026-12-29`
-- **Scores:** Importance `5/5`, Recency `4/5`, Credibility `Reported`
-- **Summary:** Major Chinese tech firms (ByteDance, Alibaba, Tencent) reportedly gave non-binding commitments for over 2 million Intel Crescent Island (GPU D270) AI inference accelerators priced at $8,000–$11,000 per chip, using high-capacity LPDDR5X memory instead of HBM.
-- **Why It Matters:** Shows how AI inference hardware is shifting away from scarce HBM toward high-capacity LPDDR5X memory, while export restrictions on Nvidia create a rare $16B–$22B opening for Intel's data center GPU business ahead of Q2 2027 mass production.
-- **Editorial Angle:** Explain why AI inference chips need memory capacity more than raw training speed, how Intel's LPDDR5X design sidesteps HBM bottlenecks, and why non-binding commitments still face export-control risks.
-- **Sources:** https://www.techtarget.com/news/intel-reportedly-lands-up-to-22b-in-china-ai-chip-commitments/886619/, https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion
+### 2. AWS Launches Amazon Bedrock Managed Agents for OpenAI in Preview (Priority: 4.45/5.0)
+- **Category:** Technology Companies & Industry | **Target Audience:** `Intermediate` | **Format:** Industry Analysis
+- **Dates:** Published `2026-12-28` | Discovered `2026-12-29`
+- **Scores:** Importance `4/5`, Recency `5/5`, Credibility `Confirmed`
+- **Summary:** AWS introduced Amazon Bedrock Managed Agents for OpenAI in preview on December 28, 2026, running OpenAI's Codex agent harness natively on Bedrock with durable multi-day sessions, context compaction, and AWS IAM / SigV4 authentication.
+- **Why It Matters:** Enterprises no longer have to manage separate OpenAI API keys or self-host long-running agent loops; AWS is embedding OpenAI's agent runtime directly into its cloud governance and IAM perimeter.
+- **Editorial Angle:** Break down the split execution architecture (model inference and state on Bedrock, tool/code execution in customer-controlled compute) and what IAM-authenticated OpenAI agents mean for enterprise cloud adoption.
+- **Sources:** https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/
 
-### 4. Apple Patches Actively Exploited MobileBackup Zero-Day (CVE-2026-145459) in iOS 27.3.1 and iPadOS 27.3.1 (Priority: 4.15/5.0)
-- **Category:** Cybersecurity & Privacy | **Target Audience:** `Beginner` | **Format:** Security Alert
+### 3. AMD Demonstrates 763B DeepSeek V4.1 Flash Running Locally on Ryzen AI Max PRO 400 Agentic PCs (Priority: 4.15/5.0)
+- **Category:** Hardware & Computing | **Target Audience:** `Advanced` | **Format:** Technical Explainer
 - **Dates:** Published `2026-12-21` | Discovered `2026-12-29`
 - **Scores:** Importance `4/5`, Recency `4/5`, Credibility `Confirmed`
-- **Summary:** Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21, 2026 to fix CVE-2026-145459, a MobileBackup SQLite database processing flaw actively exploited in targeted attacks and discovered by OpenAI's Maddie Stone and Citizen Lab's Bill Marczak.
-- **Why It Matters:** Demonstrates ongoing spyware targeting of iOS backup subsystems and why users should immediately install point security updates.
-- **Editorial Angle:** Clear explanation of how crafted backup databases trigger code execution and why updating to iOS/iPadOS 27.3.1 immediately matters.
-- **Sources:** https://support.apple.com/en-us/150281
-
-## Filtered / Held-Back Items
-
-- **Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with Adaptive Thinking and 3D Builds** (Artificial Intelligence, Importance `4/5`, `Confirmed`): *No valid canonical source URLs: Generic homepage URL is not a valid article source (anthropic.com): https://www.anthropic.com*
+- **Summary:** AMD showed DeepSeek V4.1 Flash (763B total parameters) running locally on a single Ryzen AI Max PRO 400 workstation with 192GB unified memory by offloading its 196B Engram lookup table to an NVMe SSD.
+- **Why It Matters:** Demonstrates how unified memory plus NVMe offloading can bring frontier-scale Mixture-of-Experts models with 256K context onto desktop workstations without multi-GPU server racks.
+- **Editorial Angle:** Explain the architecture trick behind running a 763B MoE + Engram model on a single client APU using dynamic 2-bit quantization and deterministic NVMe SSD lookups.
+- **Sources:** https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html

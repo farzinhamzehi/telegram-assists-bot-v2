@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-29T02:11:46.253711+00:00",
-  "last_run_completed_at": "2026-12-29T02:17:36.700519+00:00",
-  "last_publish_at": "2026-12-29T02:17:36.700519+00:00",
-  "last_published_slug": "sonicwall-sma1000-cve-2026-152654",
-  "last_message_id": 474,
-  "next_due_at": "2026-12-29T06:17:36.700519+00:00",
+  "last_run_started_at": "2026-12-29T06:11:46.429379+00:00",
+  "last_run_completed_at": "2026-12-29T06:17:30.758676+00:00",
+  "last_publish_at": "2026-12-29T06:17:30.758676+00:00",
+  "last_published_slug": "2026-12-29_sk-hynix-hbm4e-mass-production",
+  "last_message_id": 475,
+  "next_due_at": "2026-12-29T10:17:30.758676+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 104,
-    "published": 104,
+    "runs": 105,
+    "published": 105,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 17
+    "completed_no_publish": 18
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T01:01:14.757214+00:00",
-      "status": "quality_failed",
-      "slug": "2026-12-27_anthropic-nasdaq-100",
-      "message_id": null,
-      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
-    },
-    {
-      "at": "2026-12-27T01:01:26.985501+00:00",
-      "status": "published",
-      "slug": "2026-12-27_anthropic-nasdaq-100",
-      "message_id": 447,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-27T02:01:07.264448+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "sonicwall-sma1000-cve-2026-152654",
       "message_id": 474,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-29T06:17:28.151512+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-29T06:17:30.758676+00:00",
+      "status": "published",
+      "slug": "2026-12-29_sk-hynix-hbm4e-mass-production",
+      "message_id": 475,
       "detail": "Published via sendPhoto"
     }
   ],

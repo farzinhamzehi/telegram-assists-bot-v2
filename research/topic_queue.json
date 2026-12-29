@@ -1,110 +1,68 @@
 {
   "ranked": [
     {
-      "topic_title": "CISA Adds Critical SonicWall SMA1000 Auth Bypass (CVE-2026-152654) to KEV Catalog After Active Exploitation",
-      "category": "Cybersecurity & Privacy",
-      "discovery_date": "2026-12-29",
-      "original_publication_date": "2026-12-28",
-      "source_links": [
-        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-        "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
-      ],
-      "short_explanation": "CISA added CVE-2026-152654 (CVSS 9.8), an unauthenticated REST API authentication bypass in SonicWall SMA 1000 Series appliances (6210, 7210, 8200v), to its Known Exploited Vulnerabilities catalog on December 28, 2026.",
-      "why_it_matters": "Perimeter VPN/access appliances are prime initial-access targets for ransomware and espionage groups; exposed management ports allow full config read/modify and potential OS takeover if SSH is reachable.",
-      "importance_score": 5,
-      "recency_score": 5,
-      "credibility_status": "Confirmed",
-      "recommended_format": "Security Alert",
-      "target_audience": "Advanced",
-      "suggested_editorial_angle": "Technical breakdown of the CWE-288 REST API bypass on port 8443, affected firmware 12.4.3-03670 and older, upgrade path to 12.4.3-04052+, and compromise hunting steps.",
-      "priority_score": 5.0,
-      "publishable": true,
-      "filter_reason": "Eligible for editorial selection"
-    },
-    {
-      "topic_title": "HaloPSA 'Halo2Shell' Unauthenticated RCE Exploit Chain Forces Cloud Shutdown and Urgent Self-Hosted Patching",
-      "category": "Cybersecurity & Privacy",
+      "topic_title": "SK hynix Starts Early Mass Production of 8-High 32GB HBM4E AI Memory",
+      "category": "Hardware & Computing",
       "discovery_date": "2026-12-29",
       "original_publication_date": "2026-12-27",
       "source_links": [
-        "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        "https://news.skhynix.com/en/mass-production-hbm4e/",
+        "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+        "https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer"
       ],
-      "short_explanation": "Security researcher Sean Bales publicly disclosed the Halo2Shell unauthenticated RCE chain on December 27, 2026, chaining SQL injection in /api/tickets with admin API key forgery and wkhtmltoimage execution to reach SYSTEM.",
-      "why_it_matters": "PSA platforms hold RMM and Microsoft 365 credentials for MSPs' downstream clients, making a single unauthenticated RCE a massive supply-chain risk.",
+      "short_explanation": "SK hynix announced on December 27, 2026 that it completed development and began early mass production of 8-High 32GB HBM4E high-bandwidth memory for AI accelerators, delivering over 16 Gbps per pin and more than 20% better power efficiency than HBM4.",
+      "why_it_matters": "High-bandwidth memory is one of the tightest bottlenecks in AI chip scaling; pulling 8-layer HBM4E production forward lets chipmakers qualify next-generation AI accelerators earlier while stretching scarce DRAM wafers further than 12-layer stacks.",
       "importance_score": 5,
       "recency_score": 5,
       "credibility_status": "Confirmed",
-      "recommended_format": "Security Alert",
-      "target_audience": "Advanced",
-      "suggested_editorial_angle": "Explain the 3-step Halo2Shell exploit chain and why self-hosted MSP instances require immediate patching and firewall isolation.",
+      "recommended_format": "Technical Explainer",
+      "target_audience": "Beginner",
+      "suggested_editorial_angle": "Explain in accessible terms what HBM memory is inside AI chips, what SK hynix achieved with 8-High 32GB HBM4E (16+ Gbps/pin, >20% lower power), why shifting from 12-layer to 8-layer helps stretch supply, and note analyst caveats that initial output is for customer qualification.",
       "priority_score": 5.0,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Intel Secures Up to $22B in Non-Binding Commitments from ByteDance, Alibaba, and Tencent for Crescent Island (D270) AI Accelerators",
-      "category": "Hardware & Computing",
+      "topic_title": "AWS Launches Amazon Bedrock Managed Agents for OpenAI in Preview",
+      "category": "Technology Companies & Industry",
       "discovery_date": "2026-12-29",
-      "original_publication_date": "2026-12-22",
+      "original_publication_date": "2026-12-28",
       "source_links": [
-        "https://www.techtarget.com/news/intel-reportedly-lands-up-to-22b-in-china-ai-chip-commitments/886619/",
-        "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion"
+        "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
       ],
-      "short_explanation": "Major Chinese tech firms (ByteDance, Alibaba, Tencent) reportedly gave non-binding commitments for over 2 million Intel Crescent Island (GPU D270) AI inference accelerators priced at $8,000–$11,000 per chip, using high-capacity LPDDR5X memory instead of HBM.",
-      "why_it_matters": "Shows how AI inference hardware is shifting away from scarce HBM toward high-capacity LPDDR5X memory, while export restrictions on Nvidia create a rare $16B–$22B opening for Intel's data center GPU business ahead of Q2 2027 mass production.",
-      "importance_score": 5,
-      "recency_score": 4,
-      "credibility_status": "Reported",
+      "short_explanation": "AWS introduced Amazon Bedrock Managed Agents for OpenAI in preview on December 28, 2026, running OpenAI's Codex agent harness natively on Bedrock with durable multi-day sessions, context compaction, and AWS IAM / SigV4 authentication.",
+      "why_it_matters": "Enterprises no longer have to manage separate OpenAI API keys or self-host long-running agent loops; AWS is embedding OpenAI's agent runtime directly into its cloud governance and IAM perimeter.",
+      "importance_score": 4,
+      "recency_score": 5,
+      "credibility_status": "Confirmed",
       "recommended_format": "Industry Analysis",
-      "target_audience": "Beginner",
-      "suggested_editorial_angle": "Explain why AI inference chips need memory capacity more than raw training speed, how Intel's LPDDR5X design sidesteps HBM bottlenecks, and why non-binding commitments still face export-control risks.",
-      "priority_score": 4.48,
+      "target_audience": "Intermediate",
+      "suggested_editorial_angle": "Break down the split execution architecture (model inference and state on Bedrock, tool/code execution in customer-controlled compute) and what IAM-authenticated OpenAI agents mean for enterprise cloud adoption.",
+      "priority_score": 4.45,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Apple Patches Actively Exploited MobileBackup Zero-Day (CVE-2026-145459) in iOS 27.3.1 and iPadOS 27.3.1",
-      "category": "Cybersecurity & Privacy",
+      "topic_title": "AMD Demonstrates 763B DeepSeek V4.1 Flash Running Locally on Ryzen AI Max PRO 400 Agentic PCs",
+      "category": "Hardware & Computing",
       "discovery_date": "2026-12-29",
       "original_publication_date": "2026-12-21",
       "source_links": [
-        "https://support.apple.com/en-us/150281"
+        "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html"
       ],
-      "short_explanation": "Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21, 2026 to fix CVE-2026-145459, a MobileBackup SQLite database processing flaw actively exploited in targeted attacks and discovered by OpenAI's Maddie Stone and Citizen Lab's Bill Marczak.",
-      "why_it_matters": "Demonstrates ongoing spyware targeting of iOS backup subsystems and why users should immediately install point security updates.",
+      "short_explanation": "AMD showed DeepSeek V4.1 Flash (763B total parameters) running locally on a single Ryzen AI Max PRO 400 workstation with 192GB unified memory by offloading its 196B Engram lookup table to an NVMe SSD.",
+      "why_it_matters": "Demonstrates how unified memory plus NVMe offloading can bring frontier-scale Mixture-of-Experts models with 256K context onto desktop workstations without multi-GPU server racks.",
       "importance_score": 4,
       "recency_score": 4,
       "credibility_status": "Confirmed",
-      "recommended_format": "Security Alert",
-      "target_audience": "Beginner",
-      "suggested_editorial_angle": "Clear explanation of how crafted backup databases trigger code execution and why updating to iOS/iPadOS 27.3.1 immediately matters.",
+      "recommended_format": "Technical Explainer",
+      "target_audience": "Advanced",
+      "suggested_editorial_angle": "Explain the architecture trick behind running a 763B MoE + Engram model on a single client APU using dynamic 2-bit quantization and deterministic NVMe SSD lookups.",
       "priority_score": 4.15,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     }
   ],
-  "filtered": [
-    {
-      "topic_title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with Adaptive Thinking and 3D Builds",
-      "category": "Artificial Intelligence",
-      "discovery_date": "2026-12-29",
-      "original_publication_date": "2026-12-21",
-      "source_links": [
-        "https://www.anthropic.com",
-        "https://techcrunch.com"
-      ],
-      "short_explanation": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21, 2026, introducing always-on adaptive thinking for long-running coding agents and a new 3D Builds artifact type.",
-      "why_it_matters": "Pushes agentic coding and spatial/CAD artifact generation forward while making Sonnet 5.6 the new free-tier default.",
-      "importance_score": 4,
-      "recency_score": 4,
-      "credibility_status": "Confirmed",
-      "recommended_format": "Breaking Tech News",
-      "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Highlight practical developer impact of Opus 5.6 adaptive thinking and 3D Builds.",
-      "priority_score": 4.15,
-      "publishable": false,
-      "filter_reason": "No valid canonical source URLs: Generic homepage URL is not a valid article source (anthropic.com): https://www.anthropic.com"
-    }
-  ],
+  "filtered": [],
   "duplicates_merged": 0
 }
