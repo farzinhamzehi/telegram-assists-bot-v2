@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-29_telegram-tinyasr-open-source",
+  "title": "Telegram Open-Sources TinyASR On-Device Speech-to-Text Models for 75 Languages Including Persian",
+  "category": "Artificial Intelligence",
+  "pillar": "Artificial Intelligence",
+  "audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 678,
+  "rendered_utf16": 679,
+  "media_paths": [
+    "media/generated/2026-12-29_telegram-tinyasr-open-source.png"
+  ],
+  "sha256": "cc0a5fc7749cb44faf97f8315f057ab18b5caaec5654afd33cb091aa84202e22",
+  "prepared_at": "2026-12-29T09:06:03.854365+00:00",
+  "mode": "autonomous"
+}
