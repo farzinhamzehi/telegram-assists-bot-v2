@@ -2305,6 +2305,27 @@
       "sha256": "0cdba28b4a2a563116435fc424826949d262e937c82b313da1ca98d3878c4e81",
       "message_id": 477,
       "published_at": "2026-12-29T10:18:08.825610+00:00"
+    },
+    {
+      "slug": "github-secret-scanning-anthropic-baseten",
+      "title": "GitHub Secret Scanning Expands to Anthropic OAuth Tokens and Baseten API Keys with Default Push Protection",
+      "category": "Software Development & Programming",
+      "pillar": "Software Development & Programming",
+      "audience": "Beginner",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+        "https://docs.github.com/en/code-security/reference/secret-security/supported-secret-scanning-patterns"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/github-secret-scanning-anthropic-baseten.png"
+      ],
+      "event_date": "2026-12-26",
+      "publication_date": "2026-12-26",
+      "sha256": "e2ef9fb9925dd22bd84fc1ab80e26de8a3a66dd054c91cb1a78944cbcf615d8a",
+      "message_id": 478,
+      "published_at": "2026-12-29T14:17:37.642990+00:00"
     }
   ],
   "rejected": [

@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-29T10:11:49.792049+00:00",
-  "last_run_completed_at": "2026-12-29T10:18:08.834534+00:00",
-  "last_publish_at": "2026-12-29T10:18:08.834534+00:00",
-  "last_published_slug": "2026-12-29_anthropic-lean4-quantum-topology",
-  "last_message_id": 477,
-  "next_due_at": "2026-12-29T14:18:08.834534+00:00",
+  "last_run_started_at": "2026-12-29T14:11:52.498881+00:00",
+  "last_run_completed_at": "2026-12-29T14:17:37.651753+00:00",
+  "last_publish_at": "2026-12-29T14:17:37.651753+00:00",
+  "last_published_slug": "github-secret-scanning-anthropic-baseten",
+  "last_message_id": 478,
+  "next_due_at": "2026-12-29T18:17:37.651753+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 106,
-    "published": 106,
+    "runs": 107,
+    "published": 107,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 19
+    "completed_no_publish": 20
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T04:00:50.576053+00:00",
-      "status": "published",
-      "slug": "2026-12-27_sk-hynix-hbm4e-mass-production",
-      "message_id": 450,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-27T05:00:48.404923+00:00",
-      "status": "quality_failed",
-      "slug": "2026-12-27_epoch-ai-laptop-open-models-lag",
-      "message_id": null,
-      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
-    },
     {
       "at": "2026-12-27T05:01:04.900087+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-29_anthropic-lean4-quantum-topology",
       "message_id": 477,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-29T14:17:35.208955+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-29T14:17:37.651753+00:00",
+      "status": "published",
+      "slug": "github-secret-scanning-anthropic-baseten",
+      "message_id": 478,
       "detail": "Published via sendPhoto"
     }
   ],
