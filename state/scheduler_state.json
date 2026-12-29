@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-29T06:11:46.429379+00:00",
-  "last_run_completed_at": "2026-12-29T06:17:30.758676+00:00",
-  "last_publish_at": "2026-12-29T06:17:30.758676+00:00",
-  "last_published_slug": "2026-12-29_sk-hynix-hbm4e-mass-production",
-  "last_message_id": 475,
-  "next_due_at": "2026-12-29T10:17:30.758676+00:00",
+  "last_run_started_at": "2026-12-29T10:11:49.792049+00:00",
+  "last_run_completed_at": "2026-12-29T10:18:08.834534+00:00",
+  "last_publish_at": "2026-12-29T10:18:08.834534+00:00",
+  "last_published_slug": "2026-12-29_anthropic-lean4-quantum-topology",
+  "last_message_id": 477,
+  "next_due_at": "2026-12-29T14:18:08.834534+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 105,
-    "published": 105,
+    "runs": 106,
+    "published": 106,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 18
+    "completed_no_publish": 19
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T02:01:07.264448+00:00",
-      "status": "published",
-      "slug": "2026-12-27_mit-quantum-cantilever",
-      "message_id": 448,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-27T03:00:50.177028+00:00",
-      "status": "published",
-      "slug": "2026-12-27_barracuda-esg-cve-2026-151754",
-      "message_id": 449,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-27T04:00:50.576053+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-29_sk-hynix-hbm4e-mass-production",
       "message_id": 475,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-29T10:18:06.239802+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-29T10:18:08.834534+00:00",
+      "status": "published",
+      "slug": "2026-12-29_anthropic-lean4-quantum-topology",
+      "message_id": 477,
       "detail": "Published via sendPhoto"
     }
   ],
