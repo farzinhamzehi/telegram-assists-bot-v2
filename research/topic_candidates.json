@@ -1,89 +1,72 @@
 [
   {
-    "topic_title": "Senate Democrats Urge DOJ to Scrutinize or Block Nvidia's Nearly $13B Acquisition of Hugging Face",
-    "category": "Technology Companies & Industry",
+    "topic_title": "NASA and CSA Astronauts Complete Third Spacewalk to Restore ISS Cooling Loop B",
+    "category": "Science & Emerging Technologies",
     "discovery_date": "2026-12-29",
-    "original_publication_date": "2026-12-21",
+    "original_publication_date": "2026-12-29",
     "source_links": [
-      "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
-      "https://gizmodo.com/leading-dems-urge-doj-to-consider-blocking-nvidias-acquisition-of-hugging-face-2000854846"
+      "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+      "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+      "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/"
     ],
-    "short_explanation": "Four senior Senate Democrats (Elizabeth Warren, Chuck Schumer, Maria Cantwell, and Adam Schiff) sent an official letter to the DOJ Antitrust Division urging it to closely scrutinize and potentially block Nvidia's nearly $13 billion acquisition of open-source AI platform Hugging Face.",
-    "why_it_matters": "Nvidia holds roughly 90% of the high-end data center GPU market, while Hugging Face serves as the primary open-source distribution hub for AI models and datasets. Controlling both hardware and the model marketplace could let Nvidia favor its own chips and raise switching costs for rivals.",
-    "importance_score": 5,
-    "recency_score": 4,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Industry Analysis",
-    "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Explain why incoming Senate committee leaders view Nvidia's ~$13B Hugging Face deal as vertical integration of hardware and AI model distribution, and what it means for open-source AI neutrality."
-  },
-  {
-    "topic_title": "Microsoft CEO Satya Nadella Questions Whether AI Boom Leaves People Better Off in Year-End Essay",
-    "category": "Technology Companies & Industry",
-    "discovery_date": "2026-12-29",
-    "original_publication_date": "2026-12-27",
-    "source_links": [
-      "https://www.aa.com.tr/en/americas/microsoft-ceo-questions-whether-ai-boom-is-leaving-people-better-off/4174427"
-    ],
-    "short_explanation": "In a year-end essay titled 'A Golden Age for the Living,' Microsoft CEO Satya Nadella questioned whether AI scaling laws are genuinely improving daily human lives and called for treating autonomous AI agents as insider risks.",
-    "why_it_matters": "A rare candid tone shift from a Big Tech CEO at the center of AI infrastructure spending, emphasizing real-world utility, economic sustainability, and strict agent governance heading into 2027.",
-    "importance_score": 4,
-    "recency_score": 5,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Industry Analysis",
-    "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Analyze why Nadella's year-end reflection signals a shift from raw model scaling to measurable human benefit and AI agent accountability."
-  },
-  {
-    "topic_title": "Dutch Court Bans Meta Smart Glasses Sales in the Netherlands Over Privacy and AI Training",
-    "category": "Technology Companies & Industry",
-    "discovery_date": "2026-12-29",
-    "original_publication_date": "2026-12-24",
-    "source_links": [
-      "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"
-    ],
-    "short_explanation": "Amsterdam District Court ordered Meta to halt sales of camera-equipped Ray-Ban and Oakley smart glasses in the Netherlands and barred using Dutch residents' captured data for AI training.",
-    "why_it_matters": "Sets a major European GDPR precedent against covertly recording consumer wearables and unconsented AI training data collection.",
+    "short_explanation": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed a 6-hour, 27-minute third emergency spacewalk on December 29, 2026, connecting four ammonia fluid lines to a spare pump module and restoring full dual-loop thermal redundancy to the International Space Station after a December 21 pump failure.",
+    "why_it_matters": "The repair saved the ISS from operating on a single cooling loop without thermal redundancy, demonstrating rapid orbital hardware troubleshooting—including a ground-devised vise-grip workaround for a jammed quick-disconnect clamp—to keep science freezers and life-support systems running safely.",
     "importance_score": 5,
     "recency_score": 5,
     "credibility_status": "Confirmed",
     "recommended_format": "Breaking Tech News",
-    "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Already covered in 2026-12-24_meta-smart-glasses-banned-netherlands; kept for discovery log."
+    "target_audience": "Beginner",
+    "suggested_editorial_angle": "Explain how the ISS dual-loop ammonia thermal control system works, why losing Loop B forced non-essential science shutdowns, and how ground engineers and astronauts resolved a stuck valve across three spacewalks."
   },
   {
-    "topic_title": "Ruby 4.1.0 Released with Production-Ready ZJIT Compiler and Post-Quantum Cryptography",
-    "category": "Software Development & Programming",
+    "topic_title": "Intel Lands Reported $16B-$22B in China Commitments for Crescent Island (D270) AI Inference GPU",
+    "category": "Hardware & Computing",
     "discovery_date": "2026-12-29",
-    "original_publication_date": "2026-12-25",
+    "original_publication_date": "2026-12-22",
     "source_links": [
-      "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
+      "https://www.techtarget.com/news/intel-reportedly-lands-up-to-22b-in-china-ai-chip-commitments/886619/"
     ],
-    "short_explanation": "Ruby 4.1.0 shipped on December 25 with production-ready ZJIT, 16% lower memory usage on railsbench, per-Ractor GC, and OpenSSL 3.5+ post-quantum cryptography support.",
-    "why_it_matters": "Major performance, memory, and security milestone for Ruby production workloads.",
+    "short_explanation": "Chinese hyperscalers including ByteDance, Alibaba, and Tencent reportedly made non-binding commitments for over 2 million units of Intel's upcoming Xe3P-based Crescent Island (D270) inference GPU featuring 160 GB LPDDR5X memory.",
+    "why_it_matters": "Unlike HBM-heavy accelerators, Intel's LPDDR5X-based 350W PCIe card targets memory-capacity-bound LLM inference and agentic workloads while navigating tightening U.S. export rules.",
+    "importance_score": 4,
+    "recency_score": 3,
+    "credibility_status": "Reported",
+    "recommended_format": "Industry Analysis",
+    "target_audience": "Advanced",
+    "suggested_editorial_angle": "Compare LPDDR5X high-capacity inference cards vs HBM-based GPUs for long-context and agentic serving, alongside export-control uncertainty."
+  },
+  {
+    "topic_title": "Anthropic Removes Hidden Device-Fingerprinting Module from Claude Desktop After Backlash",
+    "category": "Artificial Intelligence",
+    "discovery_date": "2026-12-29",
+    "original_publication_date": "2026-12-28",
+    "source_links": [
+      "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+    ],
+    "short_explanation": "Anthropic disabled and removed a quiet fraud-prevention test in Claude Desktop and mobile apps that scanned device identifiers, hardware specs, and network/security settings between December 15 and 27.",
+    "why_it_matters": "Raises major trust and transparency questions around local AI desktop clients collecting system telemetry without explicit user disclosure.",
     "importance_score": 4,
     "recency_score": 5,
     "credibility_status": "Confirmed",
-    "recommended_format": "Technical Explainer",
-    "target_audience": "Intermediate",
-    "suggested_editorial_angle": "Already covered in 2026-12-25_ruby-4-1-0-christmas-release; kept for discovery log."
+    "recommended_format": "Breaking Tech News",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "Detail what telemetry was collected, why Anthropic pulled it, and what developers should check in desktop AI client privacy policies."
   },
   {
-    "topic_title": "FTC and DOJ Issue Joint Policy Statement Targeting AI 'Reverse Acquihires'",
+    "topic_title": "Dutch Court Bans Meta AI Smart Glasses Sales Over GDPR Consent Violations",
     "category": "Technology Companies & Industry",
     "discovery_date": "2026-12-29",
-    "original_publication_date": "2026-12-17",
+    "original_publication_date": "2026-12-24",
     "source_links": [
-      "https://www.natlawreview.com"
+      "https://labs.cloudsecurityalliance.org/research/csa-research-note-dutch-meta-glasses-ruling-ai-wearables-gdp/"
     ],
-    "short_explanation": "The FTC and DOJ Antitrust Division issued joint guidance clarifying that AI license-and-hire deals may trigger mandatory Hart-Scott-Rodino merger review.",
-    "why_it_matters": "Closes a major regulatory loophole used by Big Tech firms to absorb AI startup teams and IP without formal M&A filings.",
+    "short_explanation": "An Amsterdam District Court interim relief judge barred Meta from selling AI camera glasses in the Netherlands and processing captured Dutch audio/images for AI training without a valid GDPR basis.",
+    "why_it_matters": "Sets a major European regulatory precedent for always-on wearable cameras feeding multimodal AI training pipelines.",
     "importance_score": 4,
-    "recency_score": 3,
+    "recency_score": 4,
     "credibility_status": "Confirmed",
     "recommended_format": "Industry Analysis",
     "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Stale (>10 days old, Dec 17) compared to Dec 21-27 stories."
+    "suggested_editorial_angle": "Examine the GDPR tension between wearable AI cameras recording bystanders and model training pipelines."
   }
 ]

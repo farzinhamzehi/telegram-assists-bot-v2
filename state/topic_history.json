@@ -2347,6 +2347,28 @@
       "sha256": "2f6c5e618b1a56f2791c948175726620480ba88d5e09d3906838d0c4c49888b4",
       "message_id": 479,
       "published_at": "2026-12-29T18:17:54.536787+00:00"
+    },
+    {
+      "slug": "nasa-iss-cooling-loop-b-spacewalk-repair",
+      "title": "NASA and CSA Astronauts Complete Third Spacewalk to Restore ISS Cooling Loop B",
+      "category": "Science & Emerging Technologies",
+      "pillar": "Science & Emerging Technologies",
+      "audience": "Beginner",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+        "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+        "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/source/nasa-iss-cooling-loop-b-spacewalk-repair.jpg"
+      ],
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sha256": "56e8a82a64b36234f9a92800df154a3d25be25a3656564f5c8de8494f218c6dc",
+      "message_id": 480,
+      "published_at": "2026-12-29T22:17:55.814465+00:00"
     }
   ],
   "rejected": [

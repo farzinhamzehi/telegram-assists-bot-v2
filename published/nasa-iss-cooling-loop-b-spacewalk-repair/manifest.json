@@ -1,0 +1,19 @@
+{
+  "slug": "nasa-iss-cooling-loop-b-spacewalk-repair",
+  "title": "NASA and CSA Astronauts Complete Third Spacewalk to Restore ISS Cooling Loop B",
+  "category": "Science & Emerging Technologies",
+  "pillar": "Science & Emerging Technologies",
+  "audience": "Beginner",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 671,
+  "rendered_utf16": 672,
+  "media_paths": [
+    "media/source/nasa-iss-cooling-loop-b-spacewalk-repair.jpg"
+  ],
+  "sha256": "56e8a82a64b36234f9a92800df154a3d25be25a3656564f5c8de8494f218c6dc",
+  "prepared_at": "2026-12-29T22:17:55.814465+00:00",
+  "mode": "autonomous"
+}

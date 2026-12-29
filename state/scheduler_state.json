@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-29T18:11:59.405617+00:00",
-  "last_run_completed_at": "2026-12-29T18:17:54.546309+00:00",
-  "last_publish_at": "2026-12-29T18:17:54.546309+00:00",
-  "last_published_slug": "2026-12-29_senate-urges-doj-block-nvidia-huggingface",
-  "last_message_id": 479,
-  "next_due_at": "2026-12-29T22:17:54.546309+00:00",
+  "last_run_started_at": "2026-12-29T22:12:00.820349+00:00",
+  "last_run_completed_at": "2026-12-29T22:17:55.824709+00:00",
+  "last_publish_at": "2026-12-29T22:17:55.824709+00:00",
+  "last_published_slug": "nasa-iss-cooling-loop-b-spacewalk-repair",
+  "last_message_id": 480,
+  "next_due_at": "2026-12-30T02:17:55.824709+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 108,
-    "published": 108,
+    "runs": 109,
+    "published": 109,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 21
+    "completed_no_publish": 22
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T07:00:19.553917+00:00",
-      "status": "published",
-      "slug": "2026-12-27_rozz-games-ai-clone-indie-debate",
-      "message_id": 453,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-27T08:02:13.792569+00:00",
-      "status": "published",
-      "slug": "2026-12-27_tiann-idroid-ios-on-android",
-      "message_id": 454,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-27T09:02:28.419870+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-29_senate-urges-doj-block-nvidia-huggingface",
       "message_id": 479,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-29T22:17:53.526262+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-29T22:17:55.824709+00:00",
+      "status": "published",
+      "slug": "nasa-iss-cooling-loop-b-spacewalk-repair",
+      "message_id": 480,
       "detail": "Published via sendPhoto"
     }
   ],
