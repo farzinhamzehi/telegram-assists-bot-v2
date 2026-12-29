@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-29T14:11:52.498881+00:00",
-  "last_run_completed_at": "2026-12-29T14:17:37.651753+00:00",
-  "last_publish_at": "2026-12-29T14:17:37.651753+00:00",
-  "last_published_slug": "github-secret-scanning-anthropic-baseten",
-  "last_message_id": 478,
-  "next_due_at": "2026-12-29T18:17:37.651753+00:00",
+  "last_run_started_at": "2026-12-29T18:11:59.405617+00:00",
+  "last_run_completed_at": "2026-12-29T18:17:54.546309+00:00",
+  "last_publish_at": "2026-12-29T18:17:54.546309+00:00",
+  "last_published_slug": "2026-12-29_senate-urges-doj-block-nvidia-huggingface",
+  "last_message_id": 479,
+  "next_due_at": "2026-12-29T22:17:54.546309+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 107,
-    "published": 107,
+    "runs": 108,
+    "published": 108,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 20
+    "completed_no_publish": 21
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T05:01:04.900087+00:00",
-      "status": "published",
-      "slug": "2026-12-27_epoch-ai-laptop-open-models-lag",
-      "message_id": 451,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-27T06:01:07.626978+00:00",
-      "status": "published",
-      "slug": "2026-12-27_weavon-v0-3-3-rust-pandoc",
-      "message_id": 452,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-27T07:00:19.553917+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "github-secret-scanning-anthropic-baseten",
       "message_id": 478,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-29T18:17:41.912781+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-29T18:17:54.546309+00:00",
+      "status": "published",
+      "slug": "2026-12-29_senate-urges-doj-block-nvidia-huggingface",
+      "message_id": 479,
       "detail": "Published via sendPhoto"
     }
   ],

@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-29_senate-urges-doj-block-nvidia-huggingface",
+  "title": "Senate Democrats Urge DOJ to Scrutinize or Block Nvidia's Nearly $13B Acquisition of Hugging Face",
+  "category": "Technology Companies & Industry",
+  "pillar": "Technology Companies & Industry",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 631,
+  "rendered_utf16": 632,
+  "media_paths": [
+    "media/generated/2026-12-29_senate-urges-doj-block-nvidia-huggingface.png"
+  ],
+  "sha256": "2f6c5e618b1a56f2791c948175726620480ba88d5e09d3906838d0c4c49888b4",
+  "prepared_at": "2026-12-29T18:17:54.536787+00:00",
+  "mode": "autonomous"
+}

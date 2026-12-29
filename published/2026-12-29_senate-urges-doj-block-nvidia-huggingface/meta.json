@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-29_senate-urges-doj-block-nvidia-huggingface",
+  "title": "Senate Democrats Urge DOJ to Scrutinize or Block Nvidia's Nearly $13B Acquisition of Hugging Face",
+  "category": "Technology Companies & Industry",
+  "template": "templates/14-industry-analysis.md",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-21",
+  "publication_date": "2026-12-21",
+  "research_notes": "research/2026-12-29_senate-urges-doj-block-nvidia-huggingface.md",
+  "sources": [
+    "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+    "https://gizmodo.com/leading-dems-urge-doj-to-consider-blocking-nvidias-acquisition-of-hugging-face-2000854846"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-29_senate-urges-doj-block-nvidia-huggingface.png"
+  ],
+  "created_at": "2026-12-29T18:14:31Z"
+}
