@@ -1,0 +1,22 @@
+{
+  "slug": "openai-codex-cloud-ios-live-previews",
+  "title": "OpenAI Codex Cloud Live Interactive iOS & iPadOS App Previews",
+  "category": "Software Development & Programming",
+  "template": "templates/06-technology-news.md",
+  "audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-28",
+  "publication_date": "2026-12-28",
+  "research_notes": "research/openai-codex-cloud-ios-live-previews.md",
+  "sources": [
+    "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+    "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+    "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/openai-codex-cloud-ios-live-previews.png"
+  ],
+  "created_at": "2026-12-30T14:15:22Z"
+}

@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-30T10:12:13.462960+00:00",
-  "last_run_completed_at": "2026-12-30T10:17:28.844617+00:00",
-  "last_publish_at": "2026-12-30T10:17:28.844617+00:00",
-  "last_published_slug": "2026-12-30_meta-alexandr-wang-ai-apology",
-  "last_message_id": 483,
-  "next_due_at": "2026-12-30T14:17:28.844617+00:00",
+  "last_run_started_at": "2026-12-30T14:12:28.625638+00:00",
+  "last_run_completed_at": "2026-12-30T14:17:58.264100+00:00",
+  "last_publish_at": "2026-12-30T14:17:58.264100+00:00",
+  "last_published_slug": "openai-codex-cloud-ios-live-previews",
+  "last_message_id": 484,
+  "next_due_at": "2026-12-30T18:17:58.264100+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 112,
-    "published": 112,
+    "runs": 113,
+    "published": 113,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 25
+    "completed_no_publish": 26
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T14:01:17.669906+00:00",
-      "status": "published",
-      "slug": "2026-12-27_nsa-cisa-post-quantum-advisory",
-      "message_id": 460,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-27T15:01:04.976892+00:00",
-      "status": "published",
-      "slug": "2026-12-27_fermion-neutrino-2-compression",
-      "message_id": 461,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-27T19:26:20.055028+00:00",
       "status": "failed",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-30_meta-alexandr-wang-ai-apology",
       "message_id": 483,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-30T14:17:56.053787+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-30T14:17:58.264100+00:00",
+      "status": "published",
+      "slug": "openai-codex-cloud-ios-live-previews",
+      "message_id": 484,
       "detail": "Published via sendPhoto"
     }
   ],

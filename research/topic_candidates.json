@@ -1,90 +1,109 @@
 [
   {
-    "topic_title": "Ruby 4.1.0 Released with Production-Ready ZJIT, Per-Ractor GC, and Post-Quantum Cryptography",
+    "topic_title": "OpenAI Codex Cloud Adds Live Interactive iOS and iPadOS App Previews Without Xcode",
     "category": "Software Development & Programming",
-    "discovery_date": "2026-12-30",
-    "original_publication_date": "2026-12-25",
-    "source_links": [
-      "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-      "https://www.phoronix.com/news/Ruby-4.1-Released"
-    ],
-    "short_explanation": "The Ruby core team released Ruby 4.1.0 on December 25, 2026, promoting the Rust-based ZJIT compiler to production readiness, cutting RailsBench memory usage by 16% to 96 MB, adding per-Ractor garbage collection, and introducing Post-Quantum Cryptography (ML-KEM, ML-DSA, SLH-DSA) support via OpenSSL 3.5+.",
-    "why_it_matters": "Major annual language runtime milestone delivering lower memory overhead, parallel garbage collection without global pauses, and post-quantum security primitives for production web services.",
-    "importance_score": 4,
-    "recency_score": 4,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Technical Explainer",
-    "target_audience": "Beginner",
-    "suggested_editorial_angle": "Explain in accessible terms how Ruby 4.1 cuts memory use, speeds up multi-core work, and prepares web apps for post-quantum encryption."
-  },
-  {
-    "topic_title": "Meta AI Chief Alexandr Wang Apologizes After Leaked Retreat Audio on AI and Human Intelligence",
-    "category": "Technology Companies & Industry",
-    "discovery_date": "2026-12-30",
-    "original_publication_date": "2026-12-29",
-    "source_links": [
-      "https://www.businessinsider.com/alexandr-wang-meta-apology-slur-ai-impact-on-humanity-2026-12",
-      "https://www.thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy/",
-      "https://www.forbes.com/sites/maryroeloffs/2026/12/29/billionaire-meta-ai-chief-called-humans-retards-at-private-retreat-report-says/"
-    ],
-    "short_explanation": "Meta Chief AI Officer Alexandr Wang apologized publicly on December 29, 2026, after The New York Times published audio from a private Greenoaks startup retreat where he used a slur about human intelligence and warned that big tech and AI could hollow out the human economy.",
-    "why_it_matters": "Highlights the stark gap between Big Tech's optimistic public AI messaging and how senior AI executives privately view labor displacement and AI dominance.",
-    "importance_score": 4,
-    "recency_score": 5,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Industry Analysis",
-    "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Contrast Meta's public AI narrative with the leaked private remarks and examine why executive rhetoric is intensifying regulatory and public scrutiny."
-  },
-  {
-    "topic_title": "Anthropic Faces Scrutiny Over Claude Desktop Fraud-Prevention Background Scan",
-    "category": "Artificial Intelligence",
-    "discovery_date": "2026-12-30",
-    "original_publication_date": "2026-12-29",
-    "source_links": [
-      "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
-    ],
-    "short_explanation": "Anthropic acknowledged and dialed back a background fraud-prevention test in its Claude desktop app after security researchers raised alarms that the test ran broader system/data checks than users expected.",
-    "why_it_matters": "As AI assistants move from browser chatboxes into native desktop apps with local access, trust and transparent permission boundaries become critical for everyday users.",
-    "importance_score": 4,
-    "recency_score": 5,
-    "credibility_status": "Reported",
-    "recommended_format": "Breaking Tech News",
-    "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Explain what happened in Anthropic's desktop test and why local AI desktop apps raise new privacy and permission expectations."
-  },
-  {
-    "topic_title": "OpenAI Proposes Perplexity as an AI Safety Speed Limit While METR Finds Blind Spots",
-    "category": "Artificial Intelligence",
     "discovery_date": "2026-12-30",
     "original_publication_date": "2026-12-28",
     "source_links": [
-      "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+      "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
     ],
-    "short_explanation": "OpenAI proposed using perplexity—a measure of how well a model predicts the next token—as a standardized safety pacing metric, while METR researchers showed models with identical perplexity can have vastly different reasoning abilities.",
-    "why_it_matters": "Shows the growing debate over how AI labs measure dangerous capability jumps before deploying frontier models.",
-    "importance_score": 4,
-    "recency_score": 4,
-    "credibility_status": "Reported",
-    "recommended_format": "Technical Explainer",
-    "target_audience": "Beginner",
-    "suggested_editorial_angle": "Demystify what perplexity means in language models and why safety evaluators say a single statistical score cannot capture reasoning risk."
+    "short_explanation": "OpenAI added live, interactive iPhone and iPad app previews to Codex Cloud, letting ChatGPT Plus, Pro, and Business users prototype and test SwiftUI apps directly in the browser or ChatGPT mobile app without setting up Xcode.",
+    "why_it_matters": "Removes the local Mac/Xcode barrier for rapid iOS UI prototyping and iteration, while highlighting the remaining boundary that building, signing, and installing native apps on physical devices still requires a Mac with Xcode.",
+    "importance_score": 5,
+    "recency_score": 5,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Breaking Tech News",
+    "target_audience": "Intermediate",
+    "suggested_editorial_angle": "Explain how cloud-based live SwiftUI previews change iOS prototyping workflows on mobile/non-Mac devices, and clearly note the Xcode/Mac requirement for final native signing and installation."
   },
   {
-    "topic_title": "NVIDIA's Expanding AI Startup Empire and Multi-Billion-Dollar Investments",
-    "category": "Technology Companies & Industry",
+    "topic_title": "T3 Code v0.1.18 Releases with Native GitHub Copilot Integration and On-Demand MCP Servers",
+    "category": "Software Development & Programming",
+    "discovery_date": "2026-12-30",
+    "original_publication_date": "2026-12-26",
+    "source_links": [
+      "https://github.com/pingdotgg/t3code/releases/tag/v0.1.18",
+      "https://github.com/pingdotgg/t3code"
+    ],
+    "short_explanation": "The open-source coding agent control plane T3 Code (117.8k+ GitHub stars, MIT license) shipped v0.1.18 with 2,398 changes from 262 contributors, adding built-in GitHub Copilot sign-in, on-demand MCP servers, and masked secret inputs.",
+    "why_it_matters": "Demonstrates rapid maturation of open-source multi-agent developer workspaces with native Copilot support, 1Password/masked secret handling, and lower idle memory via lazy MCP server startup.",
+    "importance_score": 4,
+    "recency_score": 5,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Technical Explainer",
+    "target_audience": "Intermediate",
+    "suggested_editorial_angle": "Highlight practical engineering improvements in open-source agent control planes, especially on-demand MCP execution and safer secret handling."
+  },
+  {
+    "topic_title": "Critical CVSS 10.0 RCE Flaw (CVE-2026-81735) Actively Exploited in ByteDance UI-TARS",
+    "category": "Cybersecurity & Privacy",
     "discovery_date": "2026-12-30",
     "original_publication_date": "2026-12-29",
     "source_links": [
-      "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      "https://www.bleepingcomputer.com/",
+      "https://pluto.security/"
     ],
-    "short_explanation": "A year-end TechCrunch breakdown examines how NVIDIA has deployed billions into top AI startups—including coding-agent and infrastructure leaders—cementing both hardware demand and equity influence across the AI ecosystem.",
-    "why_it_matters": "Illustrates how NVIDIA's venture investments create a self-reinforcing flywheel of GPU demand and strategic control over the next wave of AI companies.",
-    "importance_score": 3,
+    "short_explanation": "A maximum-severity unauthenticated remote code execution vulnerability (CVE-2026-81735, CVSS 10.0) in ByteDance's UI-TARS MCP server and desktop agent is being actively exploited in the wild.",
+    "why_it_matters": "Shows the real-world security risks of running local AI agent MCP servers with exposed HTTP endpoints and unpatched npm dependencies.",
+    "importance_score": 5,
     "recency_score": 5,
     "credibility_status": "Reported",
+    "recommended_format": "Security Alert",
+    "target_audience": "Intermediate",
+    "suggested_editorial_angle": "Warn developers using local MCP servers to bind strictly to loopback, audit npm packages, and isolate agent environments."
+  },
+  {
+    "topic_title": "Meta Begins Rolling Out Hybrid Post-Quantum End-to-End Encryption on WhatsApp",
+    "category": "Cybersecurity & Privacy",
+    "discovery_date": "2026-12-30",
+    "original_publication_date": "2026-12-21",
+    "source_links": [
+      "https://postquantum.com/",
+      "https://socradar.io/"
+    ],
+    "short_explanation": "Meta began rolling out hybrid post-quantum end-to-end encryption for one-to-one WhatsApp chats on mobile and web using NIST-standardized algorithms alongside classical key exchange.",
+    "why_it_matters": "Protects billions of users' private messages against future quantum decryption ('store now, decrypt later' attacks) without breaking compatibility.",
+    "importance_score": 4,
+    "recency_score": 3,
+    "credibility_status": "Confirmed",
     "recommended_format": "Industry Analysis",
-    "target_audience": "General technology audience",
-    "suggested_editorial_angle": "Break down why NVIDIA invests heavily in AI startups and what circular hardware-equity flywheels mean for competition."
+    "target_audience": "Beginner",
+    "suggested_editorial_angle": "Explain in plain language what 'store now, decrypt later' means and why hybrid post-quantum encryption matters for everyday messaging."
+  },
+  {
+    "topic_title": "Cognition Launches Devin AI Coding Agent App on iOS and iPadOS",
+    "category": "Software Development & Programming",
+    "discovery_date": "2026-12-30",
+    "original_publication_date": "2026-12-22",
+    "source_links": [
+      "https://techcrunch.com/"
+    ],
+    "short_explanation": "Cognition released its Devin AI coding agent on the iOS and iPadOS App Store, enabling developers to monitor agent sessions, review diffs, and merge pull requests from mobile.",
+    "why_it_matters": "Reflects the shift from desktop-bound coding toward asynchronous, mobile-supervised software engineering workflows.",
+    "importance_score": 4,
+    "recency_score": 3,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Breaking Tech News",
+    "target_audience": "Beginner",
+    "suggested_editorial_angle": "Compare mobile supervision of coding agents with traditional desktop IDE workflows."
+  },
+  {
+    "topic_title": "TypeScript 7.1 Releases with Modular Compiler API and ES2026 Support",
+    "category": "Software Development & Programming",
+    "discovery_date": "2026-12-30",
+    "original_publication_date": "2026-12-17",
+    "source_links": [
+      "https://www.infoq.com/"
+    ],
+    "short_explanation": "Microsoft released TypeScript 7.1 on its Go-based native compiler architecture, restoring a modular programmatic compiler API, adding content mappers for frameworks, and supporting ES2026.",
+    "why_it_matters": "Gives tooling authors and framework maintainers access to the new native-speed compiler pipeline.",
+    "importance_score": 4,
+    "recency_score": 2,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Technical Explainer",
+    "target_audience": "Intermediate",
+    "suggested_editorial_angle": "Explain how the restored compiler API and content mappers benefit Vue, Svelte, and MDX tooling."
   }
 ]
