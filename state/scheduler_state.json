@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-30T14:12:28.625638+00:00",
-  "last_run_completed_at": "2026-12-30T14:17:58.264100+00:00",
-  "last_publish_at": "2026-12-30T14:17:58.264100+00:00",
-  "last_published_slug": "openai-codex-cloud-ios-live-previews",
-  "last_message_id": 484,
-  "next_due_at": "2026-12-30T18:17:58.264100+00:00",
+  "last_run_started_at": "2026-12-30T18:12:23.869925+00:00",
+  "last_run_completed_at": "2026-12-30T18:18:34.849846+00:00",
+  "last_publish_at": "2026-12-30T18:18:34.849846+00:00",
+  "last_published_slug": "2026-12-30_xpeng-iron-humanoid-robot-mass-production",
+  "last_message_id": 485,
+  "next_due_at": "2026-12-30T22:18:34.849846+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 113,
-    "published": 113,
+    "runs": 114,
+    "published": 114,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 26
+    "completed_no_publish": 27
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T19:26:20.055028+00:00",
-      "status": "failed",
-      "slug": "2026-12-27_japan-frontia-noetra-budget",
-      "message_id": null,
-      "detail": "Blocked: missing TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID (.env absent in worktree); review.md is PASS and ready to publish."
-    },
-    {
-      "at": "2026-12-27T19:29:26.814345+00:00",
-      "status": "published",
-      "slug": "2026-12-27_japan-frontia-noetra-budget",
-      "message_id": 462,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-27T20:47:37.385313+00:00",
       "status": "completed_no_publish",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "openai-codex-cloud-ios-live-previews",
       "message_id": 484,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-30T18:18:32.245023+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-30T18:18:34.849846+00:00",
+      "status": "published",
+      "slug": "2026-12-30_xpeng-iron-humanoid-robot-mass-production",
+      "message_id": 485,
       "detail": "Published via sendPhoto"
     }
   ],

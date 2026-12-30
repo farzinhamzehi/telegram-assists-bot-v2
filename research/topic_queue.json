@@ -1,131 +1,88 @@
 {
   "ranked": [
     {
-      "topic_title": "OpenAI Codex Cloud Adds Live Interactive iOS and iPadOS App Previews Without Xcode",
-      "category": "Software Development & Programming",
+      "topic_title": "US Export Controls Modernization Act of 2026 Set to Become Law on January 1 Without Trump Signature",
+      "category": "Hardware & Computing",
       "discovery_date": "2026-12-30",
-      "original_publication_date": "2026-12-28",
+      "original_publication_date": "2026-12-27",
       "source_links": [
-        "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
-        "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
-        "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
+        "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+        "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
+        "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
       ],
-      "short_explanation": "OpenAI added live, interactive iPhone and iPad app previews to Codex Cloud, letting ChatGPT Plus, Pro, and Business users prototype and test SwiftUI apps directly in the browser or ChatGPT mobile app without setting up Xcode.",
-      "why_it_matters": "Removes the local Mac/Xcode barrier for rapid iOS UI prototyping and iteration, while highlighting the remaining boundary that building, signing, and installing native apps on physical devices still requires a Mac with Xcode.",
+      "short_explanation": "President Donald Trump announced he will not sign the bipartisan Export Controls Modernization Act of 2026, passed unanimously by Congress, allowing it to automatically become law on January 1, 2027, tightening advanced AI chip exports and requiring hardware location verification.",
+      "why_it_matters": "Establishes strict statutory restrictions on advanced AI processors like NVIDIA Blackwell, mandates chip-level location tracking to curb smuggling, and rattles global semiconductor supply chains ahead of its January 1 enactment.",
       "importance_score": 5,
       "recency_score": 5,
       "credibility_status": "Confirmed",
       "recommended_format": "Breaking Tech News",
-      "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Explain how cloud-based live SwiftUI previews change iOS prototyping workflows on mobile/non-Mac devices, and clearly note the Xcode/Mac requirement for final native signing and installation.",
+      "target_audience": "General technology audience",
+      "suggested_editorial_angle": "Explain what the new US AI chip export law actually requires (licensing bans, chip location verification, stricter penalties) and why its automatic Jan 1 enactment matters for NVIDIA, AMD, and the global AI hardware supply chain.",
       "priority_score": 5.0,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Critical CVSS 10.0 RCE Flaw (CVE-2026-81735) Actively Exploited in ByteDance UI-TARS",
-      "category": "Cybersecurity & Privacy",
+      "topic_title": "XPeng Plans January 2027 Mass Production of IRON Humanoid Robot, Targets Higher Profit Than Cars",
+      "category": "Hardware & Computing",
       "discovery_date": "2026-12-30",
       "original_publication_date": "2026-12-29",
       "source_links": [
-        "https://www.bleepingcomputer.com/",
-        "https://pluto.security/"
+        "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
       ],
-      "short_explanation": "A maximum-severity unauthenticated remote code execution vulnerability (CVE-2026-81735, CVSS 10.0) in ByteDance's UI-TARS MCP server and desktop agent is being actively exploited in the wild.",
-      "why_it_matters": "Shows the real-world security risks of running local AI agent MCP servers with exposed HTTP endpoints and unpatched npm dependencies.",
-      "importance_score": 5,
-      "recency_score": 5,
-      "credibility_status": "Reported",
-      "recommended_format": "Security Alert",
-      "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Warn developers using local MCP servers to bind strictly to loopback, audit npm packages, and isolate agent environments.",
-      "priority_score": 4.78,
-      "publishable": true,
-      "filter_reason": "Eligible for editorial selection"
-    },
-    {
-      "topic_title": "T3 Code v0.1.18 Releases with Native GitHub Copilot Integration and On-Demand MCP Servers",
-      "category": "Software Development & Programming",
-      "discovery_date": "2026-12-30",
-      "original_publication_date": "2026-12-26",
-      "source_links": [
-        "https://github.com/pingdotgg/t3code/releases/tag/v0.1.18",
-        "https://github.com/pingdotgg/t3code"
-      ],
-      "short_explanation": "The open-source coding agent control plane T3 Code (117.8k+ GitHub stars, MIT license) shipped v0.1.18 with 2,398 changes from 262 contributors, adding built-in GitHub Copilot sign-in, on-demand MCP servers, and masked secret inputs.",
-      "why_it_matters": "Demonstrates rapid maturation of open-source multi-agent developer workspaces with native Copilot support, 1Password/masked secret handling, and lower idle memory via lazy MCP server startup.",
+      "short_explanation": "XPeng CEO He Xiaopeng told TechCrunch that the company will begin mass production of its IRON humanoid robot in January 2027, reusing 75% of its EV AI chip and VLA software stack, and expects robotics to out-earn its car business within three to four years.",
+      "why_it_matters": "Highlights how EV makers are turning autonomous driving compute, Vision-Language-Action models, and supply chains into commercial humanoid robots aimed first at retail and service venues.",
       "importance_score": 4,
       "recency_score": 5,
       "credibility_status": "Confirmed",
-      "recommended_format": "Technical Explainer",
-      "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Highlight practical engineering improvements in open-source agent control planes, especially on-demand MCP execution and safer secret handling.",
+      "recommended_format": "Industry Analysis",
+      "target_audience": "General technology audience",
+      "suggested_editorial_angle": "Focus on how XPeng transfers 75% of its automotive AI/VLA stack to its IRON humanoid robot and why commercial deployments in stores and pharmacies come before home use.",
       "priority_score": 4.45,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Meta Begins Rolling Out Hybrid Post-Quantum End-to-End Encryption on WhatsApp",
-      "category": "Cybersecurity & Privacy",
+      "topic_title": "OpenAI Foundation Surpasses $1 Billion in Signed Grants Three Months Ahead of Schedule",
+      "category": "Artificial Intelligence",
       "discovery_date": "2026-12-30",
-      "original_publication_date": "2026-12-21",
+      "original_publication_date": "2026-12-22",
       "source_links": [
-        "https://postquantum.com/",
-        "https://socradar.io/"
+        "https://openaifoundation.org/news/openai-foundation-2026-in-review"
       ],
-      "short_explanation": "Meta began rolling out hybrid post-quantum end-to-end encryption for one-to-one WhatsApp chats on mobile and web using NIST-standardized algorithms alongside classical key exchange.",
-      "why_it_matters": "Protects billions of users' private messages against future quantum decryption ('store now, decrypt later' attacks) without breaking compatibility.",
+      "short_explanation": "The OpenAI Foundation announced it has signed over $1 billion in grant agreements across more than 200 organizations three months ahead of its March 2027 target, funding life sciences, AI safety, and community initiatives.",
+      "why_it_matters": "Marks the first major milestone of the nonprofit's $25 billion long-term commitment tied to its stake in OpenAI, with roughly one-third of committed funds already disbursed.",
       "importance_score": 4,
-      "recency_score": 3,
+      "recency_score": 4,
       "credibility_status": "Confirmed",
       "recommended_format": "Industry Analysis",
-      "target_audience": "Beginner",
-      "suggested_editorial_angle": "Explain in plain language what 'store now, decrypt later' means and why hybrid post-quantum encryption matters for everyday messaging.",
-      "priority_score": 3.85,
+      "target_audience": "General technology audience",
+      "suggested_editorial_angle": "Break down the $1B signed milestone vs actual disbursed funds, the four grant pillars (life sciences, AI safety, jobs, civil society), and how it connects to the $25B commitment.",
+      "priority_score": 4.15,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     }
   ],
   "filtered": [
     {
-      "topic_title": "Cognition Launches Devin AI Coding Agent App on iOS and iPadOS",
-      "category": "Software Development & Programming",
+      "topic_title": "Cloudflare Radar 2026 Year in Review: Bots Reach 60% of HTML Requests and Claude Leads AI Agents",
+      "category": "Internet & Digital Industry",
       "discovery_date": "2026-12-30",
-      "original_publication_date": "2026-12-22",
+      "original_publication_date": "2026-12-16",
       "source_links": [
-        "https://techcrunch.com/"
+        "https://blog.cloudflare.com/radar-2026-year-in-review"
       ],
-      "short_explanation": "Cognition released its Devin AI coding agent on the iOS and iPadOS App Store, enabling developers to monitor agent sessions, review diffs, and merge pull requests from mobile.",
-      "why_it_matters": "Reflects the shift from desktop-bound coding toward asynchronous, mobile-supervised software engineering workflows.",
+      "short_explanation": "Cloudflare's 2026 Year in Review shows automated bot traffic grew 94% to reach ~60% of HTML requests, Anthropic's Claude captured 50% of Q4 AI agent requests, and Starlink became a top-5 ISP in 114 countries and territories.",
+      "why_it_matters": "Quantifies the structural shift of the open web from human browsing to AI agents and scrapers, alongside satellite broadband's rapid global expansion.",
       "importance_score": 4,
       "recency_score": 3,
       "credibility_status": "Confirmed",
-      "recommended_format": "Breaking Tech News",
-      "target_audience": "Beginner",
-      "suggested_editorial_angle": "Compare mobile supervision of coding agents with traditional desktop IDE workflows.",
+      "recommended_format": "Industry Analysis",
+      "target_audience": "General technology audience",
+      "suggested_editorial_angle": "Highlight the three concrete internet shifts in 2026: bots overtaking human HTML traffic, AI agent/crawler shifts, and Starlink's global ISP footprint.",
       "priority_score": 3.85,
       "publishable": false,
-      "filter_reason": "No valid canonical source URLs: Generic homepage URL is not a valid article source (techcrunch.com): https://techcrunch.com/"
-    },
-    {
-      "topic_title": "TypeScript 7.1 Releases with Modular Compiler API and ES2026 Support",
-      "category": "Software Development & Programming",
-      "discovery_date": "2026-12-30",
-      "original_publication_date": "2026-12-17",
-      "source_links": [
-        "https://www.infoq.com/"
-      ],
-      "short_explanation": "Microsoft released TypeScript 7.1 on its Go-based native compiler architecture, restoring a modular programmatic compiler API, adding content mappers for frameworks, and supporting ES2026.",
-      "why_it_matters": "Gives tooling authors and framework maintainers access to the new native-speed compiler pipeline.",
-      "importance_score": 4,
-      "recency_score": 2,
-      "credibility_status": "Confirmed",
-      "recommended_format": "Technical Explainer",
-      "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Explain how the restored compiler API and content mappers benefit Vue, Svelte, and MDX tooling.",
-      "priority_score": 3.55,
-      "publishable": false,
-      "filter_reason": "Stale story (13d old as of 2026-12-30; original_publication_date=2026-12-17)"
+      "filter_reason": "Stale story (14d old as of 2026-12-30; original_publication_date=2026-12-16)"
     }
   ],
   "duplicates_merged": 0

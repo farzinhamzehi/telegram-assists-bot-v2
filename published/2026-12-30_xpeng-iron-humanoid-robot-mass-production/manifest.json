@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-30_xpeng-iron-humanoid-robot-mass-production",
+  "title": "تولید انبوه ربات انسان‌نمای XPeng IRON از ژانویه ۲۰۲۷",
+  "category": "Hardware & Computing",
+  "pillar": "Hardware & Computing",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 666,
+  "rendered_utf16": 667,
+  "media_paths": [
+    "media/generated/2026-12-30_xpeng-iron-humanoid-robot-mass-production.png"
+  ],
+  "sha256": "9a151c24cdca050fd0c2c2ae2dd01364110b9cedd16c1a85b38a9b67a030608b",
+  "prepared_at": "2026-12-30T18:18:34.839865+00:00",
+  "mode": "autonomous"
+}

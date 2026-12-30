@@ -1,48 +1,38 @@
 # CodeHub Topic Radar (`research/topic_radar.md`)
 
-- **Eligible Ranked Stories:** 4
-- **Filtered / Held Back (Low-Value, Stale, or Unverified):** 2
+- **Eligible Ranked Stories:** 3
+- **Filtered / Held Back (Low-Value, Stale, or Unverified):** 1
 - **Duplicates Merged:** 0
 
 ## Ranked Editorial Candidates
 
-### 1. OpenAI Codex Cloud Adds Live Interactive iOS and iPadOS App Previews Without Xcode (Priority: 5.0/5.0)
-- **Category:** Software Development & Programming | **Target Audience:** `Intermediate` | **Format:** Breaking Tech News
-- **Dates:** Published `2026-12-28` | Discovered `2026-12-30`
+### 1. US Export Controls Modernization Act of 2026 Set to Become Law on January 1 Without Trump Signature (Priority: 5.0/5.0)
+- **Category:** Hardware & Computing | **Target Audience:** `General technology audience` | **Format:** Breaking Tech News
+- **Dates:** Published `2026-12-27` | Discovered `2026-12-30`
 - **Scores:** Importance `5/5`, Recency `5/5`, Credibility `Confirmed`
-- **Summary:** OpenAI added live, interactive iPhone and iPad app previews to Codex Cloud, letting ChatGPT Plus, Pro, and Business users prototype and test SwiftUI apps directly in the browser or ChatGPT mobile app without setting up Xcode.
-- **Why It Matters:** Removes the local Mac/Xcode barrier for rapid iOS UI prototyping and iteration, while highlighting the remaining boundary that building, signing, and installing native apps on physical devices still requires a Mac with Xcode.
-- **Editorial Angle:** Explain how cloud-based live SwiftUI previews change iOS prototyping workflows on mobile/non-Mac devices, and clearly note the Xcode/Mac requirement for final native signing and installation.
-- **Sources:** https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446, https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/, https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode
+- **Summary:** President Donald Trump announced he will not sign the bipartisan Export Controls Modernization Act of 2026, passed unanimously by Congress, allowing it to automatically become law on January 1, 2027, tightening advanced AI chip exports and requiring hardware location verification.
+- **Why It Matters:** Establishes strict statutory restrictions on advanced AI processors like NVIDIA Blackwell, mandates chip-level location tracking to curb smuggling, and rattles global semiconductor supply chains ahead of its January 1 enactment.
+- **Editorial Angle:** Explain what the new US AI chip export law actually requires (licensing bans, chip location verification, stricter penalties) and why its automatic Jan 1 enactment matters for NVIDIA, AMD, and the global AI hardware supply chain.
+- **Sources:** https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him, https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/, https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation
 
-### 2. Critical CVSS 10.0 RCE Flaw (CVE-2026-81735) Actively Exploited in ByteDance UI-TARS (Priority: 4.78/5.0)
-- **Category:** Cybersecurity & Privacy | **Target Audience:** `Intermediate` | **Format:** Security Alert
+### 2. XPeng Plans January 2027 Mass Production of IRON Humanoid Robot, Targets Higher Profit Than Cars (Priority: 4.45/5.0)
+- **Category:** Hardware & Computing | **Target Audience:** `General technology audience` | **Format:** Industry Analysis
 - **Dates:** Published `2026-12-29` | Discovered `2026-12-30`
-- **Scores:** Importance `5/5`, Recency `5/5`, Credibility `Reported`
-- **Summary:** A maximum-severity unauthenticated remote code execution vulnerability (CVE-2026-81735, CVSS 10.0) in ByteDance's UI-TARS MCP server and desktop agent is being actively exploited in the wild.
-- **Why It Matters:** Shows the real-world security risks of running local AI agent MCP servers with exposed HTTP endpoints and unpatched npm dependencies.
-- **Editorial Angle:** Warn developers using local MCP servers to bind strictly to loopback, audit npm packages, and isolate agent environments.
-- **Sources:** https://www.bleepingcomputer.com/, https://pluto.security/
-
-### 3. T3 Code v0.1.18 Releases with Native GitHub Copilot Integration and On-Demand MCP Servers (Priority: 4.45/5.0)
-- **Category:** Software Development & Programming | **Target Audience:** `Intermediate` | **Format:** Technical Explainer
-- **Dates:** Published `2026-12-26` | Discovered `2026-12-30`
 - **Scores:** Importance `4/5`, Recency `5/5`, Credibility `Confirmed`
-- **Summary:** The open-source coding agent control plane T3 Code (117.8k+ GitHub stars, MIT license) shipped v0.1.18 with 2,398 changes from 262 contributors, adding built-in GitHub Copilot sign-in, on-demand MCP servers, and masked secret inputs.
-- **Why It Matters:** Demonstrates rapid maturation of open-source multi-agent developer workspaces with native Copilot support, 1Password/masked secret handling, and lower idle memory via lazy MCP server startup.
-- **Editorial Angle:** Highlight practical engineering improvements in open-source agent control planes, especially on-demand MCP execution and safer secret handling.
-- **Sources:** https://github.com/pingdotgg/t3code/releases/tag/v0.1.18, https://github.com/pingdotgg/t3code
+- **Summary:** XPeng CEO He Xiaopeng told TechCrunch that the company will begin mass production of its IRON humanoid robot in January 2027, reusing 75% of its EV AI chip and VLA software stack, and expects robotics to out-earn its car business within three to four years.
+- **Why It Matters:** Highlights how EV makers are turning autonomous driving compute, Vision-Language-Action models, and supply chains into commercial humanoid robots aimed first at retail and service venues.
+- **Editorial Angle:** Focus on how XPeng transfers 75% of its automotive AI/VLA stack to its IRON humanoid robot and why commercial deployments in stores and pharmacies come before home use.
+- **Sources:** https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
 
-### 4. Meta Begins Rolling Out Hybrid Post-Quantum End-to-End Encryption on WhatsApp (Priority: 3.85/5.0)
-- **Category:** Cybersecurity & Privacy | **Target Audience:** `Beginner` | **Format:** Industry Analysis
-- **Dates:** Published `2026-12-21` | Discovered `2026-12-30`
-- **Scores:** Importance `4/5`, Recency `3/5`, Credibility `Confirmed`
-- **Summary:** Meta began rolling out hybrid post-quantum end-to-end encryption for one-to-one WhatsApp chats on mobile and web using NIST-standardized algorithms alongside classical key exchange.
-- **Why It Matters:** Protects billions of users' private messages against future quantum decryption ('store now, decrypt later' attacks) without breaking compatibility.
-- **Editorial Angle:** Explain in plain language what 'store now, decrypt later' means and why hybrid post-quantum encryption matters for everyday messaging.
-- **Sources:** https://postquantum.com/, https://socradar.io/
+### 3. OpenAI Foundation Surpasses $1 Billion in Signed Grants Three Months Ahead of Schedule (Priority: 4.15/5.0)
+- **Category:** Artificial Intelligence | **Target Audience:** `General technology audience` | **Format:** Industry Analysis
+- **Dates:** Published `2026-12-22` | Discovered `2026-12-30`
+- **Scores:** Importance `4/5`, Recency `4/5`, Credibility `Confirmed`
+- **Summary:** The OpenAI Foundation announced it has signed over $1 billion in grant agreements across more than 200 organizations three months ahead of its March 2027 target, funding life sciences, AI safety, and community initiatives.
+- **Why It Matters:** Marks the first major milestone of the nonprofit's $25 billion long-term commitment tied to its stake in OpenAI, with roughly one-third of committed funds already disbursed.
+- **Editorial Angle:** Break down the $1B signed milestone vs actual disbursed funds, the four grant pillars (life sciences, AI safety, jobs, civil society), and how it connects to the $25B commitment.
+- **Sources:** https://openaifoundation.org/news/openai-foundation-2026-in-review
 
 ## Filtered / Held-Back Items
 
-- **Cognition Launches Devin AI Coding Agent App on iOS and iPadOS** (Software Development & Programming, Importance `4/5`, `Confirmed`): *No valid canonical source URLs: Generic homepage URL is not a valid article source (techcrunch.com): https://techcrunch.com/*
-- **TypeScript 7.1 Releases with Modular Compiler API and ES2026 Support** (Software Development & Programming, Importance `4/5`, `Confirmed`): *Stale story (13d old as of 2026-12-30; original_publication_date=2026-12-17)*
+- **Cloudflare Radar 2026 Year in Review: Bots Reach 60% of HTML Requests and Claude Leads AI Agents** (Internet & Digital Industry, Importance `4/5`, `Confirmed`): *Stale story (14d old as of 2026-12-30; original_publication_date=2026-12-16)*

@@ -2464,6 +2464,29 @@
       "sha256": "c1077fa0a95014e5ae5f07a12b40f82e2011eedb1dd58fbb855ceb5dd825a10a",
       "message_id": 484,
       "published_at": "2026-12-30T14:17:58.252929+00:00"
+    },
+    {
+      "slug": "2026-12-30_xpeng-iron-humanoid-robot-mass-production",
+      "title": "تولید انبوه ربات انسان‌نمای XPeng IRON از ژانویه ۲۰۲۷",
+      "category": "Hardware & Computing",
+      "pillar": "Hardware & Computing",
+      "audience": "General technology audience",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "https://thenextweb.com/news/xpeng-humanoid-robots-profit-cars-forecast",
+        "https://www.xpeng.com/technology/ai_robot_iron",
+        "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-30_xpeng-iron-humanoid-robot-mass-production.png"
+      ],
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sha256": "9a151c24cdca050fd0c2c2ae2dd01364110b9cedd16c1a85b38a9b67a030608b",
+      "message_id": 485,
+      "published_at": "2026-12-30T18:18:34.839865+00:00"
     }
   ],
   "rejected": [
