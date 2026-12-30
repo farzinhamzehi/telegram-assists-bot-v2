@@ -1,0 +1,19 @@
+{
+  "slug": "spacex-lunarlink-fcc-filing",
+  "title": "SpaceX Files FCC Application for 605-Satellite Lunarlink Network",
+  "category": "Science & Emerging Technologies",
+  "pillar": "Science & Emerging Technologies",
+  "audience": "Beginner",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 683,
+  "rendered_utf16": 684,
+  "media_paths": [
+    "media/generated/spacex-lunarlink-fcc-filing.png"
+  ],
+  "sha256": "517db030441c7a33dd78667f3fd9b8740bdb42918e8d0b211dfda34d2f8a2371",
+  "prepared_at": "2026-12-30T22:18:33.182894+00:00",
+  "mode": "autonomous"
+}

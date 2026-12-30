@@ -2487,6 +2487,29 @@
       "sha256": "9a151c24cdca050fd0c2c2ae2dd01364110b9cedd16c1a85b38a9b67a030608b",
       "message_id": 485,
       "published_at": "2026-12-30T18:18:34.839865+00:00"
+    },
+    {
+      "slug": "spacex-lunarlink-fcc-filing",
+      "title": "SpaceX Files FCC Application for 605-Satellite Lunarlink Network",
+      "category": "Science & Emerging Technologies",
+      "pillar": "Science & Emerging Technologies",
+      "audience": "Beginner",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/3866ecc03ba957507491fcc964e45a2c",
+        "https://satnews.com/2026/12/30/spacex-files-with-fcc-for-605-satellite-lunarlink-communications-network/",
+        "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/",
+        "https://broadbandbreakfast.com/spacex-wants-to-build-605-satellite-communications-network-around-the-moon/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/spacex-lunarlink-fcc-filing.png"
+      ],
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sha256": "517db030441c7a33dd78667f3fd9b8740bdb42918e8d0b211dfda34d2f8a2371",
+      "message_id": 486,
+      "published_at": "2026-12-30T22:18:33.182894+00:00"
     }
   ],
   "rejected": [
