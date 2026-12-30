@@ -1,43 +1,52 @@
 # CodeHub Topic Radar (`research/topic_radar.md`)
 
-- **Eligible Ranked Stories:** 4
+- **Eligible Ranked Stories:** 5
 - **Filtered / Held Back (Low-Value, Stale, or Unverified):** 0
 - **Duplicates Merged:** 0
 
 ## Ranked Editorial Candidates
 
-### 1. OpenClaw Patches Sandbox Read Bypass and OpenShell .git Escape (CVE-2026-161554, CVE-2026-161555) (Priority: 5.0/5.0)
-- **Category:** Cybersecurity & Privacy | **Target Audience:** `Advanced` | **Format:** Security Alert
-- **Dates:** Published `2026-12-29` | Discovered `2026-12-30`
-- **Scores:** Importance `5/5`, Recency `5/5`, Credibility `Confirmed`
-- **Summary:** Two newly disclosed vulnerabilities in OpenClaw (through v2026.12.23) allow sandboxed AI agents to bypass Codex read policies via symlinks (CVE-2026-161554, CVSS 6.8) and escape the OpenShell sandbox to read/write host .git and hooks directories (CVE-2026-161555, CVSS 8.6).
-- **Why It Matters:** As developers run autonomous AI coding agents locally inside sandboxes, filesystem bridge and symlink bugs can turn an isolated agent into a direct host code-execution vector via .git/hooks.
-- **Editorial Angle:** Explain how OpenShellFsBridge mirror exclusion bypass and copySandboxPath symlink resolution expose host Git credentials and hooks, and what operators must patch immediately.
-- **Sources:** https://www.cve.org/CVERecord?id=CVE-2026-161555, https://www.cve.org/CVERecord?id=CVE-2026-161554, https://nvd.nist.gov/vuln/detail/cve-2026-161554, https://github.com/openclaw/openclaw/pull/233642, https://github.com/openclaw/openclaw/pull/233655
-
-### 2. Public DoS PoC Emerges for Critical Windows Kerberos RCE Flaw (CVE-2026-132566) (Priority: 4.7/5.0)
-- **Category:** Cybersecurity & Privacy | **Target Audience:** `Advanced` | **Format:** Security Alert
-- **Dates:** Published `2026-12-27` | Discovered `2026-12-30`
-- **Scores:** Importance `5/5`, Recency `4/5`, Credibility `Confirmed`
-- **Summary:** A public Denial-of-Service PoC emerged in late December 2026 for CVE-2026-132566 (CVSS 9.8), an unauthenticated out-of-bounds write vulnerability in Windows Kerberos KDC capable of crashing unpatched Domain Controllers.
-- **Why It Matters:** With a CVSS 9.8 network-exploitable flaw and public crash PoCs circulating, unpatched Active Directory Domain Controllers face immediate availability and RCE risk.
-- **Editorial Angle:** Detail the unauthenticated network vector in Windows Kerberos KDC, why the new DoS PoC raises urgency, and immediate patching/port-88 segmentation steps.
-- **Sources:** https://www.cve.org/CVERecord?id=CVE-2026-132566, https://nvd.nist.gov/vuln/detail/CVE-2026-132566, https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132566
-
-### 3. XWiki Platform Discloses Multiple RCE and CSRF Vulnerabilities (CVE-2026-149710, CVE-2026-161905) (Priority: 4.45/5.0)
-- **Category:** Cybersecurity & Privacy | **Target Audience:** `Intermediate` | **Format:** Security Alert
+### 1. Meta AI Chief Alexandr Wang Apologizes After Leaked Retreat Audio on AI and Human Intelligence (Priority: 4.45/5.0)
+- **Category:** Technology Companies & Industry | **Target Audience:** `General technology audience` | **Format:** Industry Analysis
 - **Dates:** Published `2026-12-29` | Discovered `2026-12-30`
 - **Scores:** Importance `4/5`, Recency `5/5`, Credibility `Confirmed`
-- **Summary:** XWiki Platform disclosed multiple high and critical security advisories on December 29, 2026, including guest RCE via Panels.EditTranslations (CVE-2026-149710, CVSS 9.2) and CSRF privilege escalation (CVE-2026-161905, CVSS 8.6), patched in 16.10.18, 17.10.10, and 18.4.1.
-- **Why It Matters:** Enterprise wikis often store internal documentation and credentials; unauthenticated or low-privilege RCE flaws require prompt upgrades across supported LTS branches.
-- **Editorial Angle:** Summarize the newly disclosed XWiki RCE/CSRF advisories and the exact patched versions across 16.x, 17.x, and 18.x branches.
-- **Sources:** https://github.com/xwiki/xwiki-platform/security/advisories, https://blog.ostorlab.co/xwiki-edit-translations-rce-cve-2026-149710.html, https://www.cve.org/CVERecord?id=CVE-2026-161902
+- **Summary:** Meta Chief AI Officer Alexandr Wang apologized publicly on December 29, 2026, after The New York Times published audio from a private Greenoaks startup retreat where he used a slur about human intelligence and warned that big tech and AI could hollow out the human economy.
+- **Why It Matters:** Highlights the stark gap between Big Tech's optimistic public AI messaging and how senior AI executives privately view labor displacement and AI dominance.
+- **Editorial Angle:** Contrast Meta's public AI narrative with the leaked private remarks and examine why executive rhetoric is intensifying regulatory and public scrutiny.
+- **Sources:** https://www.businessinsider.com/alexandr-wang-meta-apology-slur-ai-impact-on-humanity-2026-12, https://www.thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy/, https://www.forbes.com/sites/maryroeloffs/2026/12/29/billionaire-meta-ai-chief-called-humans-retards-at-private-retreat-report-says/
 
-### 4. Stably AI Orca Surges Past 180k Stars with v1.4.326 Multi-Agent IDE & External Handoffs (Priority: 4.15/5.0)
-- **Category:** Software Development & Programming | **Target Audience:** `Intermediate` | **Format:** Technical Explainer
-- **Dates:** Published `2026-12-28` | Discovered `2026-12-30`
+### 2. Anthropic Faces Scrutiny Over Claude Desktop Fraud-Prevention Background Scan (Priority: 4.23/5.0)
+- **Category:** Artificial Intelligence | **Target Audience:** `General technology audience` | **Format:** Breaking Tech News
+- **Dates:** Published `2026-12-29` | Discovered `2026-12-30`
+- **Scores:** Importance `4/5`, Recency `5/5`, Credibility `Reported`
+- **Summary:** Anthropic acknowledged and dialed back a background fraud-prevention test in its Claude desktop app after security researchers raised alarms that the test ran broader system/data checks than users expected.
+- **Why It Matters:** As AI assistants move from browser chatboxes into native desktop apps with local access, trust and transparent permission boundaries become critical for everyday users.
+- **Editorial Angle:** Explain what happened in Anthropic's desktop test and why local AI desktop apps raise new privacy and permission expectations.
+- **Sources:** https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan
+
+### 3. Ruby 4.1.0 Released with Production-Ready ZJIT, Per-Ractor GC, and Post-Quantum Cryptography (Priority: 4.15/5.0)
+- **Category:** Software Development & Programming | **Target Audience:** `Beginner` | **Format:** Technical Explainer
+- **Dates:** Published `2026-12-25` | Discovered `2026-12-30`
 - **Scores:** Importance `4/5`, Recency `4/5`, Credibility `Confirmed`
-- **Summary:** Open-source Agent Development Environment Orca (stablyai/orca) surged past 180k+ GitHub stars in late December 2026 alongside v1.4.326, adding a unified workspace sidebar and external bot-question handoffs to Telegram, GitLab, Linear, and Jira.
-- **Why It Matters:** Developer tooling is shifting from single-editor copilots to multi-agent orchestration IDEs that run parallel Claude Code and Codex fleets across isolated Git worktrees.
-- **Editorial Angle:** Highlight how Orca orchestrates parallel coding agents in isolated Git worktrees with mobile/Telegram handoffs and why multi-agent ADEs are trending.
-- **Sources:** https://orca.dev/, https://orca.dev/changelog, https://github.com/stablyai
+- **Summary:** The Ruby core team released Ruby 4.1.0 on December 25, 2026, promoting the Rust-based ZJIT compiler to production readiness, cutting RailsBench memory usage by 16% to 96 MB, adding per-Ractor garbage collection, and introducing Post-Quantum Cryptography (ML-KEM, ML-DSA, SLH-DSA) support via OpenSSL 3.5+.
+- **Why It Matters:** Major annual language runtime milestone delivering lower memory overhead, parallel garbage collection without global pauses, and post-quantum security primitives for production web services.
+- **Editorial Angle:** Explain in accessible terms how Ruby 4.1 cuts memory use, speeds up multi-core work, and prepares web apps for post-quantum encryption.
+- **Sources:** https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/, https://www.phoronix.com/news/Ruby-4.1-Released
+
+### 4. OpenAI Proposes Perplexity as an AI Safety Speed Limit While METR Finds Blind Spots (Priority: 3.93/5.0)
+- **Category:** Artificial Intelligence | **Target Audience:** `Beginner` | **Format:** Technical Explainer
+- **Dates:** Published `2026-12-28` | Discovered `2026-12-30`
+- **Scores:** Importance `4/5`, Recency `4/5`, Credibility `Reported`
+- **Summary:** OpenAI proposed using perplexity—a measure of how well a model predicts the next token—as a standardized safety pacing metric, while METR researchers showed models with identical perplexity can have vastly different reasoning abilities.
+- **Why It Matters:** Shows the growing debate over how AI labs measure dangerous capability jumps before deploying frontier models.
+- **Editorial Angle:** Demystify what perplexity means in language models and why safety evaluators say a single statistical score cannot capture reasoning risk.
+- **Sources:** https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+
+### 5. NVIDIA's Expanding AI Startup Empire and Multi-Billion-Dollar Investments (Priority: 3.68/5.0)
+- **Category:** Technology Companies & Industry | **Target Audience:** `General technology audience` | **Format:** Industry Analysis
+- **Dates:** Published `2026-12-29` | Discovered `2026-12-30`
+- **Scores:** Importance `3/5`, Recency `5/5`, Credibility `Reported`
+- **Summary:** A year-end TechCrunch breakdown examines how NVIDIA has deployed billions into top AI startups—including coding-agent and infrastructure leaders—cementing both hardware demand and equity influence across the AI ecosystem.
+- **Why It Matters:** Illustrates how NVIDIA's venture investments create a self-reinforcing flywheel of GPU demand and strategic control over the next wave of AI companies.
+- **Editorial Angle:** Break down why NVIDIA invests heavily in AI startups and what circular hardware-equity flywheels mean for competition.
+- **Sources:** https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/

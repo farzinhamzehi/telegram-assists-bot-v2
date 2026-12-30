@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-30T06:12:12.851841+00:00",
-  "last_run_completed_at": "2026-12-30T06:17:52.196664+00:00",
-  "last_publish_at": "2026-12-30T06:17:52.196664+00:00",
-  "last_published_slug": "2026-12-30_openclaw-sandbox-escape-cve-2026-161555",
-  "last_message_id": 482,
-  "next_due_at": "2026-12-30T10:17:52.196664+00:00",
+  "last_run_started_at": "2026-12-30T10:12:13.462960+00:00",
+  "last_run_completed_at": "2026-12-30T10:17:28.844617+00:00",
+  "last_publish_at": "2026-12-30T10:17:28.844617+00:00",
+  "last_published_slug": "2026-12-30_meta-alexandr-wang-ai-apology",
+  "last_message_id": 483,
+  "next_due_at": "2026-12-30T14:17:28.844617+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 111,
-    "published": 111,
+    "runs": 112,
+    "published": 112,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 24
+    "completed_no_publish": 25
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T13:02:24.004705+00:00",
-      "status": "quality_failed",
-      "slug": "2026-12-27_blood-browser-mcp",
-      "message_id": null,
-      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
-    },
-    {
-      "at": "2026-12-27T13:02:42.020226+00:00",
-      "status": "published",
-      "slug": "2026-12-27_blood-browser-mcp",
-      "message_id": 459,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-27T14:01:17.669906+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-30_openclaw-sandbox-escape-cve-2026-161555",
       "message_id": 482,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-30T10:17:26.260102+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-30T10:17:28.844617+00:00",
+      "status": "published",
+      "slug": "2026-12-30_meta-alexandr-wang-ai-apology",
+      "message_id": 483,
       "detail": "Published via sendPhoto"
     }
   ],

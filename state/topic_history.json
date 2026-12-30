@@ -2420,6 +2420,28 @@
       "sha256": "09603b548adad779e85065491ab6c96586acfa32551ff02ed2eb8bc8fed1f260",
       "message_id": 482,
       "published_at": "2026-12-30T06:17:52.189323+00:00"
+    },
+    {
+      "slug": "2026-12-30_meta-alexandr-wang-ai-apology",
+      "title": "Meta AI Chief Alexandr Wang Apologizes After Leaked Retreat Audio on AI and Human Intelligence",
+      "category": "Technology Companies & Industry",
+      "pillar": "Technology Companies & Industry",
+      "audience": "General technology audience",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://www.businessinsider.com/alexandr-wang-meta-apology-slur-ai-impact-on-humanity-2026-12",
+        "https://www.thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy/",
+        "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-30_meta-alexandr-wang-ai-apology.png"
+      ],
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sha256": "c2d80a534aee57179337257ecf8ee2e24c3555ec33237bc42122e66e72ded275",
+      "message_id": 483,
+      "published_at": "2026-12-30T10:17:28.836513+00:00"
     }
   ],
   "rejected": [

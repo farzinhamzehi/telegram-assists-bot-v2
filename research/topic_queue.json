@@ -1,92 +1,105 @@
 {
   "ranked": [
     {
-      "topic_title": "OpenClaw Patches Sandbox Read Bypass and OpenShell .git Escape (CVE-2026-161554, CVE-2026-161555)",
-      "category": "Cybersecurity & Privacy",
+      "topic_title": "Meta AI Chief Alexandr Wang Apologizes After Leaked Retreat Audio on AI and Human Intelligence",
+      "category": "Technology Companies & Industry",
       "discovery_date": "2026-12-30",
       "original_publication_date": "2026-12-29",
       "source_links": [
-        "https://www.cve.org/CVERecord?id=CVE-2026-161555",
-        "https://www.cve.org/CVERecord?id=CVE-2026-161554",
-        "https://nvd.nist.gov/vuln/detail/cve-2026-161554",
-        "https://github.com/openclaw/openclaw/pull/233642",
-        "https://github.com/openclaw/openclaw/pull/233655"
+        "https://www.businessinsider.com/alexandr-wang-meta-apology-slur-ai-impact-on-humanity-2026-12",
+        "https://www.thenationalnews.com/future/technology/2026/12/29/alexandr-wang-comments-ai-meta-controversy/",
+        "https://www.forbes.com/sites/maryroeloffs/2026/12/29/billionaire-meta-ai-chief-called-humans-retards-at-private-retreat-report-says/"
       ],
-      "short_explanation": "Two newly disclosed vulnerabilities in OpenClaw (through v2026.12.23) allow sandboxed AI agents to bypass Codex read policies via symlinks (CVE-2026-161554, CVSS 6.8) and escape the OpenShell sandbox to read/write host .git and hooks directories (CVE-2026-161555, CVSS 8.6).",
-      "why_it_matters": "As developers run autonomous AI coding agents locally inside sandboxes, filesystem bridge and symlink bugs can turn an isolated agent into a direct host code-execution vector via .git/hooks.",
-      "importance_score": 5,
-      "recency_score": 5,
-      "credibility_status": "Confirmed",
-      "recommended_format": "Security Alert",
-      "target_audience": "Advanced",
-      "suggested_editorial_angle": "Explain how OpenShellFsBridge mirror exclusion bypass and copySandboxPath symlink resolution expose host Git credentials and hooks, and what operators must patch immediately.",
-      "priority_score": 5.0,
-      "publishable": true,
-      "filter_reason": "Eligible for editorial selection"
-    },
-    {
-      "topic_title": "Public DoS PoC Emerges for Critical Windows Kerberos RCE Flaw (CVE-2026-132566)",
-      "category": "Cybersecurity & Privacy",
-      "discovery_date": "2026-12-30",
-      "original_publication_date": "2026-12-27",
-      "source_links": [
-        "https://www.cve.org/CVERecord?id=CVE-2026-132566",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-132566",
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132566"
-      ],
-      "short_explanation": "A public Denial-of-Service PoC emerged in late December 2026 for CVE-2026-132566 (CVSS 9.8), an unauthenticated out-of-bounds write vulnerability in Windows Kerberos KDC capable of crashing unpatched Domain Controllers.",
-      "why_it_matters": "With a CVSS 9.8 network-exploitable flaw and public crash PoCs circulating, unpatched Active Directory Domain Controllers face immediate availability and RCE risk.",
-      "importance_score": 5,
-      "recency_score": 4,
-      "credibility_status": "Confirmed",
-      "recommended_format": "Security Alert",
-      "target_audience": "Advanced",
-      "suggested_editorial_angle": "Detail the unauthenticated network vector in Windows Kerberos KDC, why the new DoS PoC raises urgency, and immediate patching/port-88 segmentation steps.",
-      "priority_score": 4.7,
-      "publishable": true,
-      "filter_reason": "Eligible for editorial selection"
-    },
-    {
-      "topic_title": "XWiki Platform Discloses Multiple RCE and CSRF Vulnerabilities (CVE-2026-149710, CVE-2026-161905)",
-      "category": "Cybersecurity & Privacy",
-      "discovery_date": "2026-12-30",
-      "original_publication_date": "2026-12-29",
-      "source_links": [
-        "https://github.com/xwiki/xwiki-platform/security/advisories",
-        "https://blog.ostorlab.co/xwiki-edit-translations-rce-cve-2026-149710.html",
-        "https://www.cve.org/CVERecord?id=CVE-2026-161902"
-      ],
-      "short_explanation": "XWiki Platform disclosed multiple high and critical security advisories on December 29, 2026, including guest RCE via Panels.EditTranslations (CVE-2026-149710, CVSS 9.2) and CSRF privilege escalation (CVE-2026-161905, CVSS 8.6), patched in 16.10.18, 17.10.10, and 18.4.1.",
-      "why_it_matters": "Enterprise wikis often store internal documentation and credentials; unauthenticated or low-privilege RCE flaws require prompt upgrades across supported LTS branches.",
+      "short_explanation": "Meta Chief AI Officer Alexandr Wang apologized publicly on December 29, 2026, after The New York Times published audio from a private Greenoaks startup retreat where he used a slur about human intelligence and warned that big tech and AI could hollow out the human economy.",
+      "why_it_matters": "Highlights the stark gap between Big Tech's optimistic public AI messaging and how senior AI executives privately view labor displacement and AI dominance.",
       "importance_score": 4,
       "recency_score": 5,
       "credibility_status": "Confirmed",
-      "recommended_format": "Security Alert",
-      "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Summarize the newly disclosed XWiki RCE/CSRF advisories and the exact patched versions across 16.x, 17.x, and 18.x branches.",
+      "recommended_format": "Industry Analysis",
+      "target_audience": "General technology audience",
+      "suggested_editorial_angle": "Contrast Meta's public AI narrative with the leaked private remarks and examine why executive rhetoric is intensifying regulatory and public scrutiny.",
       "priority_score": 4.45,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Stably AI Orca Surges Past 180k Stars with v1.4.326 Multi-Agent IDE & External Handoffs",
+      "topic_title": "Anthropic Faces Scrutiny Over Claude Desktop Fraud-Prevention Background Scan",
+      "category": "Artificial Intelligence",
+      "discovery_date": "2026-12-30",
+      "original_publication_date": "2026-12-29",
+      "source_links": [
+        "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+      ],
+      "short_explanation": "Anthropic acknowledged and dialed back a background fraud-prevention test in its Claude desktop app after security researchers raised alarms that the test ran broader system/data checks than users expected.",
+      "why_it_matters": "As AI assistants move from browser chatboxes into native desktop apps with local access, trust and transparent permission boundaries become critical for everyday users.",
+      "importance_score": 4,
+      "recency_score": 5,
+      "credibility_status": "Reported",
+      "recommended_format": "Breaking Tech News",
+      "target_audience": "General technology audience",
+      "suggested_editorial_angle": "Explain what happened in Anthropic's desktop test and why local AI desktop apps raise new privacy and permission expectations.",
+      "priority_score": 4.23,
+      "publishable": true,
+      "filter_reason": "Eligible for editorial selection"
+    },
+    {
+      "topic_title": "Ruby 4.1.0 Released with Production-Ready ZJIT, Per-Ractor GC, and Post-Quantum Cryptography",
       "category": "Software Development & Programming",
       "discovery_date": "2026-12-30",
-      "original_publication_date": "2026-12-28",
+      "original_publication_date": "2026-12-25",
       "source_links": [
-        "https://orca.dev/",
-        "https://orca.dev/changelog",
-        "https://github.com/stablyai"
+        "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+        "https://www.phoronix.com/news/Ruby-4.1-Released"
       ],
-      "short_explanation": "Open-source Agent Development Environment Orca (stablyai/orca) surged past 180k+ GitHub stars in late December 2026 alongside v1.4.326, adding a unified workspace sidebar and external bot-question handoffs to Telegram, GitLab, Linear, and Jira.",
-      "why_it_matters": "Developer tooling is shifting from single-editor copilots to multi-agent orchestration IDEs that run parallel Claude Code and Codex fleets across isolated Git worktrees.",
+      "short_explanation": "The Ruby core team released Ruby 4.1.0 on December 25, 2026, promoting the Rust-based ZJIT compiler to production readiness, cutting RailsBench memory usage by 16% to 96 MB, adding per-Ractor garbage collection, and introducing Post-Quantum Cryptography (ML-KEM, ML-DSA, SLH-DSA) support via OpenSSL 3.5+.",
+      "why_it_matters": "Major annual language runtime milestone delivering lower memory overhead, parallel garbage collection without global pauses, and post-quantum security primitives for production web services.",
       "importance_score": 4,
       "recency_score": 4,
       "credibility_status": "Confirmed",
       "recommended_format": "Technical Explainer",
-      "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Highlight how Orca orchestrates parallel coding agents in isolated Git worktrees with mobile/Telegram handoffs and why multi-agent ADEs are trending.",
+      "target_audience": "Beginner",
+      "suggested_editorial_angle": "Explain in accessible terms how Ruby 4.1 cuts memory use, speeds up multi-core work, and prepares web apps for post-quantum encryption.",
       "priority_score": 4.15,
+      "publishable": true,
+      "filter_reason": "Eligible for editorial selection"
+    },
+    {
+      "topic_title": "OpenAI Proposes Perplexity as an AI Safety Speed Limit While METR Finds Blind Spots",
+      "category": "Artificial Intelligence",
+      "discovery_date": "2026-12-30",
+      "original_publication_date": "2026-12-28",
+      "source_links": [
+        "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      ],
+      "short_explanation": "OpenAI proposed using perplexity—a measure of how well a model predicts the next token—as a standardized safety pacing metric, while METR researchers showed models with identical perplexity can have vastly different reasoning abilities.",
+      "why_it_matters": "Shows the growing debate over how AI labs measure dangerous capability jumps before deploying frontier models.",
+      "importance_score": 4,
+      "recency_score": 4,
+      "credibility_status": "Reported",
+      "recommended_format": "Technical Explainer",
+      "target_audience": "Beginner",
+      "suggested_editorial_angle": "Demystify what perplexity means in language models and why safety evaluators say a single statistical score cannot capture reasoning risk.",
+      "priority_score": 3.93,
+      "publishable": true,
+      "filter_reason": "Eligible for editorial selection"
+    },
+    {
+      "topic_title": "NVIDIA's Expanding AI Startup Empire and Multi-Billion-Dollar Investments",
+      "category": "Technology Companies & Industry",
+      "discovery_date": "2026-12-30",
+      "original_publication_date": "2026-12-29",
+      "source_links": [
+        "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      ],
+      "short_explanation": "A year-end TechCrunch breakdown examines how NVIDIA has deployed billions into top AI startups—including coding-agent and infrastructure leaders—cementing both hardware demand and equity influence across the AI ecosystem.",
+      "why_it_matters": "Illustrates how NVIDIA's venture investments create a self-reinforcing flywheel of GPU demand and strategic control over the next wave of AI companies.",
+      "importance_score": 3,
+      "recency_score": 5,
+      "credibility_status": "Reported",
+      "recommended_format": "Industry Analysis",
+      "target_audience": "General technology audience",
+      "suggested_editorial_angle": "Break down why NVIDIA invests heavily in AI startups and what circular hardware-equity flywheels mean for competition.",
+      "priority_score": 3.68,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     }
