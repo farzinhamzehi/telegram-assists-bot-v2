@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-30T02:12:11.628245+00:00",
-  "last_run_completed_at": "2026-12-30T02:17:29.751837+00:00",
-  "last_publish_at": "2026-12-30T02:17:29.751837+00:00",
-  "last_published_slug": "2026-12-29_moore-threads-mtt-s6000-c256-supernode",
-  "last_message_id": 481,
-  "next_due_at": "2026-12-30T06:17:29.751837+00:00",
+  "last_run_started_at": "2026-12-30T06:12:12.851841+00:00",
+  "last_run_completed_at": "2026-12-30T06:17:52.196664+00:00",
+  "last_publish_at": "2026-12-30T06:17:52.196664+00:00",
+  "last_published_slug": "2026-12-30_openclaw-sandbox-escape-cve-2026-161555",
+  "last_message_id": 482,
+  "next_due_at": "2026-12-30T10:17:52.196664+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 110,
-    "published": 110,
+    "runs": 111,
+    "published": 111,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 23
+    "completed_no_publish": 24
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T11:01:01.570546+00:00",
-      "status": "published",
-      "slug": "2026-12-27_springer-nature-cyberattack-outage",
-      "message_id": 457,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-27T12:00:50.982422+00:00",
-      "status": "published",
-      "slug": "2026-12-27_skyfall-local-macos-agent",
-      "message_id": 458,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-27T13:02:24.004705+00:00",
       "status": "quality_failed",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-29_moore-threads-mtt-s6000-c256-supernode",
       "message_id": 481,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-30T06:17:49.872075+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-30T06:17:52.196664+00:00",
+      "status": "published",
+      "slug": "2026-12-30_openclaw-sandbox-escape-cve-2026-161555",
+      "message_id": 482,
       "detail": "Published via sendPhoto"
     }
   ],
