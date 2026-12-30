@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-29T22:12:00.820349+00:00",
-  "last_run_completed_at": "2026-12-29T22:17:55.824709+00:00",
-  "last_publish_at": "2026-12-29T22:17:55.824709+00:00",
-  "last_published_slug": "nasa-iss-cooling-loop-b-spacewalk-repair",
-  "last_message_id": 480,
-  "next_due_at": "2026-12-30T02:17:55.824709+00:00",
+  "last_run_started_at": "2026-12-30T02:12:11.628245+00:00",
+  "last_run_completed_at": "2026-12-30T02:17:29.751837+00:00",
+  "last_publish_at": "2026-12-30T02:17:29.751837+00:00",
+  "last_published_slug": "2026-12-29_moore-threads-mtt-s6000-c256-supernode",
+  "last_message_id": 481,
+  "next_due_at": "2026-12-30T06:17:29.751837+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 109,
-    "published": 109,
+    "runs": 110,
+    "published": 110,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 22
+    "completed_no_publish": 23
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T09:02:28.419870+00:00",
-      "status": "published",
-      "slug": "2026-12-27_coinbase-deposit-bug-theft",
-      "message_id": 455,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-27T10:00:17.118644+00:00",
-      "status": "published",
-      "slug": "2026-12-27_big-tech-data-center-community-managers",
-      "message_id": 456,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-27T11:01:01.570546+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "nasa-iss-cooling-loop-b-spacewalk-repair",
       "message_id": 480,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-30T02:17:26.905176+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-30T02:17:29.751837+00:00",
+      "status": "published",
+      "slug": "2026-12-29_moore-threads-mtt-s6000-c256-supernode",
+      "message_id": 481,
       "detail": "Published via sendPhoto"
     }
   ],

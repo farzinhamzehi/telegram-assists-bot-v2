@@ -2369,6 +2369,29 @@
       "sha256": "56e8a82a64b36234f9a92800df154a3d25be25a3656564f5c8de8494f218c6dc",
       "message_id": 480,
       "published_at": "2026-12-29T22:17:55.814465+00:00"
+    },
+    {
+      "slug": "2026-12-29_moore-threads-mtt-s6000-c256-supernode",
+      "title": "Moore Threads Unveils MTT S6000 AI GPU, 256-GPU C256 Supernode, and KUAE 3.0 100K-GPU Cluster",
+      "category": "Hardware & Computing",
+      "pillar": "Hardware & Computing",
+      "audience": "Advanced",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://www.caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html",
+        "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/",
+        "https://www.yicaiglobal.com/news/chinas-moore-threads-unveils-new-generation-gpu-products",
+        "https://www.citynewsservice.cn/articles/china-biz-buzz/tech/moore-threads-launches-next-gen-flagship-cpu-png9xqzm"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-29_moore-threads-mtt-s6000-c256-supernode.png"
+      ],
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sha256": "fdb81d0de81893c7518240b184b4f85df5df907d817ac683bec34cb9d4ef938c",
+      "message_id": 481,
+      "published_at": "2026-12-30T02:17:29.744245+00:00"
     }
   ],
   "rejected": [

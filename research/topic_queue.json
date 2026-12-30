@@ -1,88 +1,112 @@
 {
   "ranked": [
     {
-      "topic_title": "NASA and CSA Astronauts Complete Third Spacewalk to Restore ISS Cooling Loop B",
-      "category": "Science & Emerging Technologies",
-      "discovery_date": "2026-12-29",
+      "topic_title": "Moore Threads Unveils MTT S6000 AI GPU, 256-GPU C256 Supernode, and KUAE 3.0 100K-GPU Cluster",
+      "category": "Hardware & Computing",
+      "discovery_date": "2026-12-30",
       "original_publication_date": "2026-12-29",
       "source_links": [
-        "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
-        "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
-        "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/"
+        "https://www.caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html",
+        "https://www.yicaiglobal.com/news/chinas-moore-threads-unveils-new-generation-gpu-products",
+        "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/",
+        "https://www.citynewsservice.cn/articles/china-biz-buzz/tech/moore-threads-launches-next-gen-flagship-cpu-png9xqzm"
       ],
-      "short_explanation": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed a 6-hour, 27-minute third emergency spacewalk on December 29, 2026, connecting four ammonia fluid lines to a spare pump module and restoring full dual-loop thermal redundancy to the International Space Station after a December 21 pump failure.",
-      "why_it_matters": "The repair saved the ISS from operating on a single cooling loop without thermal redundancy, demonstrating rapid orbital hardware troubleshooting—including a ground-devised vise-grip workaround for a jammed quick-disconnect clamp—to keep science freezers and life-support systems running safely.",
+      "short_explanation": "At its MUSA Developer Conference (MDC 2026) on December 29, 2026, Chinese GPU designer Moore Threads unveiled the MTT S6000 flagship AI training GPU (144GB HBM3e, native FP4–FP64, 3x AI compute and 2.7x memory bandwidth over S5000), the 16-GPU SGX6000H server, the liquid-cooled 256-GPU MTT C256 supernode (610 PFLOPS, 37TB memory), and the KUAE 3.0 architecture targeting 100,000-GPU clusters.",
+      "why_it_matters": "The announcement illustrates how Chinese silicon vendors are moving from standalone accelerators to rack-scale liquid-cooled supernodes and 100K-GPU cluster blueprints to compete with Nvidia rack architectures, though regulatory disclosures note the hardware is still in early customer evaluation without immediate commercial revenue.",
       "importance_score": 5,
       "recency_score": 5,
       "credibility_status": "Confirmed",
-      "recommended_format": "Breaking Tech News",
-      "target_audience": "Beginner",
-      "suggested_editorial_angle": "Explain how the ISS dual-loop ammonia thermal control system works, why losing Loop B forced non-essential science shutdowns, and how ground engineers and astronauts resolved a stuck valve across three spacewalks.",
+      "recommended_format": "Technical Explainer",
+      "target_audience": "Advanced",
+      "suggested_editorial_angle": "Break down the MTT S6000 memory/compute architecture (144GB HBM3e, FP4, 256-GPU copper-interconnect C256 supernode, KUAE 3.0 240-Exaflops/185MW blueprint) while highlighting the regulatory caveat that volume shipments and revenue remain in pre-order evaluation.",
       "priority_score": 5.0,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Anthropic Removes Hidden Device-Fingerprinting Module from Claude Desktop After Backlash",
-      "category": "Artificial Intelligence",
-      "discovery_date": "2026-12-29",
+      "topic_title": "CISA Adds Three Actively Exploited Vulnerabilities to KEV Catalog on December 28, 2026",
+      "category": "Cybersecurity & Privacy",
+      "discovery_date": "2026-12-30",
       "original_publication_date": "2026-12-28",
       "source_links": [
-        "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+        "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
       ],
-      "short_explanation": "Anthropic disabled and removed a quiet fraud-prevention test in Claude Desktop and mobile apps that scanned device identifiers, hardware specs, and network/security settings between December 15 and 27.",
-      "why_it_matters": "Raises major trust and transparency questions around local AI desktop clients collecting system telemetry without explicit user disclosure.",
+      "short_explanation": "On December 28, 2026, CISA added three actively exploited flaws to its Known Exploited Vulnerabilities catalog: Six Apart Movable Type code injection (CVE-2026-139968), SonicWall SMA1000 authentication bypass (CVE-2026-152654), and Rocket Software Rocket Terminal Emulator missing authentication (CVE-2026-155261).",
+      "why_it_matters": "Federal agencies and enterprise security teams face mandatory remediation deadlines as attackers actively weaponize authentication bypass and code injection flaws in internet-facing appliances and CMS platforms.",
       "importance_score": 4,
       "recency_score": 5,
       "credibility_status": "Confirmed",
-      "recommended_format": "Breaking Tech News",
-      "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Detail what telemetry was collected, why Anthropic pulled it, and what developers should check in desktop AI client privacy policies.",
+      "recommended_format": "Security Alert",
+      "target_audience": "Intermediate",
+      "suggested_editorial_angle": "Summarize the newly added CISA KEV vulnerabilities (Movable Type and Rocket Terminal Emulator alongside SonicWall) and immediate mitigation priorities.",
       "priority_score": 4.45,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Dutch Court Bans Meta AI Smart Glasses Sales Over GDPR Consent Violations",
-      "category": "Technology Companies & Industry",
-      "discovery_date": "2026-12-29",
-      "original_publication_date": "2026-12-24",
+      "topic_title": "TSMC Reportedly Finalizes 5% to 10% Price Hike on 2nm, 3nm, and 5nm Nodes for Q1 2027",
+      "category": "Hardware & Computing",
+      "discovery_date": "2026-12-30",
+      "original_publication_date": "2026-12-29",
       "source_links": [
-        "https://labs.cloudsecurityalliance.org/research/csa-research-note-dutch-meta-glasses-ruling-ai-wearables-gdp/"
+        "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau",
+        "https://daily.semidoped.com/p/daily-update-tuesday-december-29th"
       ],
-      "short_explanation": "An Amsterdam District Court interim relief judge barred Meta from selling AI camera glasses in the Netherlands and processing captured Dutch audio/images for AI training without a valid GDPR basis.",
-      "why_it_matters": "Sets a major European regulatory precedent for always-on wearable cameras feeding multimodal AI training pipelines.",
+      "short_explanation": "Taiwanese financial media reported on December 28-29, 2026, that TSMC plans to raise advanced-node wafer pricing (2nm, 3nm, and 5nm) by 5% to 10% starting in Q1 2027, with extra surcharges for unallocated HPC orders as advanced capacity utilization hovers near 97%.",
+      "why_it_matters": "Higher leading-edge wafer pricing directly impacts the bill of materials for next-generation AI accelerators, server CPUs, and flagship mobile SoCs across NVIDIA, AMD, Apple, and hyperscalers.",
       "importance_score": 4,
-      "recency_score": 4,
-      "credibility_status": "Confirmed",
+      "recency_score": 5,
+      "credibility_status": "Reported",
       "recommended_format": "Industry Analysis",
       "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Examine the GDPR tension between wearable AI cameras recording bystanders and model training pipelines.",
-      "priority_score": 4.15,
+      "suggested_editorial_angle": "Explain why 97% utilization on 2nm/3nm nodes gives TSMC pricing leverage over hyperscale HPC and AI chipmakers, while clearly noting TSMC declined to confirm pricing specifics.",
+      "priority_score": 4.23,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Intel Lands Reported $16B-$22B in China Commitments for Crescent Island (D270) AI Inference GPU",
-      "category": "Hardware & Computing",
-      "discovery_date": "2026-12-29",
-      "original_publication_date": "2026-12-22",
+      "topic_title": "C-Kernel-Engine: Declarative CPU-Native Numerical Compiler for Local LLM Inference",
+      "category": "Software Development & Programming",
+      "discovery_date": "2026-12-30",
+      "original_publication_date": "2026-12-28",
       "source_links": [
-        "https://www.techtarget.com/news/intel-reportedly-lands-up-to-22b-in-china-ai-chip-commitments/886619/"
+        "https://github.com/C-Kernel-Engine/C-Kernel-Engine"
       ],
-      "short_explanation": "Chinese hyperscalers including ByteDance, Alibaba, and Tencent reportedly made non-binding commitments for over 2 million units of Intel's upcoming Xe3P-based Crescent Island (D270) inference GPU featuring 160 GB LPDDR5X memory.",
-      "why_it_matters": "Unlike HBM-heavy accelerators, Intel's LPDDR5X-based 350W PCIe card targets memory-capacity-bound LLM inference and agentic workloads while navigating tightening U.S. export rules.",
-      "importance_score": 4,
-      "recency_score": 3,
-      "credibility_status": "Reported",
-      "recommended_format": "Industry Analysis",
+      "short_explanation": "C-Kernel-Engine lowers neural network model circuits into explicit, inspectable C runtimes compiled to shared libraries (.so) with hardware-aware SIMD kernels (AVX2, ARM NEON) and strict <1e-5 numerical parity against PyTorch and llama.cpp.",
+      "why_it_matters": "Demonstrates an alternative compiler-first approach to CPU LLM inference without heavy GPU framework dependencies, letting systems engineers inspect exact memory buffer offsets.",
+      "importance_score": 3,
+      "recency_score": 4,
+      "credibility_status": "Confirmed",
+      "recommended_format": "Technical Explainer",
       "target_audience": "Advanced",
-      "suggested_editorial_angle": "Compare LPDDR5X high-capacity inference cards vs HBM-based GPUs for long-context and agentic serving, alongside export-control uncertainty.",
-      "priority_score": 3.62,
+      "suggested_editorial_angle": "Explain how circuit-to-C lowering and explicit buffer-sharing IR enable deterministic CPU inference.",
+      "priority_score": 3.6,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     }
   ],
-  "filtered": [],
+  "filtered": [
+    {
+      "topic_title": "EeroQ Completes Tapeout of 16,000-Electron Maple Lake Quantum Processor for Sandia CMOS Fab",
+      "category": "Science & Emerging Technologies",
+      "discovery_date": "2026-12-30",
+      "original_publication_date": "2026-12-08",
+      "source_links": [
+        "https://www.prnewswire.com/news-releases/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture-302960880.html",
+        "https://quantumcomputingreport.com/eeroq-completes-tapeout-of-16000-electron-maple-lake-quantum-processor-architecture-for-fabrication-at-sandia-national-laboratories/"
+      ],
+      "short_explanation": "EeroQ announced the tapeout of Maple Lake, a 200nm CMOS electrons-on-superfluid-helium quantum chip fabricated at Sandia National Laboratories capable of trapping and shuttling over 16,000 electrons with on-chip microwave readout circuitry.",
+      "why_it_matters": "Bridges standard CMOS semiconductor fabrication with large-scale electron-on-helium qubit control layouts.",
+      "importance_score": 4,
+      "recency_score": 2,
+      "credibility_status": "Confirmed",
+      "recommended_format": "Technical Explainer",
+      "target_audience": "Advanced",
+      "suggested_editorial_angle": "Explain EeroQ's scale-first CMOS approach to electron-on-helium quantum processors.",
+      "priority_score": 3.55,
+      "publishable": false,
+      "filter_reason": "Stale story (22d old as of 2026-12-30; original_publication_date=2026-12-08)"
+    }
+  ],
   "duplicates_merged": 0
 }
