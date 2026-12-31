@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-31_mozilla-firefox-eu-dma-8m-users",
+  "title": "Mozilla Says EU Digital Markets Act Helped Firefox Gain 8 Million Users",
+  "category": "Internet & Digital Industry",
+  "template": "Industry Analysis",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-29",
+  "publication_date": "2026-12-29",
+  "research_notes": "research/2026-12-31_mozilla-firefox-eu-dma-8m-users.md",
+  "sources": [
+    "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/",
+    "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+    "https://thenextweb.com/news/firefox-8-million-users-eu-browser-choice-mozilla-ceo"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-31_mozilla-firefox-eu-dma-8m-users.png"
+  ],
+  "created_at": "2026-12-31T06:16:00Z"
+}

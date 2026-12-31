@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-31T02:12:30.739679+00:00",
-  "last_run_completed_at": "2026-12-31T02:18:32.402145+00:00",
-  "last_publish_at": "2026-12-31T02:18:32.402145+00:00",
-  "last_published_slug": "php-8-2-end-of-life-2026",
-  "last_message_id": 487,
-  "next_due_at": "2026-12-31T06:18:32.402145+00:00",
+  "last_run_started_at": "2026-12-31T06:12:40.681630+00:00",
+  "last_run_completed_at": "2026-12-31T06:19:09.682043+00:00",
+  "last_publish_at": "2026-12-31T06:19:09.682043+00:00",
+  "last_published_slug": "2026-12-31_mozilla-firefox-eu-dma-8m-users",
+  "last_message_id": 488,
+  "next_due_at": "2026-12-31T10:19:09.682043+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 116,
-    "published": 116,
+    "runs": 117,
+    "published": 117,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 29
+    "completed_no_publish": 30
   },
   "recent_runs": [
-    {
-      "at": "2026-12-28T00:38:39.035492+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
-    {
-      "at": "2026-12-28T01:38:21.957513+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
     {
       "at": "2026-12-28T02:37:26.730681+00:00",
       "status": "completed_no_publish",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "php-8-2-end-of-life-2026",
       "message_id": 487,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-31T06:19:07.347867+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-31T06:19:09.682043+00:00",
+      "status": "published",
+      "slug": "2026-12-31_mozilla-firefox-eu-dma-8m-users",
+      "message_id": 488,
       "detail": "Published via sendPhoto"
     }
   ],
