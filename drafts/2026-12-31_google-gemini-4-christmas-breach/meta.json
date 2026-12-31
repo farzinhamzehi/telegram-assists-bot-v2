@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-31_google-gemini-4-christmas-breach",
+  "title": "Google Discloses Christmas Breach of Cloud Testing Environment Containing Gemini 4 Code",
+  "category": "Technology Companies & Industry",
+  "template": "templates/06-technology-news.md",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-24",
+  "publication_date": "2026-12-29",
+  "research_notes": "research/2026-12-31_google-gemini-4-christmas-breach.md",
+  "sources": [
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-31_google-gemini-4-christmas-breach.png"
+  ],
+  "created_at": "2026-12-31T22:15:30Z"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-31_google-gemini-4-christmas-breach",
+  "title": "Google Discloses Christmas Breach of Cloud Testing Environment Containing Gemini 4 Code",
+  "category": "Technology Companies & Industry",
+  "pillar": "Technology Companies & Industry",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 616,
+  "rendered_utf16": 617,
+  "media_paths": [
+    "media/generated/2026-12-31_google-gemini-4-christmas-breach.png"
+  ],
+  "sha256": "78b3ea8caecdb73a8e3345d693731f3bd8d225a028fee64c22f6c18ae10211f9",
+  "prepared_at": "2026-12-31T22:18:38.916901+00:00",
+  "mode": "autonomous"
+}

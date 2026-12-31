@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-31T18:13:00.187668+00:00",
-  "last_run_completed_at": "2026-12-31T18:20:13.129907+00:00",
-  "last_publish_at": "2026-12-31T18:20:13.129907+00:00",
-  "last_published_slug": "2026-12-31_gleam-1-20-semver-audit",
-  "last_message_id": 491,
-  "next_due_at": "2026-12-31T22:20:13.129907+00:00",
+  "last_run_started_at": "2026-12-31T22:12:54.492441+00:00",
+  "last_run_completed_at": "2026-12-31T22:18:38.926314+00:00",
+  "last_publish_at": "2026-12-31T22:18:38.926314+00:00",
+  "last_published_slug": "2026-12-31_google-gemini-4-christmas-breach",
+  "last_message_id": 492,
+  "next_due_at": "2027-01-01T02:18:38.926314+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 120,
-    "published": 120,
+    "runs": 121,
+    "published": 121,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 33
+    "completed_no_publish": 34
   },
   "recent_runs": [
-    {
-      "at": "2026-12-28T06:46:21.371703+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
-    {
-      "at": "2026-12-28T06:46:34.055958+00:00",
-      "status": "published",
-      "slug": "2026-12-28_google-deepmind-gemini-cryptanalysis-safeguards",
-      "message_id": 466,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-28T08:20:25.941791+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-31_gleam-1-20-semver-audit",
       "message_id": 491,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-31T22:18:36.694347+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-31T22:18:38.926314+00:00",
+      "status": "published",
+      "slug": "2026-12-31_google-gemini-4-christmas-breach",
+      "message_id": 492,
       "detail": "Published via sendPhoto"
     }
   ],
