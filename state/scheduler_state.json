@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-31T14:12:49.004154+00:00",
-  "last_run_completed_at": "2026-12-31T14:19:34.110969+00:00",
-  "last_publish_at": "2026-12-31T14:19:34.110969+00:00",
-  "last_published_slug": "2026-12-31_alibaba-qwen-audio-4-suite",
-  "last_message_id": 490,
-  "next_due_at": "2026-12-31T18:19:34.110969+00:00",
+  "last_run_started_at": "2026-12-31T18:13:00.187668+00:00",
+  "last_run_completed_at": "2026-12-31T18:20:13.129907+00:00",
+  "last_publish_at": "2026-12-31T18:20:13.129907+00:00",
+  "last_published_slug": "2026-12-31_gleam-1-20-semver-audit",
+  "last_message_id": 491,
+  "next_due_at": "2026-12-31T22:20:13.129907+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 119,
-    "published": 119,
+    "runs": 120,
+    "published": 120,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 32
+    "completed_no_publish": 33
   },
   "recent_runs": [
-    {
-      "at": "2026-12-28T06:27:13.894646+00:00",
-      "status": "uncertain_timeout",
-      "slug": "2026-12-28_blood-lang-hands-on-video",
-      "message_id": null,
-      "detail": "Network/timeout error (The read operation timed out). DO NOT blindly retry: verify in channel whether the post was delivered."
-    },
-    {
-      "at": "2026-12-28T06:28:31.045545+00:00",
-      "status": "published",
-      "slug": "2026-12-28_blood-lang-hands-on-video",
-      "message_id": 464,
-      "detail": "Published manually via sendVideo (duplicate 465 deleted; kept 464)"
-    },
     {
       "at": "2026-12-28T06:46:21.371703+00:00",
       "status": "completed_no_publish",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-31_alibaba-qwen-audio-4-suite",
       "message_id": 490,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-31T18:20:09.895892+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-31T18:20:13.129907+00:00",
+      "status": "published",
+      "slug": "2026-12-31_gleam-1-20-semver-audit",
+      "message_id": 491,
       "detail": "Published via sendPhoto"
     }
   ],

@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-31_gleam-1-20-semver-audit",
+  "title": "Gleam v1.20.0 Bans ZeroVer, Verifies SemVer on Publish, and Adds gleam audit",
+  "category": "Software Development & Programming",
+  "pillar": "Software Development & Programming",
+  "audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 602,
+  "rendered_utf16": 603,
+  "media_paths": [
+    "media/generated/2026-12-31_gleam-1-20-semver-audit.png"
+  ],
+  "sha256": "d6c9696217e3ea633daa80ba10ac1e5319dab1e8e991df3573bd6fc2f8cb061e",
+  "prepared_at": "2026-12-31T18:20:13.119804+00:00",
+  "mode": "autonomous"
+}

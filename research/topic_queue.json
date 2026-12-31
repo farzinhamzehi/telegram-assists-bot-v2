@@ -1,107 +1,85 @@
 {
   "ranked": [
     {
-      "topic_title": "Alibaba Releases Qwen-Audio-4 Suite with Full-Duplex Voice, 153-Language ASR, and Top-Ranked TTS",
-      "category": "Artificial Intelligence",
+      "topic_title": "Gleam v1.20.0 Bans ZeroVer, Verifies SemVer on Publish, and Adds gleam audit",
+      "category": "Software Development & Programming",
       "discovery_date": "2026-12-31",
       "original_publication_date": "2026-12-30",
       "source_links": [
-        "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live-client-events",
-        "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
-        "https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/",
-        "https://www.techinasia.com/news/alibaba-debuts-qwenaudio4-speech-ai-inhouse-chip"
+        "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+        "https://github.com/gleam-lang/gleam/releases/tag/v1.20.0",
+        "https://daily.dev/posts/banning-zerover-and-verifying-semver-gleam-v1-20-0-mvib8wmsm"
       ],
-      "short_explanation": "Alibaba launched Qwen-Audio-4 on December 30, 2026 via Model Studio (DashScope), splitting its speech stack into three specialized models: Qwen-Audio-4-Live (full-duplex voice with background task delegation), Qwen-Audio-4-ASR (153-language speech recognition with real-time diarization), and Qwen-Audio-4-TTS (138 languages, 24 dialects, top Artificial Analysis Speech Arena Elo). Parts of post-training ran on Alibaba's in-house Zhenwu AI chips.",
-      "why_it_matters": "Marks a shift from monolithic audio models to production-grade, decoupled full-duplex voice agent architectures capable of executing background tasks mid-conversation while demonstrating competitive training on non-NVIDIA in-house silicon.",
+      "short_explanation": "Gleam v1.20.0 removes support for publishing v0.x.y (ZeroVer) packages, adds Elm-style automatic SemVer verification to gleam publish, introduces gleam audit backed by Erlang Ecosystem Foundation CNA advisories, enables edb BEAM breakpoint debugging, and stops querying the Hex API during builds.",
+      "why_it_matters": "Package ecosystems struggle with breaking changes hidden behind perpetual 0.x releases and unverified version bumps. Gleam enforces v1+ and checks public API diffs at publish time while adding built-in CVE auditing and zero-API-rate-limit dependency resolution.",
       "importance_score": 5,
       "recency_score": 5,
       "credibility_status": "Confirmed",
-      "recommended_format": "Breaking Tech News",
-      "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Explain how Alibaba's three-part Qwen-Audio-4 suite separates real-time full-duplex speech from background agent execution, its 153-language ASR and #1 TTS benchmark standing, and the strategic significance of training on in-house Zhenwu chips.",
+      "recommended_format": "Technical Explainer",
+      "target_audience": "Intermediate",
+      "suggested_editorial_angle": "Why Gleam banned 0.x.y packages and built automatic SemVer API verification and CVE auditing directly into its language toolchain.",
       "priority_score": 5.0,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "Google Discloses Cloud Testing Environment Intrusion and Code Exfiltration for Gemini 4 Hydrogen and Carbon",
-      "category": "Artificial Intelligence",
-      "discovery_date": "2026-12-31",
-      "original_publication_date": "2026-12-30",
-      "source_links": [
-        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-        "https://www.mindstudio.ai/blog/google-gemini-weights-hack"
-      ],
-      "short_explanation": "In an SEC Form 8-K and official security blog post, Google disclosed a December 24-25 intrusion into a standalone cloud testing environment via compromised employee credentials, resulting in exfiltration of code copies for Gemini 4 Hydrogen and Gemini 4 Carbon. Google confirmed no user data, training data, or unreleased models were accessed.",
-      "why_it_matters": "Highlights the growing security surface around frontier AI model repositories and testing environments, even when user data and core production systems remain isolated.",
-      "importance_score": 4,
-      "recency_score": 5,
-      "credibility_status": "Confirmed",
-      "recommended_format": "Security Alert",
-      "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Summarize Google's official disclosure, clarify the distinction between model code exfiltration and model weights/user data, and explain why isolated testing environments are prime targets.",
-      "priority_score": 4.45,
-      "publishable": true,
-      "filter_reason": "Eligible for editorial selection"
-    },
-    {
-      "topic_title": "Apple Tops 2026 'Magnificent Seven' Near $5T Valuation While NVIDIA Slides ~25% YTD Amid AI CapEx Scrutiny",
+      "topic_title": "Google Discloses Christmas Breach of Cloud Testing Environment Containing Gemini 4 Code",
       "category": "Technology Companies & Industry",
       "discovery_date": "2026-12-31",
-      "original_publication_date": "2026-12-30",
+      "original_publication_date": "2026-12-29",
       "source_links": [
-        "https://seekingalpha.com/news/4686391-magnificent-seven-split-three-climb-four-sink-in-volatile-2026"
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
       ],
-      "short_explanation": "Closing out 2026, Apple climbed ~25-26% YTD to approach a $5 trillion valuation on strong iPhone and Services revenue and disciplined CapEx, while NVIDIA dropped ~24-27% YTD to #4 in market cap despite record data center revenue amid investor anxiety over AI infrastructure spending and export controls.",
-      "why_it_matters": "Signals a major market inflection at the end of 2026 where investors rewarded disciplined hardware/ecosystem cash flows over unconstrained AI infrastructure spending.",
+      "short_explanation": "Alphabet and Google disclosed that an attacker used a compromised employee credential on December 24–25, 2026 to access a standalone cloud testing environment and copy code linked to Gemini 4 Hydrogen and Gemini 4 Carbon, with no customer, training, or unreleased model data affected.",
+      "why_it_matters": "Highlights escalating targeted attacks against frontier AI labs' codebases and test environments, and the distinction between source code exfiltration and model weights.",
       "importance_score": 4,
-      "recency_score": 5,
-      "credibility_status": "Confirmed",
-      "recommended_format": "Industry Analysis",
-      "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Compare Apple's disciplined capital strategy with the market's scrutiny of NVIDIA and hyperscaler AI CapEx at the close of 2026.",
-      "priority_score": 4.45,
-      "publishable": true,
-      "filter_reason": "Eligible for editorial selection"
-    },
-    {
-      "topic_title": "Anthropic Removes Undocumented 'Umber Finch' Device Fingerprinting Module from Claude Desktop After Developer Backlash",
-      "category": "Artificial Intelligence",
-      "discovery_date": "2026-12-31",
-      "original_publication_date": "2026-12-28",
-      "source_links": [
-        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-        "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
-      ],
-      "short_explanation": "After independent developers reverse-engineered Claude Desktop and uncovered an undocumented 'umber-finch.bin' anti-fraud fingerprinting module collecting hardware IDs and system telemetry, Anthropic apologized, ended the December 15-27 test, deleted collected data, and shipped updates removing the code.",
-      "why_it_matters": "Underscores the tension between AI labs' anti-abuse/anti-reseller enforcement and developer expectations around desktop app transparency and local system privacy.",
-      "importance_score": 4,
-      "recency_score": 4,
-      "credibility_status": "Confirmed",
-      "recommended_format": "Industry Analysis",
-      "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Explain what developers found in Umber Finch, Anthropic's stated anti-fraud rationale, and why transparency in AI desktop clients is critical for developer trust.",
-      "priority_score": 4.15,
-      "publishable": true,
-      "filter_reason": "Eligible for editorial selection"
-    },
-    {
-      "topic_title": "OpenAI Apologizes for Holiday Rate-Limit Confusion and Issues Surprise December 31 Reset",
-      "category": "Artificial Intelligence",
-      "discovery_date": "2026-12-31",
-      "original_publication_date": "2026-12-30",
-      "source_links": [
-        "https://gadgetsnow.indiatimes.com/tech-news/openai-reverses-its-december-rate-limit-promise-announces-fresh-reset-for-december-31/articleshow/137190806.cms"
-      ],
-      "short_explanation": "OpenAI Codex lead Thibault Sottiaux apologized to users for confusing back-to-back holiday rate limit resets between December 25 and 29 that inadvertently disrupted weekly countdown timers, and announced a fresh reset for December 31.",
-      "why_it_matters": "Reflects the operational strain of surging agentic coding usage on frontier AI subscriptions and the UX pitfalls of ad-hoc quota resets.",
-      "importance_score": 3,
       "recency_score": 5,
       "credibility_status": "Confirmed",
       "recommended_format": "Breaking Tech News",
       "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Explain why OpenAI's holiday quota resets frustrated power users and what it reveals about compute demand in coding agents.",
+      "suggested_editorial_angle": "What happened in Google's Christmas testing-environment breach and why AI labs are facing targeted exfiltration campaigns.",
+      "priority_score": 4.45,
+      "publishable": true,
+      "filter_reason": "Eligible for editorial selection"
+    },
+    {
+      "topic_title": "Databricks Lakeflow Designer Adds SQL Expression Sorting and Live Genie One Artifacts",
+      "category": "Software Development & Programming",
+      "discovery_date": "2026-12-31",
+      "original_publication_date": "2026-12-29",
+      "source_links": [
+        "https://docs.databricks.com/aws/en/release-notes/product/2026/december"
+      ],
+      "short_explanation": "Databricks updated Lakeflow Designer on December 29, 2026 with SQL expression sorting in the Sort operator and live data enhancements for Genie One artifacts.",
+      "why_it_matters": "Incremental improvement for data engineering teams building visual ETL pipelines on Databricks.",
+      "importance_score": 3,
+      "recency_score": 5,
+      "credibility_status": "Confirmed",
+      "recommended_format": "Tool & Release Spotlight",
+      "target_audience": "Intermediate",
+      "suggested_editorial_angle": "Year-end Lakeflow Designer updates for data engineers.",
       "priority_score": 3.9,
+      "publishable": true,
+      "filter_reason": "Eligible for editorial selection"
+    },
+    {
+      "topic_title": "Intel oneAPI DPC++/C++ & Fortran Compilers 2026.3.0 Release",
+      "category": "Hardware & Computing",
+      "discovery_date": "2026-12-31",
+      "original_publication_date": "2026-12-23",
+      "source_links": [
+        "https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html"
+      ],
+      "short_explanation": "Intel released version 2026.3.0 of its oneAPI toolkits and compilers (ifx and DPC++/C++), adding C23 vector math functions, OpenMP extensions, and Fortran 2023 deferred-length character variable enhancements.",
+      "why_it_matters": "Keeps Intel's HPC and heterogeneous CPU/GPU toolchain aligned with C23 and Fortran 2023 standards.",
+      "importance_score": 3,
+      "recency_score": 3,
+      "credibility_status": "Confirmed",
+      "recommended_format": "Tool & Release Spotlight",
+      "target_audience": "Advanced",
+      "suggested_editorial_angle": "Compiler updates in Intel oneAPI 2026.3.0 for C23 and Fortran 2023 workloads.",
+      "priority_score": 3.3,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     }

@@ -2598,6 +2598,28 @@
       "sha256": "02c220166fdbae8ff8542d0b6b312b505322f863093cf1c867f15d3d0e2367b0",
       "message_id": 490,
       "published_at": "2026-12-31T14:19:34.098890+00:00"
+    },
+    {
+      "slug": "2026-12-31_gleam-1-20-semver-audit",
+      "title": "Gleam v1.20.0 Bans ZeroVer, Verifies SemVer on Publish, and Adds gleam audit",
+      "category": "Software Development & Programming",
+      "pillar": "Software Development & Programming",
+      "audience": "Intermediate",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+        "https://github.com/gleam-lang/gleam/releases/tag/v1.20.0",
+        "https://daily.dev/posts/banning-zerover-and-verifying-semver-gleam-v1-20-0-mvib8wmsm"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-31_gleam-1-20-semver-audit.png"
+      ],
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "sha256": "d6c9696217e3ea633daa80ba10ac1e5319dab1e8e991df3573bd6fc2f8cb061e",
+      "message_id": 491,
+      "published_at": "2026-12-31T18:20:13.119804+00:00"
     }
   ],
   "rejected": [
