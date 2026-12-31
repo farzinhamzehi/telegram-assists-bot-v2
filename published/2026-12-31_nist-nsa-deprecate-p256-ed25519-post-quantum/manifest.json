@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-31_nist-nsa-deprecate-p256-ed25519-post-quantum",
+  "title": "NSA, CISA & NIST Deprecate P-256 and Ed25519 Elliptic Curves Ahead of 2027 Post-Quantum Cutoff",
+  "category": "Cybersecurity & Privacy",
+  "pillar": "Cybersecurity & Privacy",
+  "audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 591,
+  "rendered_utf16": 592,
+  "media_paths": [
+    "media/generated/2026-12-31_nist-nsa-deprecate-p256-ed25519-post-quantum.png"
+  ],
+  "sha256": "9c1bdd83bda872745b707ebfac0af47322384216cf3cfcaa84a619124062c77f",
+  "prepared_at": "2026-12-31T10:18:50.805349+00:00",
+  "mode": "autonomous"
+}

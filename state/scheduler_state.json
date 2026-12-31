@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-31T06:12:40.681630+00:00",
-  "last_run_completed_at": "2026-12-31T06:19:09.682043+00:00",
-  "last_publish_at": "2026-12-31T06:19:09.682043+00:00",
-  "last_published_slug": "2026-12-31_mozilla-firefox-eu-dma-8m-users",
-  "last_message_id": 488,
-  "next_due_at": "2026-12-31T10:19:09.682043+00:00",
+  "last_run_started_at": "2026-12-31T10:12:49.160362+00:00",
+  "last_run_completed_at": "2026-12-31T10:18:50.814976+00:00",
+  "last_publish_at": "2026-12-31T10:18:50.814976+00:00",
+  "last_published_slug": "2026-12-31_nist-nsa-deprecate-p256-ed25519-post-quantum",
+  "last_message_id": 489,
+  "next_due_at": "2026-12-31T14:18:50.814976+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 117,
-    "published": 117,
+    "runs": 118,
+    "published": 118,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 30
+    "completed_no_publish": 31
   },
   "recent_runs": [
-    {
-      "at": "2026-12-28T02:37:26.730681+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
-    {
-      "at": "2026-12-28T03:37:43.919445+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
     {
       "at": "2026-12-28T04:39:50.386682+00:00",
       "status": "completed_no_publish",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-31_mozilla-firefox-eu-dma-8m-users",
       "message_id": 488,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-31T10:18:48.433153+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-31T10:18:50.814976+00:00",
+      "status": "published",
+      "slug": "2026-12-31_nist-nsa-deprecate-p256-ed25519-post-quantum",
+      "message_id": 489,
       "detail": "Published via sendPhoto"
     }
   ],

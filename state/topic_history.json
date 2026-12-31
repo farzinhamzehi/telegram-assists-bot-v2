@@ -2554,6 +2554,27 @@
       "sha256": "6e695819dfeeb50be5ccfc108e7a0f4db728fb75932c255cc74a46674af09493",
       "message_id": 488,
       "published_at": "2026-12-31T06:19:09.668029+00:00"
+    },
+    {
+      "slug": "2026-12-31_nist-nsa-deprecate-p256-ed25519-post-quantum",
+      "title": "NSA, CISA & NIST Deprecate P-256 and Ed25519 Elliptic Curves Ahead of 2027 Post-Quantum Cutoff",
+      "category": "Cybersecurity & Privacy",
+      "pillar": "Cybersecurity & Privacy",
+      "audience": "Intermediate",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+        "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-31_nist-nsa-deprecate-p256-ed25519-post-quantum.png"
+      ],
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "sha256": "9c1bdd83bda872745b707ebfac0af47322384216cf3cfcaa84a619124062c77f",
+      "message_id": 489,
+      "published_at": "2026-12-31T10:18:50.805349+00:00"
     }
   ],
   "rejected": [
