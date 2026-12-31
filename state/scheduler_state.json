@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-31T10:12:49.160362+00:00",
-  "last_run_completed_at": "2026-12-31T10:18:50.814976+00:00",
-  "last_publish_at": "2026-12-31T10:18:50.814976+00:00",
-  "last_published_slug": "2026-12-31_nist-nsa-deprecate-p256-ed25519-post-quantum",
-  "last_message_id": 489,
-  "next_due_at": "2026-12-31T14:18:50.814976+00:00",
+  "last_run_started_at": "2026-12-31T14:12:49.004154+00:00",
+  "last_run_completed_at": "2026-12-31T14:19:34.110969+00:00",
+  "last_publish_at": "2026-12-31T14:19:34.110969+00:00",
+  "last_published_slug": "2026-12-31_alibaba-qwen-audio-4-suite",
+  "last_message_id": 490,
+  "next_due_at": "2026-12-31T18:19:34.110969+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 118,
-    "published": 118,
+    "runs": 119,
+    "published": 119,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 31
+    "completed_no_publish": 32
   },
   "recent_runs": [
-    {
-      "at": "2026-12-28T04:39:50.386682+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
-    {
-      "at": "2026-12-28T05:12:52.605966+00:00",
-      "status": "published",
-      "slug": "2026-12-27_openai-strong-bsd-family-387",
-      "message_id": 463,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-28T06:27:13.894646+00:00",
       "status": "uncertain_timeout",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2026-12-31_nist-nsa-deprecate-p256-ed25519-post-quantum",
       "message_id": 489,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-31T14:19:30.706787+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-31T14:19:34.110969+00:00",
+      "status": "published",
+      "slug": "2026-12-31_alibaba-qwen-audio-4-suite",
+      "message_id": 490,
       "detail": "Published via sendPhoto"
     }
   ],

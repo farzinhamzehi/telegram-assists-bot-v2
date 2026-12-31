@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-31_alibaba-qwen-audio-4-suite",
+  "title": "Alibaba Releases Qwen-Audio-4 Suite with Full-Duplex Voice, 153-Language ASR, and Top-Ranked TTS",
+  "category": "Artificial Intelligence",
+  "pillar": "Artificial Intelligence",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 599,
+  "rendered_utf16": 600,
+  "media_paths": [
+    "media/generated/2026-12-31_alibaba-qwen-audio-4-suite.png"
+  ],
+  "sha256": "02c220166fdbae8ff8542d0b6b312b505322f863093cf1c867f15d3d0e2367b0",
+  "prepared_at": "2026-12-31T14:19:34.098890+00:00",
+  "mode": "autonomous"
+}

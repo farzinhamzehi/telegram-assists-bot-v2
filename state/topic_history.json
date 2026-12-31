@@ -2575,6 +2575,29 @@
       "sha256": "9c1bdd83bda872745b707ebfac0af47322384216cf3cfcaa84a619124062c77f",
       "message_id": 489,
       "published_at": "2026-12-31T10:18:50.805349+00:00"
+    },
+    {
+      "slug": "2026-12-31_alibaba-qwen-audio-4-suite",
+      "title": "Alibaba Releases Qwen-Audio-4 Suite with Full-Duplex Voice, 153-Language ASR, and Top-Ranked TTS",
+      "category": "Artificial Intelligence",
+      "pillar": "Artificial Intelligence",
+      "audience": "General technology audience",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live-client-events",
+        "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+        "https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/",
+        "https://www.techinasia.com/news/alibaba-debuts-qwenaudio4-speech-ai-inhouse-chip"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-31_alibaba-qwen-audio-4-suite.png"
+      ],
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "sha256": "02c220166fdbae8ff8542d0b6b312b505322f863093cf1c867f15d3d0e2367b0",
+      "message_id": 490,
+      "published_at": "2026-12-31T14:19:34.098890+00:00"
     }
   ],
   "rejected": [
