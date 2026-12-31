@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-30T22:12:31.739960+00:00",
-  "last_run_completed_at": "2026-12-30T22:18:33.192506+00:00",
-  "last_publish_at": "2026-12-30T22:18:33.192506+00:00",
-  "last_published_slug": "spacex-lunarlink-fcc-filing",
-  "last_message_id": 486,
-  "next_due_at": "2026-12-31T02:18:33.192506+00:00",
+  "last_run_started_at": "2026-12-31T02:12:30.739679+00:00",
+  "last_run_completed_at": "2026-12-31T02:18:32.402145+00:00",
+  "last_publish_at": "2026-12-31T02:18:32.402145+00:00",
+  "last_published_slug": "php-8-2-end-of-life-2026",
+  "last_message_id": 487,
+  "next_due_at": "2026-12-31T06:18:32.402145+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 115,
-    "published": 115,
+    "runs": 116,
+    "published": 116,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 28
+    "completed_no_publish": 29
   },
   "recent_runs": [
-    {
-      "at": "2026-12-27T22:38:32.560064+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
-    {
-      "at": "2026-12-27T23:38:58.293233+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
     {
       "at": "2026-12-28T00:38:39.035492+00:00",
       "status": "completed_no_publish",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "spacex-lunarlink-fcc-filing",
       "message_id": 486,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2026-12-31T02:18:30.125056+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2026-12-31T02:18:32.402145+00:00",
+      "status": "published",
+      "slug": "php-8-2-end-of-life-2026",
+      "message_id": 487,
       "detail": "Published via sendPhoto"
     }
   ],

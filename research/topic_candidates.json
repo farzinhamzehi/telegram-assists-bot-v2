@@ -1,92 +1,72 @@
 [
   {
-    "topic_title": "SpaceX Files FCC Application for 605-Satellite Lunarlink Network",
-    "category": "Science & Emerging Technologies",
-    "discovery_date": "2026-12-30",
-    "original_publication_date": "2026-12-28",
+    "topic_title": "PHP 8.2 Reaches End of Security Support on December 31, 2026 (and PHP 8.4 Ends Active Support)",
+    "category": "Software Development & Programming",
+    "discovery_date": "2026-12-31",
+    "original_publication_date": "2026-12-31",
     "source_links": [
-      "https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/3866ecc03ba957507491fcc964e45a2c",
-      "https://satnews.com/2026/12/30/spacex-files-with-fcc-for-605-satellite-lunarlink-communications-network/",
-      "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/",
-      "https://broadbandbreakfast.com/spacex-wants-to-build-605-satellite-communications-network-around-the-moon/"
+      "https://www.php.net/supported-versions.php",
+      "https://www.cpanel.net/blog/security/php-8-point-2-reaches-end-of-life/",
+      "https://cloudlinux.com/blog/php-8-2-eol"
     ],
-    "short_explanation": "SpaceX filed FCC application SAT-LOA-20261228-00510 for Lunarlink, a 605-satellite communications and navigation constellation (288 lunar orbiters and 317 cislunar satellites) that backhauls traffic via optical laser links to Starlink.",
-    "why_it_matters": "Establishes commercial deep-space internet and GPS-like PNT infrastructure for lunar rovers, habitats, and Starship transit, lowering the barrier for universities and space missions.",
+    "short_explanation": "PHP 8.2 officially reaches End of Life (EOL) at midnight on December 31, 2026, ending all official security patches. Simultaneously, PHP 8.4 transitions from active support to security-only support until December 31, 2028, leaving PHP 8.5 and newly released PHP 8.6 (Nov 19, 2026) under active support.",
+    "why_it_matters": "Millions of production web applications, WordPress sites, and Laravel/Symfony backends still run on PHP 8.2. After today, newly discovered CVEs will receive no upstream patches, creating security and compliance (PCI-DSS, SOC 2) risks unless teams upgrade to PHP 8.3–8.6 or use commercial extended security support.",
     "importance_score": 5,
     "recency_score": 5,
     "credibility_status": "Confirmed",
-    "recommended_format": "Breaking Tech News",
-    "target_audience": "Beginner",
-    "suggested_editorial_angle": "Explain how Lunarlink extends Starlink-style internet and GPS-like navigation to the Moon using 605 satellites and optical laser links, in clear terms for beginners."
-  },
-  {
-    "topic_title": "Alibaba Releases Qwen-Image-3.5 Unified Image Generation and Editing Model",
-    "category": "Artificial Intelligence",
-    "discovery_date": "2026-12-30",
-    "original_publication_date": "2026-12-30",
-    "source_links": [
-      "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-      "https://emergent.sh/news/qwen-image-3-5-long-edit-chains"
-    ],
-    "short_explanation": "Alibaba launched Qwen-Image-3.5 on December 30, 2026, featuring long-chain multi-turn editing over 100+ steps, up to 10 reference images, native RGBA transparency, and 2K output.",
-    "why_it_matters": "Solves image degradation in iterative AI editing workflows and adds native alpha-channel PNG generation for production design pipelines.",
-    "importance_score": 4,
-    "recency_score": 5,
-    "credibility_status": "Confirmed",
-    "recommended_format": "Breaking Tech News",
-    "target_audience": "Beginner",
-    "suggested_editorial_angle": "Focus on why long-chain consistency (100+ edits) and native transparent backgrounds matter for practical creative and developer workflows."
-  },
-  {
-    "topic_title": "NVIDIA Releases C-RADIOv5 Open Vision Foundation Model",
-    "category": "Artificial Intelligence",
-    "discovery_date": "2026-12-30",
-    "original_publication_date": "2026-12-28",
-    "source_links": [
-      "https://github.com/NVlabs/RADIO",
-      "https://emergent.sh/news/nvidia-releases-c-radiov5-vision-foundation-model"
-    ],
-    "short_explanation": "NVIDIA released C-RADIOv5 in two sizes (ViT-B ~0.2B and ViT-H ~0.8B) with four adapter heads and a caption decoder under the NVIDIA Open Model License.",
-    "why_it_matters": "Agglomerative distillation from SigLIP2, DINOv3, SAM, and Depth Anything gives vision engineers one commercially usable backbone for segmentation, depth, and captioning.",
-    "importance_score": 4,
-    "recency_score": 5,
-    "credibility_status": "Confirmed",
     "recommended_format": "Technical Explainer",
-    "target_audience": "Advanced",
-    "suggested_editorial_angle": "Break down how agglomerative vision distillation unifies multiple specialist teachers into a single open-license backbone."
+    "target_audience": "Intermediate",
+    "suggested_editorial_angle": "Practical year-end alert for backend/web developers explaining what changes at midnight Dec 31, 2026 for PHP 8.2 and PHP 8.4, and the supported upgrade paths (8.3, 8.4, 8.5, 8.6)."
   },
   {
-    "topic_title": "Mistral Releases Voxtral 3.1 Audio Model Family in Public Preview",
-    "category": "Artificial Intelligence",
-    "discovery_date": "2026-12-30",
-    "original_publication_date": "2026-12-21",
+    "topic_title": "Google Completes December 2026 Core Update and Overlapping Spam Update",
+    "category": "Internet & Digital Industry",
+    "discovery_date": "2026-12-31",
+    "original_publication_date": "2026-12-18",
     "source_links": [
-      "https://docs.mistral.ai/resources/release-notes"
+      "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html"
     ],
-    "short_explanation": "Mistral AI launched Voxtral 3.1 (including Voxtral Mini Transcribe 3.1) in public preview with improved speech-to-text, translation, and speaker diarization.",
-    "why_it_matters": "Expands competitive enterprise speech APIs with built-in diarization and multilingual transcription.",
+    "short_explanation": "Google completed its December 2026 Core Update on December 18, 2026 (started Dec 2), overlapping with a global Spam Update (Dec 8–9) targeting scaled AI/spam tactics.",
+    "why_it_matters": "Overlapping core and spam updates reshaped search visibility across the web before year-end and pre-announced another core update for January 2027.",
     "importance_score": 4,
-    "recency_score": 4,
+    "recency_score": 3,
+    "credibility_status": "Confirmed",
+    "recommended_format": "Industry Analysis",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "How overlapping quality and anti-spam updates affected search ecosystems at the end of 2026."
+  },
+  {
+    "topic_title": "Cloudflare Announces Cloudflare Everywhere for Private Data Centers and Local AI Agents",
+    "category": "Internet & Digital Industry",
+    "discovery_date": "2026-12-31",
+    "original_publication_date": "2026-12-14",
+    "source_links": [
+      "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-cloudflare-everywhere/"
+    ],
+    "short_explanation": "Cloudflare introduced Cloudflare Everywhere, allowing enterprises and sovereign organizations to run Cloudflare Workers, Durable Objects, and isolate-based workloads inside their own on-premises data centers.",
+    "why_it_matters": "Marks a strategic shift from edge-only SaaS to hybrid/sovereign infrastructure for running autonomous AI agents with strict data residency.",
+    "importance_score": 4,
+    "recency_score": 2,
     "credibility_status": "Confirmed",
     "recommended_format": "Breaking Tech News",
     "target_audience": "Intermediate",
-    "suggested_editorial_angle": "Highlight practical speech-to-text and diarization upgrades for API developers."
+    "suggested_editorial_angle": "Why edge platforms are moving into private data centers to host AI agent isolates."
   },
   {
-    "topic_title": "Open-Source sculta: 1.2 MB Pure-Rust Headless 3D Engine for AI Agents",
-    "category": "Software Development & Programming",
-    "discovery_date": "2026-12-30",
-    "original_publication_date": "2026-12-28",
+    "topic_title": "Google Publishes December 2026 AI Updates Roundup Including Nano Banana 3",
+    "category": "Artificial Intelligence",
+    "discovery_date": "2026-12-31",
+    "original_publication_date": "2026-12-29",
     "source_links": [
-      "https://github.com/wrong-nebula/sculta"
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
     ],
-    "short_explanation": "sculta is a trending 1.2 MB pure-Rust headless 3D B-rep modeling engine with a built-in MCP server designed as a lightweight alternative to Blender for AI agents.",
-    "why_it_matters": "Shows the shift toward lightweight, Rust-based, MCP-native toolchains tailored for autonomous AI agents rather than human GUIs.",
+    "short_explanation": "Google summarized its December 2026 AI announcements, including Nano Banana 3 image editing integration across Search AI Mode, alongside Gemini Helium and Gemini Titanium.",
+    "why_it_matters": "Shows how Google is unifying its model stack across developer APIs, cybersecurity, and consumer search.",
     "importance_score": 3,
     "recency_score": 5,
     "credibility_status": "Confirmed",
-    "recommended_format": "Technical Explainer",
-    "target_audience": "Advanced",
-    "suggested_editorial_angle": "Explain why headless B-rep 3D engines with MCP servers are emerging for agentic CAD and 3D generation."
+    "recommended_format": "Industry Analysis",
+    "target_audience": "General technology audience",
+    "suggested_editorial_angle": "Summary of Google's year-end AI product integration."
   }
 ]

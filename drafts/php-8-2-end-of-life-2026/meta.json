@@ -1,0 +1,22 @@
+{
+  "slug": "php-8-2-end-of-life-2026",
+  "title": "PHP 8.2 Reaches End of Security Support on December 31, 2026 (and PHP 8.4 Ends Active Support)",
+  "category": "Software Development & Programming",
+  "template": "templates/06-technology-news.md",
+  "audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-31",
+  "publication_date": "2026-12-31",
+  "research_notes": "research/php-8-2-end-of-life-2026.md",
+  "sources": [
+    "https://www.php.net/supported-versions.php",
+    "https://www.cpanel.net/blog/security/php-8-point-2-reaches-end-of-life/",
+    "https://cloudlinux.com/blog/php-8-2-eol"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/php-8-2-end-of-life-2026.png"
+  ],
+  "created_at": "2026-12-31T02:16:00Z"
+}
