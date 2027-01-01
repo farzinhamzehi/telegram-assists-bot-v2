@@ -2664,6 +2664,28 @@
       "sha256": "8d67a43700008ef2ab4260d0162d003351afffb69b4f10374c1453fad99d104b",
       "message_id": 493,
       "published_at": "2027-01-01T00:00:01.420461+00:00"
+    },
+    {
+      "slug": "2026-12-31_tech-ai-year-in-review-2026",
+      "title": "Once-in-History Tech, AI, and Space Events of 2026",
+      "category": "Science & Emerging Technologies",
+      "pillar": "Science & Emerging Technologies",
+      "audience": "General technology audience",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+        "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+        "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-31_tech-ai-year-in-review-2026.png"
+      ],
+      "event_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "sha256": "81113a8379b1a101ba50b85c8b18b516186168a80c18c03358867fb5a1fe4147",
+      "message_id": 494,
+      "published_at": "2027-01-01T05:33:39.962642+00:00"
     }
   ],
   "rejected": [

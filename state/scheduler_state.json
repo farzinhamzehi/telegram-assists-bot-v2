@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "last_run_started_at": "2026-12-31T22:12:54.492441+00:00",
-  "last_run_completed_at": "2027-01-01T00:00:01.449842+00:00",
-  "last_publish_at": "2027-01-01T00:00:01.449842+00:00",
-  "last_published_slug": "2026-12-31_new-year-2027-last-second-leap-second",
-  "last_message_id": 493,
-  "next_due_at": "2027-01-01T04:00:01.449842+00:00",
+  "last_run_completed_at": "2027-01-01T05:33:39.982088+00:00",
+  "last_publish_at": "2027-01-01T05:33:39.982088+00:00",
+  "last_published_slug": "2026-12-31_tech-ai-year-in-review-2026",
+  "last_message_id": 494,
+  "next_due_at": "2027-01-01T09:33:39.982088+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
     "runs": 121,
-    "published": 122,
+    "published": 123,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
@@ -18,13 +18,6 @@
     "completed_no_publish": 34
   },
   "recent_runs": [
-    {
-      "at": "2026-12-28T09:39:54.042620+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
     {
       "at": "2026-12-28T09:40:12.767633+00:00",
       "status": "published",
@@ -366,6 +359,13 @@
       "status": "published",
       "slug": "2026-12-31_new-year-2027-last-second-leap-second",
       "message_id": 493,
+      "detail": "Published manually via sendPhoto"
+    },
+    {
+      "at": "2027-01-01T05:33:39.982088+00:00",
+      "status": "published",
+      "slug": "2026-12-31_tech-ai-year-in-review-2026",
+      "message_id": 494,
       "detail": "Published manually via sendPhoto"
     }
   ],

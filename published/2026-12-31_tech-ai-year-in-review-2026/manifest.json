@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-31_tech-ai-year-in-review-2026",
+  "title": "Once-in-History Tech, AI, and Space Events of 2026",
+  "category": "Science & Emerging Technologies",
+  "pillar": "Science & Emerging Technologies",
+  "audience": "General technology audience",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 720,
+  "rendered_utf16": 721,
+  "media_paths": [
+    "media/generated/2026-12-31_tech-ai-year-in-review-2026.png"
+  ],
+  "sha256": "81113a8379b1a101ba50b85c8b18b516186168a80c18c03358867fb5a1fe4147",
+  "prepared_at": "2026-12-31T07:23:34.215144+00:00",
+  "mode": "manual"
+}

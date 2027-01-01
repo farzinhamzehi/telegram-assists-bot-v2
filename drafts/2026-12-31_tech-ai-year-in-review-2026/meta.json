@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-31_tech-ai-year-in-review-2026",
+  "title": "Once-in-History Tech, AI, and Space Events of 2026",
+  "category": "Science & Emerging Technologies",
+  "template": "templates/14-industry-analysis.md",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-31",
+  "publication_date": "2026-12-31",
+  "research_notes": "research/2026-12-31_tech-ai-year-in-review-2026.md",
+  "sources": [
+    "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+    "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2026-12-31_tech-ai-year-in-review-2026.png"
+  ],
+  "created_at": "2026-12-31T07:05:00Z"
+}
