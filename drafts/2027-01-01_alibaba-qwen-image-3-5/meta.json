@@ -1,0 +1,21 @@
+{
+  "slug": "2027-01-01_alibaba-qwen-image-3-5",
+  "title": "Alibaba Releases Qwen-Image-3.5 with 100+ Round Edit Consistency and Native RGBA Transparency",
+  "category": "Artificial Intelligence",
+  "template": "templates/05-ai-tool-model.md",
+  "audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "event_date": "2026-12-30",
+  "publication_date": "2026-12-30",
+  "research_notes": "research/2027-01-01_alibaba-qwen-image-3-5.md",
+  "sources": [
+    "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+    "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2027-01-01_alibaba-qwen-image-3-5.png"
+  ],
+  "created_at": "2027-01-01T18:16:00Z"
+}

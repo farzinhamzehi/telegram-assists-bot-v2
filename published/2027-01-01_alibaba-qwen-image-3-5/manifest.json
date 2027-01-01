@@ -1,0 +1,19 @@
+{
+  "slug": "2027-01-01_alibaba-qwen-image-3-5",
+  "title": "Alibaba Releases Qwen-Image-3.5 with 100+ Round Edit Consistency and Native RGBA Transparency",
+  "category": "Artificial Intelligence",
+  "pillar": "Artificial Intelligence",
+  "audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 610,
+  "rendered_utf16": 611,
+  "media_paths": [
+    "media/generated/2027-01-01_alibaba-qwen-image-3-5.png"
+  ],
+  "sha256": "15a8de3a4763955bde84d138c8609c5ee394b2ce36fd372a1c4ff85ee967d39e",
+  "prepared_at": "2027-01-01T18:19:16.615268+00:00",
+  "mode": "autonomous"
+}

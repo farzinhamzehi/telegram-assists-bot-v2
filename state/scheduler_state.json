@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2027-01-01T14:13:09.706792+00:00",
-  "last_run_completed_at": "2027-01-01T14:19:36.524535+00:00",
-  "last_publish_at": "2027-01-01T14:19:36.524535+00:00",
-  "last_published_slug": "2027-01-01_linux-bunkerbuster-ipv6-cve-2026-157642",
-  "last_message_id": 496,
-  "next_due_at": "2027-01-01T18:19:36.524535+00:00",
+  "last_run_started_at": "2027-01-01T18:13:06.441870+00:00",
+  "last_run_completed_at": "2027-01-01T18:19:16.625914+00:00",
+  "last_publish_at": "2027-01-01T18:19:16.625914+00:00",
+  "last_published_slug": "2027-01-01_alibaba-qwen-image-3-5",
+  "last_message_id": 498,
+  "next_due_at": "2027-01-01T22:19:16.625914+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 123,
-    "published": 125,
+    "runs": 124,
+    "published": 126,
     "failed": 2,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 36
+    "completed_no_publish": 37
   },
   "recent_runs": [
-    {
-      "at": "2026-12-28T13:38:17.453731+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
-    {
-      "at": "2026-12-28T13:38:17.631834+00:00",
-      "status": "quality_failed",
-      "slug": "export-controls-modernization-act-2026",
-      "message_id": null,
-      "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
-    },
     {
       "at": "2026-12-28T13:38:39.839337+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2027-01-01_linux-bunkerbuster-ipv6-cve-2026-157642",
       "message_id": 496,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2027-01-01T18:19:08.595267+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2027-01-01T18:19:16.625914+00:00",
+      "status": "published",
+      "slug": "2027-01-01_alibaba-qwen-image-3-5",
+      "message_id": 498,
       "detail": "Published via sendPhoto"
     }
   ],

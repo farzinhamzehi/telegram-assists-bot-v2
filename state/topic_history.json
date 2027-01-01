@@ -2732,6 +2732,27 @@
       "sha256": "5c2b13cdaebf2acc6a26b290832823356ad4072799a2881396620090ad7c8a23",
       "message_id": 496,
       "published_at": "2027-01-01T14:19:36.515588+00:00"
+    },
+    {
+      "slug": "2027-01-01_alibaba-qwen-image-3-5",
+      "title": "Alibaba Releases Qwen-Image-3.5 with 100+ Round Edit Consistency and Native RGBA Transparency",
+      "category": "Artificial Intelligence",
+      "pillar": "Artificial Intelligence",
+      "audience": "Intermediate",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+        "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2027-01-01_alibaba-qwen-image-3-5.png"
+      ],
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "sha256": "15a8de3a4763955bde84d138c8609c5ee394b2ce36fd372a1c4ff85ee967d39e",
+      "message_id": 498,
+      "published_at": "2027-01-01T18:19:16.615268+00:00"
     }
   ],
   "rejected": [
