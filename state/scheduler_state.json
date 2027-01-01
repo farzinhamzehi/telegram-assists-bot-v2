@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2027-01-01T18:13:06.441870+00:00",
-  "last_run_completed_at": "2027-01-01T18:19:16.625914+00:00",
-  "last_publish_at": "2027-01-01T18:19:16.625914+00:00",
-  "last_published_slug": "2027-01-01_alibaba-qwen-image-3-5",
-  "last_message_id": 498,
-  "next_due_at": "2027-01-01T22:19:16.625914+00:00",
+  "last_run_started_at": "2027-01-01T22:13:17.913677+00:00",
+  "last_run_completed_at": "2027-01-01T22:19:35.464568+00:00",
+  "last_publish_at": "2027-01-01T22:19:35.464568+00:00",
+  "last_published_slug": "2027-01-01_ny-raise-act-72h-ai-safety-law",
+  "last_message_id": 499,
+  "next_due_at": "2027-01-02T02:19:35.464568+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 124,
-    "published": 126,
+    "runs": 125,
+    "published": 127,
     "failed": 2,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 37
+    "completed_no_publish": 38
   },
   "recent_runs": [
-    {
-      "at": "2026-12-28T13:38:39.839337+00:00",
-      "status": "published",
-      "slug": "export-controls-modernization-act-2026",
-      "message_id": 471,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-28T18:18:15.069326+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
     {
       "at": "2026-12-28T18:18:20.186523+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2027-01-01_alibaba-qwen-image-3-5",
       "message_id": 498,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2027-01-01T22:19:32.511791+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2027-01-01T22:19:35.464568+00:00",
+      "status": "published",
+      "slug": "2027-01-01_ny-raise-act-72h-ai-safety-law",
+      "message_id": 499,
       "detail": "Published via sendPhoto"
     }
   ],

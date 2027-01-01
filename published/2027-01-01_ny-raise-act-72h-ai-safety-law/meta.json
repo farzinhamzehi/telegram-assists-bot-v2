@@ -1,0 +1,22 @@
+{
+  "slug": "2027-01-01_ny-raise-act-72h-ai-safety-law",
+  "title": "New York's RAISE Act Takes Effect January 1, 2027, Requiring 72-Hour Frontier AI Safety Reporting",
+  "category": "Technology Companies & Industry",
+  "template": "14-industry-analysis.md",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "event_date": "2027-01-01",
+  "publication_date": "2027-01-01",
+  "research_notes": "research/2027-01-01_ny-raise-act-72h-ai-safety-law.md",
+  "sources": [
+    "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models",
+    "https://insight.tmcnet.com/insight/new-york-sets-72-hour-deadline-for-critical-ai-incident-reports-da35fb",
+    "https://timesofindia.indiatimes.com/technology/tech-news/new-york-states-raise-act-goes-into-effect-today-what-it-means-for-openai-anthropic-google-meta-and-other-ai-companies/articleshow/137228190.cms"
+  ],
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "media_paths": [
+    "media/generated/2027-01-01_ny-raise-act-72h-ai-safety-law.png"
+  ],
+  "created_at": "2027-01-01T22:16:29Z"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "2027-01-01_ny-raise-act-72h-ai-safety-law",
+  "title": "New York's RAISE Act Takes Effect January 1, 2027, Requiring 72-Hour Frontier AI Safety Reporting",
+  "category": "Technology Companies & Industry",
+  "pillar": "Technology Companies & Industry",
+  "audience": "General technology audience",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 635,
+  "rendered_utf16": 636,
+  "media_paths": [
+    "media/generated/2027-01-01_ny-raise-act-72h-ai-safety-law.png"
+  ],
+  "sha256": "be0c95811a6eb78761551fc9c5cbf113c525e248eb7b0080544d79558b042ce5",
+  "prepared_at": "2027-01-01T22:19:35.454616+00:00",
+  "mode": "autonomous"
+}
