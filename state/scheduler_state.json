@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2027-01-01T10:13:21.582231+00:00",
-  "last_run_completed_at": "2027-01-01T10:24:48.959966+00:00",
-  "last_publish_at": "2027-01-01T10:24:48.959966+00:00",
-  "last_published_slug": "2027-01-01_spacex-xai-grok-5-beta",
-  "last_message_id": 495,
-  "next_due_at": "2027-01-01T14:24:48.959966+00:00",
+  "last_run_started_at": "2027-01-01T14:13:09.706792+00:00",
+  "last_run_completed_at": "2027-01-01T14:19:36.524535+00:00",
+  "last_publish_at": "2027-01-01T14:19:36.524535+00:00",
+  "last_published_slug": "2027-01-01_linux-bunkerbuster-ipv6-cve-2026-157642",
+  "last_message_id": 496,
+  "next_due_at": "2027-01-01T18:19:36.524535+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 122,
-    "published": 124,
+    "runs": 123,
+    "published": 125,
     "failed": 2,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 35
+    "completed_no_publish": 36
   },
   "recent_runs": [
-    {
-      "at": "2026-12-28T11:52:27.496594+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
-    {
-      "at": "2026-12-28T11:52:30.417290+00:00",
-      "status": "published",
-      "slug": "openai-voyager-gpt-ada",
-      "message_id": 470,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-28T13:38:17.453731+00:00",
       "status": "completed_no_publish",
@@ -367,6 +353,20 @@
       "slug": "2027-01-01_spacex-xai-grok-5-beta",
       "message_id": 495,
       "detail": "Published via sendPhoto (delivery verified live at t.me/codeeehub/495 after read timeout)"
+    },
+    {
+      "at": "2027-01-01T14:19:34.132528+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2027-01-01T14:19:36.524535+00:00",
+      "status": "published",
+      "slug": "2027-01-01_linux-bunkerbuster-ipv6-cve-2026-157642",
+      "message_id": 496,
+      "detail": "Published via sendPhoto"
     }
   ],
   "in_progress": null

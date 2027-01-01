@@ -2708,6 +2708,30 @@
       "sha256": "9dbe7b25e8648e46a9aa1fef9ea16567559470f3d0130f070b6348ee560cb1b2",
       "message_id": 495,
       "published_at": "2027-01-01T10:23:00+00:00"
+    },
+    {
+      "slug": "2027-01-01_linux-bunkerbuster-ipv6-cve-2026-157642",
+      "title": "BunkerBuster (CVE-2026-157642): 13-Year-Old Linux Kernel IPv6 Firewall Bypass Patched Across Distros",
+      "category": "Cybersecurity & Privacy",
+      "pillar": "Cybersecurity & Privacy",
+      "audience": "Advanced",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://ikotaslabs.com/en/news/2026-12-28",
+        "https://git.kernel.org/linus/e048a66805d89abb1694a6cdb3353a0ec2322792",
+        "https://security-tracker.debian.org/tracker/CVE-2026-157642"
+      ],
+      "cve_ids": [
+        "CVE-2026-157642"
+      ],
+      "media_paths": [
+        "media/generated/2027-01-01_linux-bunkerbuster-ipv6-cve-2026-157642.png"
+      ],
+      "event_date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "sha256": "5c2b13cdaebf2acc6a26b290832823356ad4072799a2881396620090ad7c8a23",
+      "message_id": 496,
+      "published_at": "2027-01-01T14:19:36.515588+00:00"
     }
   ],
   "rejected": [

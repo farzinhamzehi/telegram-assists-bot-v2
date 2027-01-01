@@ -6,38 +6,38 @@
 
 ## Ranked Editorial Candidates
 
-### 1. SpaceX Super Intelligence (xAI) Releases Grok 5 in Beta with 1.8T Looped Transformer Architecture (Priority: 5.0/5.0)
-- **Category:** Artificial Intelligence | **Target Audience:** `Intermediate` | **Format:** Breaking Tech News
+### 1. BunkerBuster (CVE-2026-157642): 13-Year-Old Linux Kernel IPv6 Firewall Bypass Patched Across Distros (Priority: 5.0/5.0)
+- **Category:** Cybersecurity & Privacy | **Target Audience:** `Advanced` | **Format:** Security Alert
+- **Dates:** Published `2026-12-28` | Discovered `2027-01-01`
+- **Scores:** Importance `5/5`, Recency `5/5`, Credibility `Confirmed`
+- **Summary:** Ikotas Labs disclosed CVE-2026-157642 (BunkerBuster), a 13-year-old bug in Linux kernel nf_ct_frag6_reasm() allowing crafted fragmented IPv6 packets with extension headers to bypass ip6tables and nftables drop rules.
+- **Why It Matters:** Any dual-stack or IPv6-enabled Linux server relying on host firewall rules (ip6tables/nftables) to block internal services like SSH can be reached from the public IPv6 internet until patched.
+- **Editorial Angle:** Deep technical breakdown of the nf_ct_frag6_reasm() transport header offset mismatch, affected 3.13+ kernels, and upstream/Debian/Ubuntu patch versions.
+- **Sources:** https://git.kernel.org/linus/e048a66805d89abb1694a6cdb3353a0ec2322792, https://ikotaslabs.com/en/news/2026-12-28, https://security-tracker.debian.org/tracker/CVE-2026-157642, https://ubuntu.com/security/CVE-2026-157642, https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html
+
+### 2. HaloPSA Critical Authentication Bypass (CVE-2026-160777) Added to CISA KEV with Jan 3 Deadline (Priority: 5.0/5.0)
+- **Category:** Cybersecurity & Privacy | **Target Audience:** `Intermediate` | **Format:** Security Alert
 - **Dates:** Published `2026-12-31` | Discovered `2027-01-01`
 - **Scores:** Importance `5/5`, Recency `5/5`, Credibility `Confirmed`
-- **Summary:** On December 31, 2026, SpaceX Super Intelligence (formerly xAI) released Grok 5 in beta, a 1.8-trillion-parameter looped transformer model trained on 100 trillion tokens using 220,000 NVIDIA GPUs.
-- **Why It Matters:** Introduces a 1.8T looped transformer architecture at frontier scale with strong coding and engineering benchmark claims and a 50% initial API beta discount.
-- **Editorial Angle:** What Grok 5's 1.8T looped transformer architecture, 100T-token training run, and beta API rollout mean for frontier coding and reasoning competition.
-- **Sources:** https://spacexsi.com/news/grok-5, https://simonwillison.net/2026/Dec/31/grok-5-river-1/, https://mlq.ai/news/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount/
+- **Summary:** CISA added HaloPSA flaw CVE-2026-160777 (Halo2Shell, CVSS 9.3/9.8) to its KEV catalog on Dec 31, 2026 under active exploitation, giving federal agencies until Jan 3, 2027 to patch.
+- **Why It Matters:** Unauthenticated attackers can abuse Slack import parameters on /api/Tickets to run SQL operations, create admin API accounts, and pivot to full system compromise.
+- **Editorial Angle:** Urgent self-hosted MSP/ITSM patching alert with affected versions (<2.250.115) and forensic triage guidance.
+- **Sources:** https://www.cve.org/CVERecord?id=CVE-2026-160777, https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html
 
-### 2. OpenBMB Open-Sources MiniCPM-o 5.5 Full-Duplex Omni-Modal Agent Model (35B-A3B MoE) (Priority: 4.45/5.0)
-- **Category:** Artificial Intelligence | **Target Audience:** `Intermediate` | **Format:** Technical Explainer
-- **Dates:** Published `2026-12-29` | Discovered `2027-01-01`
-- **Scores:** Importance `4/5`, Recency `5/5`, Credibility `Confirmed`
-- **Summary:** OpenBMB open-sourced MiniCPM-o 5.5 under the Apache 2.0 license on December 29, 2026, featuring a 35B-A3B MoE architecture for native full-duplex audio, video, and tool-calling interaction.
-- **Why It Matters:** Brings simultaneous listening, seeing, reasoning, and speaking with mid-sentence interruption support to open-weight local and edge hardware under Apache 2.0.
-- **Editorial Angle:** How MiniCPM-o 5.5 uses a 35B-A3B MoE and Time-Division Multiplexing (OmniAgent-Flow) to enable real-time full-duplex omni-modal agents locally.
-- **Sources:** https://huggingface.co/openbmb/MiniCPM-o-5_5, https://github.com/OpenBMB/MiniCPM-o
-
-### 3. InclusionAI Releases LLaDA3.0-Air-Preview MoE Vision-Language Model with Native Self-Speculative Decoding (Priority: 4.45/5.0)
-- **Category:** Artificial Intelligence | **Target Audience:** `Advanced` | **Format:** Technical Explainer
+### 3. SK hynix Signs €6.53B ASML DUV Lithography Deal for Yongin AI Memory Cluster (Priority: 4.15/5.0)
+- **Category:** Technology Companies & Industry | **Target Audience:** `Intermediate` | **Format:** Industry Analysis
 - **Dates:** Published `2026-12-30` | Discovered `2027-01-01`
-- **Scores:** Importance `4/5`, Recency `5/5`, Credibility `Confirmed`
-- **Summary:** Ant Group's InclusionAI released LLaDA3.0-Air-Preview on December 30, 2026 under an MIT license, a 124.87B-total / 5.5B-active MoE vision-language model using block-diffusion self-speculative decoding.
-- **Why It Matters:** Demonstrates up to 3.27x inference speedups without a separate draft model by combining parallel block-diffusion drafting and single-pass autoregressive verification on one backbone.
-- **Editorial Angle:** How LLaDA3.0-Air-Preview eliminates auxiliary draft models via native block-diffusion self-speculative decoding.
-- **Sources:** https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview
+- **Scores:** Importance `4/5`, Recency `4/5`, Credibility `Confirmed`
+- **Summary:** SK hynix disclosed a €6.53 billion (~$6.94B) procurement deal with ASML for DUV lithography scanners through Dec 31, 2028 to equip its Yongin and M15X memory fabs.
+- **Why It Matters:** Signals sustained multi-year capex expansion in HBM and advanced DRAM capacity to relieve AI data center memory bottlenecks.
+- **Editorial Angle:** Why DUV lithography remains critical alongside EUV for HBM and DRAM scaling in 2027–2028.
+- **Sources:** https://www.eenewseurope.com/en/sk-hynix-asml-duv-order/
 
-### 4. CISA Adds Actively Exploited PaperCut NG/MF and VMware vCenter Flaws to KEV Catalog (Priority: 4.45/5.0)
-- **Category:** Cybersecurity & Privacy | **Target Audience:** `Intermediate` | **Format:** Security Alert
+### 4. Google TPU 2027 Production Volume Set to Rival Nvidia as Meta Leases 375MW via Crux AI (Priority: 3.93/5.0)
+- **Category:** Hardware & Computing | **Target Audience:** `Intermediate` | **Format:** Industry Analysis
 - **Dates:** Published `2026-12-30` | Discovered `2027-01-01`
-- **Scores:** Importance `4/5`, Recency `5/5`, Credibility `Confirmed`
-- **Summary:** On December 30, 2026, CISA added eight actively exploited vulnerabilities to its KEV catalog, including PaperCut NG/MF (CVE-2026-94182, CVE-2026-160619) and VMware vCenter (CVE-2026-149566), with early January 2027 federal deadlines.
-- **Why It Matters:** Multi-step AI-assisted exploit chains are actively targeting internet-facing print servers and vCenter infrastructure, triggering urgent CISA patching and forensic triage mandates.
-- **Editorial Angle:** Why CISA flagged PaperCut NG/MF and VMware vCenter in its year-end KEV update and what patches admins must apply immediately.
-- **Sources:** https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog, https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
+- **Scores:** Importance `4/5`, Recency `4/5`, Credibility `Reported`
+- **Summary:** Industry forecasts indicate Google's 2027 TPU packaging volume at TSMC will roughly match Nvidia GPU output, backed by external capacity deals including Meta's 375MW Crux AI lease.
+- **Why It Matters:** Marks a structural shift in AI compute as hyperscalers move from captive custom silicon to externalizing TPU infrastructure against Nvidia.
+- **Editorial Angle:** How externalized TPU capacity changes hyperscaler leverage in 2027.
+- **Sources:** https://mlq.ai/news/google-tpu-production-2027/
