@@ -2642,6 +2642,28 @@
       "sha256": "78b3ea8caecdb73a8e3345d693731f3bd8d225a028fee64c22f6c18ae10211f9",
       "message_id": 492,
       "published_at": "2026-12-31T22:18:38.916901+00:00"
+    },
+    {
+      "slug": "2026-12-31_new-year-2027-last-second-leap-second",
+      "title": "The Last Second of 2026: Ten Years Without a Leap Second and the End of 23:59:60",
+      "category": "Software Development & Programming",
+      "pillar": "Software Development & Programming",
+      "audience": "General technology audience",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://hpiers.obspm.fr/iers/bul/bulc/bulletinc.72",
+        "https://www.bipm.org/en/cgpm-2026/resolution-5",
+        "https://blog.cloudflare.com/how-and-why-the-leap-second-affected-cloudflare-dns/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2026-12-31_new-year-2027-last-second-leap-second.png"
+      ],
+      "event_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "sha256": "8d67a43700008ef2ab4260d0162d003351afffb69b4f10374c1453fad99d104b",
+      "message_id": 493,
+      "published_at": "2027-01-01T00:00:01.420461+00:00"
     }
   ],
   "rejected": [

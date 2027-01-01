@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-31_new-year-2027-last-second-leap-second",
+  "title": "The Last Second of 2026: Ten Years Without a Leap Second and the End of 23:59:60",
+  "category": "Software Development & Programming",
+  "pillar": "Software Development & Programming",
+  "audience": "General technology audience",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 417,
+  "rendered_utf16": 418,
+  "media_paths": [
+    "media/generated/2026-12-31_new-year-2027-last-second-leap-second.png"
+  ],
+  "sha256": "8d67a43700008ef2ab4260d0162d003351afffb69b4f10374c1453fad99d104b",
+  "prepared_at": "2026-12-31T07:04:52.272118+00:00",
+  "mode": "manual"
+}

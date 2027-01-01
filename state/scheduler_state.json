@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "last_run_started_at": "2026-12-31T22:12:54.492441+00:00",
-  "last_run_completed_at": "2026-12-31T22:18:38.926314+00:00",
-  "last_publish_at": "2026-12-31T22:18:38.926314+00:00",
-  "last_published_slug": "2026-12-31_google-gemini-4-christmas-breach",
-  "last_message_id": 492,
-  "next_due_at": "2027-01-01T02:18:38.926314+00:00",
+  "last_run_completed_at": "2027-01-01T00:00:01.449842+00:00",
+  "last_publish_at": "2027-01-01T00:00:01.449842+00:00",
+  "last_published_slug": "2026-12-31_new-year-2027-last-second-leap-second",
+  "last_message_id": 493,
+  "next_due_at": "2027-01-01T04:00:01.449842+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
     "runs": 121,
-    "published": 121,
+    "published": 122,
     "failed": 1,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
@@ -18,13 +18,6 @@
     "completed_no_publish": 34
   },
   "recent_runs": [
-    {
-      "at": "2026-12-28T08:20:25.941791+00:00",
-      "status": "published",
-      "slug": "2026-12-27_epoch-ai-nvidia-euv-capacity",
-      "message_id": 467,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-28T09:39:54.042620+00:00",
       "status": "completed_no_publish",
@@ -367,6 +360,13 @@
       "slug": "2026-12-31_google-gemini-4-christmas-breach",
       "message_id": 492,
       "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2027-01-01T00:00:01.449842+00:00",
+      "status": "published",
+      "slug": "2026-12-31_new-year-2027-last-second-leap-second",
+      "message_id": 493,
+      "detail": "Published manually via sendPhoto"
     }
   ],
   "in_progress": null
