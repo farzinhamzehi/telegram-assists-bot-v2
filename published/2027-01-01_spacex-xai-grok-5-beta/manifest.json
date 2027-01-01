@@ -1,0 +1,19 @@
+{
+  "slug": "2027-01-01_spacex-xai-grok-5-beta",
+  "title": "SpaceX Super Intelligence (xAI) Releases Grok 5 in Beta with 1.8T Looped Transformer Architecture",
+  "category": "Artificial Intelligence",
+  "pillar": "Artificial Intelligence",
+  "audience": "Intermediate",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 681,
+  "rendered_utf16": 682,
+  "media_paths": [
+    "media/generated/2027-01-01_spacex-xai-grok-5-beta.png"
+  ],
+  "sha256": "9dbe7b25e8648e46a9aa1fef9ea16567559470f3d0130f070b6348ee560cb1b2",
+  "prepared_at": "2027-01-01T10:23:00+00:00",
+  "mode": "autonomous"
+}

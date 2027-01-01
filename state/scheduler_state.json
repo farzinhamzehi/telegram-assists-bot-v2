@@ -1,44 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2026-12-31T22:12:54.492441+00:00",
-  "last_run_completed_at": "2027-01-01T05:33:39.982088+00:00",
-  "last_publish_at": "2027-01-01T05:33:39.982088+00:00",
-  "last_published_slug": "2026-12-31_tech-ai-year-in-review-2026",
-  "last_message_id": 494,
-  "next_due_at": "2027-01-01T09:33:39.982088+00:00",
+  "last_run_started_at": "2027-01-01T10:13:21.582231+00:00",
+  "last_run_completed_at": "2027-01-01T10:24:48.959966+00:00",
+  "last_publish_at": "2027-01-01T10:24:48.959966+00:00",
+  "last_published_slug": "2027-01-01_spacex-xai-grok-5-beta",
+  "last_message_id": 495,
+  "next_due_at": "2027-01-01T14:24:48.959966+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 121,
-    "published": 123,
-    "failed": 1,
+    "runs": 122,
+    "published": 124,
+    "failed": 2,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 34
+    "completed_no_publish": 35
   },
   "recent_runs": [
-    {
-      "at": "2026-12-28T09:40:12.767633+00:00",
-      "status": "published",
-      "slug": "2026-12-28_singapore-megaspeed-nvidia-h800-charges",
-      "message_id": 468,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-28T10:39:52.691333+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
-    {
-      "at": "2026-12-28T10:40:01.758299+00:00",
-      "status": "published",
-      "slug": "2026-12-28_arc-browser-shutdown-dia",
-      "message_id": 469,
-      "detail": "Published via sendPhoto"
-    },
     {
       "at": "2026-12-28T11:52:27.496594+00:00",
       "status": "completed_no_publish",
@@ -367,6 +346,27 @@
       "slug": "2026-12-31_tech-ai-year-in-review-2026",
       "message_id": 494,
       "detail": "Published manually via sendPhoto"
+    },
+    {
+      "at": "2027-01-01T10:22:01.585372+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2027-01-01T10:22:32.567700+00:00",
+      "status": "uncertain_timeout",
+      "slug": "2027-01-01_spacex-xai-grok-5-beta",
+      "message_id": null,
+      "detail": "Network/timeout error (The read operation timed out). DO NOT blindly retry: verify in channel whether the post was delivered."
+    },
+    {
+      "at": "2027-01-01T10:24:48.959966+00:00",
+      "status": "published",
+      "slug": "2027-01-01_spacex-xai-grok-5-beta",
+      "message_id": 495,
+      "detail": "Published via sendPhoto (delivery verified live at t.me/codeeehub/495 after read timeout)"
     }
   ],
   "in_progress": null

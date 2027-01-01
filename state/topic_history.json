@@ -2686,6 +2686,28 @@
       "sha256": "81113a8379b1a101ba50b85c8b18b516186168a80c18c03358867fb5a1fe4147",
       "message_id": 494,
       "published_at": "2027-01-01T05:33:39.962642+00:00"
+    },
+    {
+      "slug": "2027-01-01_spacex-xai-grok-5-beta",
+      "title": "SpaceX Super Intelligence (xAI) Releases Grok 5 in Beta with 1.8T Looped Transformer Architecture",
+      "category": "Artificial Intelligence",
+      "pillar": "Artificial Intelligence",
+      "audience": "Intermediate",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://spacexsi.com/news/grok-5",
+        "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+        "https://mlq.ai/news/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2027-01-01_spacex-xai-grok-5-beta.png"
+      ],
+      "event_date": "2026-12-31",
+      "publication_date": "2026-12-31",
+      "sha256": "9dbe7b25e8648e46a9aa1fef9ea16567559470f3d0130f070b6348ee560cb1b2",
+      "message_id": 495,
+      "published_at": "2027-01-01T10:23:00+00:00"
     }
   ],
   "rejected": [
@@ -2852,6 +2874,12 @@
       "stage": "quality_gate",
       "slug": "export-controls-modernization-act-2026",
       "detail": "Autonomous publish blocked: missing review.md (run quality-review first)."
+    },
+    {
+      "at": "2027-01-01T10:22:32.561752+00:00",
+      "stage": "telegram_timeout",
+      "slug": "2027-01-01_spacex-xai-grok-5-beta",
+      "detail": "Network/timeout error (The read operation timed out). DO NOT blindly retry: verify in channel whether the post was delivered."
     }
   ]
 }
