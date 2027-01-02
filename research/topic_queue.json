@@ -1,110 +1,69 @@
 {
   "ranked": [
     {
-      "topic_title": "California Opt Me Out Act (AB 566) Takes Effect Jan 1, 2027, Requiring Native Browser Privacy Opt-Out Switches",
-      "category": "Internet & Digital Industry",
+      "topic_title": "RedKnot-MLA: Cross-Prefix Deep-State Reuse Cuts Multi-Agent Coding Inference Costs to $0.025/Task",
+      "category": "Artificial Intelligence",
       "discovery_date": "2027-01-02",
-      "original_publication_date": "2026-12-31",
+      "original_publication_date": "2026-12-29",
       "source_links": [
-        "https://legiscan.com/CA/text/AB566/id/3272627",
-        "https://privacy.ca.gov/2026/01/californias-opt-me-out-act-your-privacy-just-got-easier/",
-        "https://thenextweb.com/news/california-browser-law-do-not-sell-switch-chrome-safari",
-        "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/"
+        "https://arxiv.org/abs/2612.46785",
+        "https://github.com/rednote-machine-learning/RedKnot",
+        "https://papers.cool/arxiv/2612.46785"
       ],
-      "short_explanation": "Effective January 1, 2027, California's Opt Me Out Act (AB 566) requires major web browsers to offer a built-in Global Privacy Control (GPC) toggle so users can automatically tell websites not to sell or share their personal data.",
-      "why_it_matters": "Shifts privacy opt-outs from tedious site-by-site cookie banners to a single native browser switch, though mainstream browsers keep it off by default and Chrome restricts rollout to California profiles.",
+      "short_explanation": "Xiaohongshu (REDnote AI) published RedKnot-MLA, a non-invasive cross-prefix deep-state reuse runtime for DeepSeek-V4.1-Flash built atop DeepInfer. It decouples prefix-insensitive local sliding-window attention (SWA) KV states from prefix-sensitive global compressed MLA states across multi-agent DAGs.",
+      "why_it_matters": "Multi-agent coding workflows (OpenCode, Claude Code, Pi Agent, AutoGen) repeatedly process identical source files and tool outputs behind different role prompts, causing standard exact-prefix caching to miss 44%-69% of uncached prefill tokens. RedKnot-MLA cuts average SWE-Pro coding cost to $0.025/task (3.2x cheaper than standard prefix caching and 35x-205x cheaper than frontier commercial APIs) with zero macro accuracy loss (82.0% vs 82.0%).",
       "importance_score": 5,
       "recency_score": 5,
       "credibility_status": "Confirmed",
-      "recommended_format": "Industry Analysis",
-      "target_audience": "Beginner",
-      "suggested_editorial_angle": "Explain what changed on Jan 1, 2027 with AB 566 / Global Privacy Control, how Chrome/Safari/Firefox/Edge/Brave/DuckDuckGo implement it differently, and how users can turn it on.",
+      "recommended_format": "Technical Explainer",
+      "target_audience": "Advanced",
+      "suggested_editorial_angle": "Explain why standard radix/prefix caching breaks in multi-agent DAGs when subagents share codebases under different system prompts, and how RedKnot-MLA's physical decoupling of local SWA vs. global compressed MLA states solves the prefill bottleneck.",
       "priority_score": 5.0,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     },
     {
-      "topic_title": "CISA Adds Broadcom VMware vCenter (CVE-2026-149566), Trellix HX, and PaperCut Flaws to KEV with Jan 2, 2027 Deadline",
+      "topic_title": "ConfusedTCP (CVE-2026-157840): Critical Linux Kernel IPv4/IPv6 Type-Confusion Vulnerability",
       "category": "Cybersecurity & Privacy",
       "discovery_date": "2027-01-02",
-      "original_publication_date": "2026-12-30",
+      "original_publication_date": "2026-12-29",
       "source_links": [
-        "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
+        "https://www.cve.org/CVERecord?id=CVE-2026-157840"
       ],
-      "short_explanation": "CISA added actively exploited vulnerabilities in Broadcom VMware vCenter (CVE-2026-149566), Trellix HX Console, and PaperCut NG/MF to its KEV catalog on Dec 30, 2026, setting a Jan 2, 2027 federal patching deadline.",
-      "why_it_matters": "Active exploitation of enterprise virtualization, EDR, and print servers over the New Year holiday requires immediate patching by sysadmins and security teams.",
-      "importance_score": 4,
+      "short_explanation": "Disclosed Dec 29, 2026, ConfusedTCP (CVE-2026-157840) is a critical type-confusion flaw in the Linux kernel network stack (v3.6 to v7.4) where forged ICMPv4 error packets match dual-stack IPv6 sockets, leading to out-of-bounds reads, kernel panic, or potential RCE.",
+      "why_it_matters": "Dual-stack IPv4/IPv6 is enabled by default on most cloud servers and containers. Patched in Linux v7.4, v7.3.11, and v6.18.71, with temporary iptables filtering available for unpatched hosts.",
+      "importance_score": 5,
       "recency_score": 5,
       "credibility_status": "Confirmed",
       "recommended_format": "Security Alert",
-      "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Summarize the actively exploited CVEs, affected versions, and urgent Jan 2 remediation actions.",
-      "priority_score": 4.45,
-      "publishable": true,
-      "filter_reason": "Eligible for editorial selection"
-    },
-    {
-      "topic_title": "Five US Tech Giants Projected to Spend $1.2 Trillion on AI Infrastructure in 2027",
-      "category": "Technology Companies & Industry",
-      "discovery_date": "2027-01-02",
-      "original_publication_date": "2026-12-31",
-      "source_links": [
-        "https://www.distilledpost.com/post/five-us-tech-giants-set-to-spend-1-2tn-on-ai-infrastructure-in-2027"
-      ],
-      "short_explanation": "Financial projections entering 2027 estimate Amazon, Alphabet, Microsoft, Meta, and Oracle will collectively spend roughly $1.2 trillion on capital expenditures dominated by AI data centers and chips.",
-      "why_it_matters": "Highlights the unprecedented capital intensity of hyperscale AI infrastructure and growing investor scrutiny over return on investment.",
-      "importance_score": 4,
-      "recency_score": 5,
-      "credibility_status": "Reported",
-      "recommended_format": "Industry Analysis",
-      "target_audience": "General technology audience",
-      "suggested_editorial_angle": "Break down the $1.2T capex projection across hyperscalers and why cloud profitability vs. AI ROI is the defining financial debate of 2027.",
-      "priority_score": 4.23,
+      "target_audience": "Advanced",
+      "suggested_editorial_angle": "Break down the ICMPv4-to-IPv6 socket type confusion mechanism, affected kernel range, and immediate patching/iptables mitigation steps.",
+      "priority_score": 5.0,
       "publishable": true,
       "filter_reason": "Eligible for editorial selection"
     }
   ],
   "filtered": [
     {
-      "topic_title": "Google Preannounces January 2027 Core Search Update Focusing on Content Freshness",
-      "category": "Internet & Digital Industry",
+      "topic_title": "OpenAI Legacy API Shutdown: GPT-4o, GPT-4o mini, and GPT-4.1 Retire on January 14, 2027",
+      "category": "Artificial Intelligence",
       "discovery_date": "2027-01-02",
-      "original_publication_date": "2026-12-16",
+      "original_publication_date": "2026-10-14",
       "source_links": [
-        "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp",
-        "https://searchengineland.com/google-preannounces-january-2027-core-update-504540"
+        "https://platform.openai.com/docs/deprecations"
       ],
-      "short_explanation": "Google preannounced its January 2027 Core Search Update on the Search Status Dashboard, targeting content freshness and complex multi-part queries.",
-      "why_it_matters": "Rare advance notice of a core ranking update signals Google's shift toward freshness evaluation for conversational search.",
-      "importance_score": 3,
-      "recency_score": 4,
-      "credibility_status": "Confirmed",
-      "recommended_format": "Breaking Tech News",
-      "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Explain what Google preannounced and why the rollout has not yet started.",
-      "priority_score": 3.6,
-      "publishable": false,
-      "filter_reason": "Stale story (17d old as of 2027-01-02; original_publication_date=2026-12-16)"
-    },
-    {
-      "topic_title": "Node.js Shifts to Single Annual Major Release Cadence as v26 LTS Leads Into 2027",
-      "category": "Software Development & Programming",
-      "discovery_date": "2027-01-02",
-      "original_publication_date": "2026-12-18",
-      "source_links": [
-        "https://nodejs.org/en/about/previous-releases"
-      ],
-      "short_explanation": "Node.js transitioned to a single major release per year where every major enters LTS, while Node.js 26.15.1 LTS received mid-December security patches.",
-      "why_it_matters": "Simplifies upgrade planning for backend teams by eliminating the odd-numbered non-LTS release track.",
+      "short_explanation": "OpenAI will permanently shut down API access to gpt-4o, gpt-4o-mini, gpt-4.1, and gpt-4.1-mini (plus custom fine-tuned checkpoints) on January 14, 2027, directing developers to newer models like GPT-6 Luna.",
+      "why_it_matters": "With less than two weeks remaining, production apps, n8n/Zapier automations, and hardcoded model strings relying on these legacy workhorse models will fail unless migrated.",
       "importance_score": 4,
       "recency_score": 3,
       "credibility_status": "Confirmed",
-      "recommended_format": "Technical Explainer",
+      "recommended_format": "Breaking Tech News",
       "target_audience": "Intermediate",
-      "suggested_editorial_angle": "Explain the new annual LTS cadence and what it means for Node.js 22 EOL in April 2027.",
+      "suggested_editorial_angle": "Actionable migration alert for developers running production pipelines or fine-tuned endpoints on GPT-4o/4.1 before the Jan 14 cutoff.",
       "priority_score": 3.85,
       "publishable": false,
-      "filter_reason": "Stale story (15d old as of 2027-01-02; original_publication_date=2026-12-18)"
+      "filter_reason": "Stale story (80d old as of 2027-01-02; original_publication_date=2026-10-14)"
     }
   ],
   "duplicates_merged": 0

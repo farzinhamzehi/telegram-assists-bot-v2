@@ -1,37 +1,23 @@
 {
   "schema_version": 1,
-  "last_run_started_at": "2027-01-02T12:12:30.408437+00:00",
-  "last_run_completed_at": "2027-01-02T12:18:50.138292+00:00",
-  "last_publish_at": "2027-01-02T12:18:50.138292+00:00",
-  "last_published_slug": "2027-01-02_california-ab566-browser-privacy-switch",
-  "last_message_id": 502,
-  "next_due_at": "2027-01-02T16:18:50.138292+00:00",
+  "last_run_started_at": "2027-01-02T16:12:32.582328+00:00",
+  "last_run_completed_at": "2027-01-02T16:18:47.029260+00:00",
+  "last_publish_at": "2027-01-02T16:18:47.029260+00:00",
+  "last_published_slug": "2027-01-02_redknot-mla-cross-prefix-reuse",
+  "last_message_id": 503,
+  "next_due_at": "2027-01-02T20:18:47.029260+00:00",
   "uncertain_delivery": null,
   "consecutive_failures": 0,
   "totals": {
-    "runs": 127,
-    "published": 129,
+    "runs": 128,
+    "published": 130,
     "failed": 2,
     "skipped_cooldown": 0,
     "duplicates_blocked": 4,
     "quality_failures": 21,
-    "completed_no_publish": 40
+    "completed_no_publish": 41
   },
   "recent_runs": [
-    {
-      "at": "2026-12-29T02:17:36.700519+00:00",
-      "status": "published",
-      "slug": "sonicwall-sma1000-cve-2026-152654",
-      "message_id": 474,
-      "detail": "Published via sendPhoto"
-    },
-    {
-      "at": "2026-12-29T06:17:28.151512+00:00",
-      "status": "completed_no_publish",
-      "slug": "",
-      "message_id": null,
-      "detail": "Lock released manually"
-    },
     {
       "at": "2026-12-29T06:17:30.758676+00:00",
       "status": "published",
@@ -366,6 +352,20 @@
       "status": "published",
       "slug": "2027-01-02_california-ab566-browser-privacy-switch",
       "message_id": 502,
+      "detail": "Published via sendPhoto"
+    },
+    {
+      "at": "2027-01-02T16:18:45.781507+00:00",
+      "status": "completed_no_publish",
+      "slug": "",
+      "message_id": null,
+      "detail": "Lock released manually"
+    },
+    {
+      "at": "2027-01-02T16:18:47.029260+00:00",
+      "status": "published",
+      "slug": "2027-01-02_redknot-mla-cross-prefix-reuse",
+      "message_id": 503,
       "detail": "Published via sendPhoto"
     }
   ],

@@ -2820,6 +2820,28 @@
       "sha256": "0e35b977bd0c9a95252392dc12d24b8142ac0228d2faacd3b29684a08b504180",
       "message_id": 502,
       "published_at": "2027-01-02T12:18:50.126257+00:00"
+    },
+    {
+      "slug": "2027-01-02_redknot-mla-cross-prefix-reuse",
+      "title": "RedKnot-MLA: Cross-Prefix Deep-State Reuse Cuts Multi-Agent Coding Inference Costs to $0.025/Task",
+      "category": "Artificial Intelligence",
+      "pillar": "Artificial Intelligence",
+      "audience": "Advanced",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://arxiv.org/abs/2612.46785",
+        "https://github.com/rednote-machine-learning/RedKnot",
+        "https://papers.cool/arxiv/2612.46785"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2027-01-02_redknot-mla-cross-prefix-reuse.png"
+      ],
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "sha256": "4a1d7add78c014d06d9ff7866ea7f3deca56cbae51592c29d65bc1d62143ed89",
+      "message_id": 503,
+      "published_at": "2027-01-02T16:18:47.017917+00:00"
     }
   ],
   "rejected": [
