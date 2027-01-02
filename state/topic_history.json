@@ -2775,6 +2775,28 @@
       "sha256": "be0c95811a6eb78761551fc9c5cbf113c525e248eb7b0080544d79558b042ce5",
       "message_id": 499,
       "published_at": "2027-01-01T22:19:35.454616+00:00"
+    },
+    {
+      "slug": "2027-01-02_ces-2027-hardware-physical-ai-lineup",
+      "title": "نمایشگاه CES 2027؛ از لپ‌تاپ‌های هوش مصنوعی تا ربات‌های واقعی",
+      "category": "Hardware & Computing",
+      "pillar": "Hardware & Computing",
+      "audience": "Beginner",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://www.amd.com/en/corporate/events/ces.html",
+        "https://www.nvidia.com/en-us/events/ces/",
+        "https://www.lg.com/global/ces2027/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2027-01-02_ces-2027-hardware-physical-ai-lineup.png"
+      ],
+      "event_date": "2027-01-05",
+      "publication_date": "2026-12-30",
+      "sha256": "c9972760403f0bbb7343ace1fc4441888e02fa6d7dd45ea6e1c159ed7b1fdd31",
+      "message_id": 500,
+      "published_at": "2027-01-02T07:07:46.845348+00:00"
     }
   ],
   "rejected": [

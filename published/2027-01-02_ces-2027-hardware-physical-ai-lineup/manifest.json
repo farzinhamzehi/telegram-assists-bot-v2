@@ -1,0 +1,19 @@
+{
+  "slug": "2027-01-02_ces-2027-hardware-physical-ai-lineup",
+  "title": "نمایشگاه CES 2027؛ از لپ‌تاپ‌های هوش مصنوعی تا ربات‌های واقعی",
+  "category": "Hardware & Computing",
+  "pillar": "Hardware & Computing",
+  "audience": "Beginner",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 676,
+  "rendered_utf16": 677,
+  "media_paths": [
+    "media/generated/2027-01-02_ces-2027-hardware-physical-ai-lineup.png"
+  ],
+  "sha256": "c9972760403f0bbb7343ace1fc4441888e02fa6d7dd45ea6e1c159ed7b1fdd31",
+  "prepared_at": "2027-01-02T07:07:46.845348+00:00",
+  "mode": "autonomous"
+}
