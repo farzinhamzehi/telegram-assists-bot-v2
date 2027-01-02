@@ -1,0 +1,19 @@
+{
+  "slug": "2027-01-02_california-ab566-browser-privacy-switch",
+  "title": "California Opt Me Out Act (AB 566) Takes Effect Jan 1, 2027, Requiring Native Browser Privacy Opt-Out Switches",
+  "category": "Internet & Digital Industry",
+  "pillar": "Internet & Digital Industry",
+  "audience": "Beginner",
+  "credibility_status": "Confirmed",
+  "chat_id": "@codeeehub",
+  "parse_mode": "HTML",
+  "intended_action": "sendPhoto",
+  "rendered_length": 644,
+  "rendered_utf16": 645,
+  "media_paths": [
+    "media/generated/2027-01-02_california-ab566-browser-privacy-switch.png"
+  ],
+  "sha256": "0e35b977bd0c9a95252392dc12d24b8142ac0228d2faacd3b29684a08b504180",
+  "prepared_at": "2027-01-02T12:18:50.126257+00:00",
+  "mode": "autonomous"
+}

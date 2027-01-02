@@ -2797,6 +2797,29 @@
       "sha256": "c9972760403f0bbb7343ace1fc4441888e02fa6d7dd45ea6e1c159ed7b1fdd31",
       "message_id": 500,
       "published_at": "2027-01-02T07:07:46.845348+00:00"
+    },
+    {
+      "slug": "2027-01-02_california-ab566-browser-privacy-switch",
+      "title": "California Opt Me Out Act (AB 566) Takes Effect Jan 1, 2027, Requiring Native Browser Privacy Opt-Out Switches",
+      "category": "Internet & Digital Industry",
+      "pillar": "Internet & Digital Industry",
+      "audience": "Beginner",
+      "credibility_status": "Confirmed",
+      "sources": [
+        "https://legiscan.com/CA/text/AB566/id/3272627",
+        "https://privacy.ca.gov/2026/01/californias-opt-me-out-act-your-privacy-just-got-easier/",
+        "https://thenextweb.com/news/california-browser-law-do-not-sell-switch-chrome-safari",
+        "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/"
+      ],
+      "cve_ids": [],
+      "media_paths": [
+        "media/generated/2027-01-02_california-ab566-browser-privacy-switch.png"
+      ],
+      "event_date": "2027-01-01",
+      "publication_date": "2026-12-31",
+      "sha256": "0e35b977bd0c9a95252392dc12d24b8142ac0228d2faacd3b29684a08b504180",
+      "message_id": 502,
+      "published_at": "2027-01-02T12:18:50.126257+00:00"
     }
   ],
   "rejected": [
